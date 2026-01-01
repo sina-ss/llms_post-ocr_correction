@@ -1,0 +1,98 @@
+OCR Text: IWAFRGE OF AIANESLAUGTER AGAINST Al LITTLE BOY.
+Ground Truth: CHARGE OF MANSLAUGHTER AGAINST A LITTLE BOY.
+
+OCR Text: I. s . _ I,On Monday, Tons Asstey was indicted at the as4zss at Bristol, for the manslaughter of Abraham oneg oi the 25th of March, at the Hot Wells.
+Ground Truth: On Monday, Tom Anstey was indicted at the assizes at Bristol, for she manslaughter of Abraham Long, on the 25th of March, at the Hot Wells.
+
+OCR Text: The prisoner was a little boy only twelve years of , and the charge against him was that of having illed his stepfather.
+Ground Truth: The prisoner was a little boy only twelve years of age, and the charge against him was that of having killed his stepfather.
+
+OCR Text: The facts were very painful
+Ground Truth: The facts were very painful.
+
+OCR Text: rho deceased was a butcher, carrying on business at the Hot \Vells.
+Ground Truth: The deceased was a butcher, carrying on business at the Hot Wells.
+
+OCR Text: He was a violent, irritable man.
+Ground Truth: He was a violent, irritable man.
+
+OCR Text: lie prisoner was the son of Long's wife by a former susbeeld.
+Ground Truth: The prisoner was the son of Long's wife by a former husband.
+
+OCR Text: On Saturday evening, the 2th of March, che prisoner, who had been out on his stepfather's 2usiness, came home very 'wet.
+Ground Truth: On Saturday evening, the 25th of March, the prisoner, who had been out on his stepfather's business, came home very wet.
+
+OCR Text: He got his supper nd was preparing for hed.
+Ground Truth: He got his supper and was preparing for bed.
+
+OCR Text: The mother was engaged nm lakilg up the hooks.
+Ground Truth: The mother was engaged making up the books.
+
+OCR Text: The deceased came into she roon and desired his wife to take in the meat which was outside the shop.
+Ground Truth: The deceased came into the room and desired his wife to take in the meat which was outside the shop.
+
+OCR Text: The wife said she was too unwell to do it, but she did not think the deceased heard her answer.
+Ground Truth: The wife said she was too unwell to do it, but she did not think the deceased heard her answer.
+
+OCR Text: He left the room.
+Ground Truth: He left the room.
+
+OCR Text: They tad a little girl in their service named Emma Bevan, who, hearing the answer of her mistress, proceeded herself to remove the meat, but she did it in a very blundering manner.
+Ground Truth: They had a little girl in their service named Emma Bevan, who, hearing the answer of her mistress, proceeded herself to remove the meat, but she did it in a very blundering manner.
+
+OCR Text: The deceased returned, and, 3upposiOP the prisoner had done this, spoke very unkindly to bin, and the boy went to his mother, of whom lie was very foed, and complained to her.
+Ground Truth: The deceased returned, and, supposing the prisoner had done this, spoke very unkindly to him, and the boy went to his mother, of whom he was very fond, and complained to her.
+
+OCR Text: The wife then told the deceased it was not the boy's fault.
+Ground Truth: The wife then told the deceased it was not the boy's fault.
+
+OCR Text: This irritated the deceased, who threatened to strike her.
+Ground Truth: This irritated the deceased, who threatened to strike her.
+
+OCR Text: Tlhe prisoner said he should not strike his mother, and took hold of the poker.
+Ground Truth: The prisoner said he should not strike his mother, and took hold of the poker.
+
+OCR Text: The deceased, seeing this, caught up the tongs, and was iohgS to inflict a blow on the prisoner, who, bowever, ran away, and passing through the shop he took up see of the knives used in the trade and ran on, followed by the deceased.
+Ground Truth: The deceased, seeing this, caught up the tongs, and was going to inflict a blow on the prisoner, who, however, ran away, and passing through the shop he took up one of the knives used in the trade and ran on, followed by the deceased.
+
+OCR Text: The wife, seeing this, ran Ind laid hold of her husband round the waist and held him, and succeeded in getting the tongs from tim.
+Ground Truth: The wife, seeing this, ran and laid hold of her husband round the waist and held him, and succeeded in getting the tongs from him.
+
+OCR Text: -He got away from the wife and pursued the prisoner, who Eaid, "If you come near me I -will .tab you;"
+Ground Truth: He got away from the wife and pursued the prisoner, who said, "If you come near me I will stab you."
+
+OCR Text: The deceased, however, went on, and the result was that he received a stab in the abdomen.
+Ground Truth: The deceased, however, went on, and the rents was that he received a stab in the abdomen.
+
+OCR Text: there was a difference in the evidence as to whether theboyinflicted the stab, or whether he held the keife in his eand end the prisoner ran upon it.
+Ground Truth: There was a difference in the evidence as to whether the boy inflicted the stab, or whether he held the knife in his hand and the prisoner ran upon it.
+
+OCR Text: The jecossed, however, died in the course of the Bight.
+Ground Truth: The deceased, however, died in the course of the night.
+
+OCR Text: When the deceased was not irritated the boy and he sore en very friendly terms, and were-so particularly i that dasy.
+Ground Truth: When the deceased was not irritated the boy and he were on very friendly terms, and were so particularly on that day.
+
+OCR Text: The deceased frequently heat his wife sod the psisoner.
+Ground Truth: The deceased frequently beat his wife and the prisoner.
+
+OCR Text: Mr. Elhin, in his address to the jury on behalf of tbe prisoner, contendIed that the evidence did not soar out the charge in the indictment, but that it was excusable homicide.
+Ground Truth: Mr. Edlin, in his address to the jury on behalf of the prisoner, contended that the evidence did not bear out the charge in the indictment, but that it was excusable homicide.
+
+OCR Text: The deceased had run upon rhe knife, and caused his own death by his own aet.
+Ground Truth: The deceased had run upon the knife, and caused his own death by his own act.
+
+OCR Text: The learned baron summed up with great foeling.
+Ground Truth: The learned baron summed up with great feeling.
+
+OCR Text: the jury had a responsibility to do justice to the oublie as well as to the prihoner; and their duty he spas sure, without regard to consequences, they would Faithfully and fearlessly discharge.
+Ground Truth: The jury had a responsibility to do justice to the public as well as to the prisoner; and their duty he was sure, without regard to consequences, they would faithfully and fearlessly discharge.
+
+OCR Text: A morepainfal case can hardly be supposed-a wife, leprived of her husband by the act ofther own little ,oy, having to give evidence against the boy for havog raised his hand against her hsishanld in the en1eavour to protect his niother from the brutality of that husband.
+Ground Truth: A more painful case can hardly be supposed—a wife, deprived of her husband by the act of her own little boy, having to give evidence against the boy for having raised his hand against her husband in the endeavour to protect his mother from the brutality of that husband.
+
+OCR Text: The poor woman remained in court jering the whole trial on her knees, evidently suffer. ing the greatest agony.
+Ground Truth: The poor woman remained in court during the whole trial on her knees, evidently suffering the greatest agony.
+
+OCR Text: The jury returned a verdict of " Not guilty,"
+Ground Truth: The jury returned a verdict of "Not guilty."

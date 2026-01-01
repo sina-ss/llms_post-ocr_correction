@@ -1,0 +1,41 @@
+OCR Text: I A VERY SUSPICIOUS CASE.
+Ground Truth: A VERY SUSPICIOUS CASE.
+
+OCR Text: I4r. Langham held an inquiry at St. John's Vestry hall, Fair-street, Horsleydown, on Thursdays regarding the death of Johan De Wilde, aged 25, a native of Amsterdam, late residing in Charlotte-street, Fitzroy- square, whose dead body was found on the foreshore of the Thames, near London-bridge, under such circumstances as to give rise to the suspicion that he had been the victim of foul play.
+Ground Truth: Mr. Langham held an inquiry at St. John's Vestry hall, Fair-street, Horsleydown, on Thursday, regarding the death of Johan De Wilde, aged 25, a native of Amsterdam, late residing in Charlotte-street, Fitzroy-square, whose dead body was found on the foreshore of the Thames, near London-bridge, under such circumstances as to give rise to the suspicion that he had been the victim of foul play.
+
+OCR Text: -F. A. Schanfelbirgn, of Fitz- roy-square, and a young man naofd Dagen- koib, were to have been cialed as witnesses, ,but refusing to take the oath were not heard.
+Ground Truth: —F. A. Schanfelbirgn, of Fitzroy-square, and a young man named Dagenkolb, were to have been called as witnesses, but refusing to take the oath were not heard.
+
+OCR Text: ;-Inspector A. Pritchard, of the Thames :police, deposed that he had made inquiries about the affair, and found that the de- .ceased answered the description of a ynung man who had been circulated in police hs- formations as having been missing from Charlotte-street, Fitzroy-square, since last Sunday night, and the man Schanfelbirgn ideatiied the body as that of Johan De Wilde, an instrument maker, whohad for the past few weeks lodged with him.
+Ground Truth: –Inspector A. Pritchard, of the Thames police, deposed that he had made inquiries about the affair, and found that the deceased answered the description of a young man who had been circulated in police information’s as having been missing from Charlotte-street, Fitzroy-square, since last Sunday night, and the man Schanfelbirgn identified the body as that of Johan De Wilde, an instrument maker, who had for the past few weeks lodged with him.
+
+OCR Text: On searching the body a couple of keys, a purse containing 1s. 5id., and other articles were found upon him together with pieces of paper with several addresses written upon them, but inquiring at these addresses wit- ness could get no information concerning the deceased, as he was not known.
+Ground Truth: On searching the body, a couple of keys, a purse containing 1s. 51/2d., and other articles were found upon him together with pieces of paper with several addresses written upon them, but inquiring at these addresses witness could get no information concerning the deceased, as he was not known.
+
+OCR Text: De- ceased was last seen alive on Saturday night, when he was in company with the mad Dagenkolb at a club in Tottenhao-cdurt- road, and ashe didnot come home on Sun- day his landlord reported the fact to the police, and he was circulated as missing.
+Ground Truth: Deceased was last seen alive on Saturday night, when he was in company with the man Dagenkolb at a club in Tottenham-court-road, and as he did not come home on Sunday his landlord reported the fact to the police, and he was circulated as missing.
+
+OCR Text: - By the Coroner: He understood that the deceased came to London in search of em- ployment.
+Ground Truth: –By the Coroner: He understood that the deceased came to London in search of employment.
+
+OCR Text: His parents resided at 48, Garard Doustraat, Amsterdam.
+Ground Truth: His parents resided at 48, Garard Doustraat, Amsterdam.
+
+OCR Text: -Dr. W. A. Fitz-Rayne stated that he examined the body, and found the skull fractured.
+Ground Truth: –Dr. W. A. Fitz-Rayne stated that he examined the body, and found the skull fractured.
+
+OCR Text: Death was certainly not due to drowning, as there was no water in the stomach.
+Ground Truth: Death was certainly not due to drowning, as there was no water in the stomach.
+
+OCR Text: He was posi- tive that when deceased received the injury to the head he was alive.
+Ground Truth: He was positive that when deceased received the injury to the head he was alive.
+
+OCR Text: -The coroner said he should adjourn the caso.
+Ground Truth: –The coroner said he should adjourn the case.
+
+OCR Text: -A Juror: I think an eye should be kept upon the man Dagenkolb in the meantime.
+Ground Truth: —A Juror: I think an eye should be kept upon the man Dagenkolb in the meantime.
+
+OCR Text: -The Coroner: The police will take all the necessary steps you suggest.
+Ground Truth: –The Coroner: The police will take all the necessary steps you suggest.

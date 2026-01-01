@@ -1,0 +1,56 @@
+OCR Text: TEE BIRCH FOR 3BD BOYS.
+Ground Truth: THE BRICH FOR BAD BOYS.
+
+OCR Text: T}IF London, Chatham, and Dover Railway Componyd summomed two emall boys before Mr. Biron, at the t Lambeth Police-court, one for throwing stones at tele- p graph poles, and the other for placing a portion of a brick T on the neotals.
+Ground Truth: THE London, Chatham, and Dover Railway Company summoned two small boys before Mr. Biron, at the Lambeth Police-court, one for throwing stones at telegraph polies, and the other for placing, a portion of a brick on the metals.
+
+OCR Text: Mr. Groves, from the solicitors' depart- 10 ment of the company, said there had been a perfect o epidemic of stone-throwing lately, and in London alone tJ the company had had eight cases of personal injury I during the last month.
+Ground Truth: Mr. Groves, from the solicitors’ department of the company, said there had been a perfect epidemic of stone-throwing lately, and in London alone the company had had eight cases of personal injury during the last month.
+
+OCR Text: The company had in consequence determined to prosecute in every case.
+Ground Truth: The company had in consequence determined to prosecute in every case.
+
+OCR Text: Mr. Biron said t the public were under an obligation to the company for P talking the matter up.
+Ground Truth: Mr. Biron said the public were under an obligation to the company for taking the matter up.
+
+OCR Text: He was glad to know that there o was a section of the Act which gave him pawer to inflict corporal punishment in these cases.
+Ground Truth: He was glad to know that there was a section of the Act which gave him power to inflict corporal punishment in these cases.
+
+OCR Text: The defendant in t, the first ease would receive eiglht trokes.
+Ground Truth: The defendant in the first case would receive eight strokes.
+
+OCR Text: In the second g the defendant was ordered to receive twelve strokes,
+Ground Truth: In the second the defendant was ordered to receive twelve strokes.
+
+OCR Text: Both boys left the court howling piteously, and were h taken over to the police-station, where the punishment Ii was administered.
+Ground Truth: Both boys left the court howling piteously, and were taken over to the police-station, where the punishment was administered.
+
+OCR Text: a 0 SHOOCIcNG: FATALITY.
+Ground Truth: SHOCKING FATALITY.
+
+OCR Text: -A lad named John Davies, em- f ployed at the South Wales Tin Works, Lianelly, met with o a terrible death on Friday.
+Ground Truth: —A lad named John Davies, employed at the South Wales Tin Works, Llanelly, met with a terrible death on Friday.
+
+OCR Text: He had occasion to ascend a pulley, when he was caught by the band, and whirled round until be fell upon the flywheel, and waS mangled y almoet beyond recognition.
+Ground Truth: He had occasion to ascend a pulley, when he was caught by the band, and whirled round until he fell upon the flywheel, and was mangled almost beyond recognition.
+
+OCR Text: : DARlND, RoBBEncY AT PoRT81MouTrH
+Ground Truth: DARING ROBBERY AT PORTSMOUTH.
+
+OCR Text: -A daring robbery I was committed on Friday night at a branch post-office e situated in Conmmercial-road, the busiest thoroughfare in e Portsmouth.
+Ground Truth: —A daring robbery was committed on Friday night at a branch post-office situated in Commercial-road, the busiest thoroughfare in Portsmouth.
+
+OCR Text: The shop is occupied by Mr. Williams, who also deals in fancy goods.
+Ground Truth: The shop is occupied by Mr. Williams, who also deals in fancy goods.
+
+OCR Text: At nine o'clock a man entered and asked the price of some brackets which were in the window.
+Ground Truth: At nine o’clock a man entered and asked the price of some brackets which were in the window.
+
+OCR Text: Mrs. Williams, who was alone in the shop, went outside to see the articles, and was absent i -about a minute.
+Ground Truth: Mrs. Williams, who was alone in the shop, went outside to see the articles, and was absent about a minute.
+
+OCR Text: Onhser return she discovered that the -till had been robbed, about sixty pounds in gold and r silver having been abstracted.
+Ground Truth: On her return she discovered that the till had been robbed, about sixty pounds in gold and silver having been abstracted.
+
+OCR Text: No clue has been dis- v covered as to the identity of the thieves.
+Ground Truth: No clue has been discovered as to the identity of the thieves.

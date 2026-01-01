@@ -1,0 +1,53 @@
+OCR Text: OLD BAILEY TRIALS, YESTERDAY.
+Ground Truth: OLD BAILEY TRIALS, YESTERDAY.
+
+OCR Text: ATTFEMPTINO To DEFRAUD NOLE1MEN.
+Ground Truth: ATTEMPTING TO DEFRAUD NOBLEMEN.
+
+OCR Text: -QhavrcS Howard, 50, a well-dressed man, who was stated not to have any occupation, tas charghd with at- tempting to obtain 1001. fronm the Duke of Suther- land, and other sums from the Duke of Moistrose, Lord Leigh, and Earl Spencer, by fraud.
+Ground Truth: —Charles Howard, 50, a well-dressed man, who was stated not to have any occupation, was charged with attempting to obtain 100l. from the Duke of Sutherland, and other sums from the Duke of Montrose, Lord Leigh, and Earl Spencer, by fraud.
+
+OCR Text: -Tbe pri- soner was an American, and appeared to have for- merly been employed at tise War office, but was dis- charged in 1858, and in the mouth of October, 18711, he was tried at this court for a fraud of the same character as the present, and was sentenced to penal ser vitude, aid only released in October last.
+Ground Truth: –The prisoner was an American, and appeared to have formerly been employed at the War office, but was discharged in 1858, and in the mouth of October, 1876, he was tried at this court for a fraud of the same character as the present, and was sentenced to penal servitude, and only released in October last.
+
+OCR Text: In the month of December lie sent a letter to the Duke of Montrose, in which lie described himself as an Italian count, and said that his titles were the Marquis of Conti, Due de Hovado, and lie requested the Duke to lend him 100l, as he was in great distress, owing to his agent in Italy having embezzled the money lie had received for his rents.
+Ground Truth: In the month of December, he sent a letter to the Duke of Montrose, in which described himself as an Italian count, and said that his titles were the Marquis of Conti, Due de Hovado, and he requested the Duke to lend him 100l, as he was in great distress, owing to his agent in Italy having embezzled the money he had received for his rents.
+
+OCR Text: As an additional inducement to him to do what he reqesired, he stated that the Duke's father was his godfather.
+Ground Truth: As an additional inducement to him to do what he required, he stated that the Duke's father was his godfather.
+
+OCR Text: He sent letters of precisely the same de- scription to Earl Spencer, Lord Leigh, and other noblemen, and in all these letters he represented that the fathers of the different noblemen to whom lie applied for the loan of the money had been god- fathers to him.
+Ground Truth: He sent letters of precisely the same description to Earl Spencer, Lord Leigh, and other noblemen, and in all these letters he represented that the fathers of the different noblemen to whom he applied for the loan of the money had been godfathers to him.
+
+OCR Text: -The prisoner made a long statement in his defence, aind endeavoured to show that the alleged false statements bad been necatived by the witnesses for the prosecution.
+Ground Truth: —The prisoner made a long statement in his defence, and endeavoured to show that the alleged false statements had been negatived by the witnesses for the prosecution.
+
+OCR Text: -The 3ury returned a veildict of * ' Silty," and the prisoner was sentenced to 12 months' iniprisonment without hard labour.
+Ground Truth: –The jury returned a verdict of "Guilty," and the prisoner was sentenced to 12 months' imprisonment without hard labour.
+
+OCR Text: PLAUltLEN'V IIANIRUPTCY.
+Ground Truth: FRAUDULENT BANKRUPTCY.
+
+OCR Text: -Mci-is Se/sott, 22, was chaigeid with several specific offences under the lBankimll!ty Act, the principal charge against him being that within a period of four months preceding his being nadjdisiated a bankrupt, he had obtained gold and silver wathles of the value of 2,0001. from difelrent tradlemnm'n by fraud and false pretences anal without ilntenling to pay for the same.
+Ground Truth: —Morris Schott, 22, was charged with several specific offences under the Bankruptcy Act, the principal charge against him boing that within a period of four months preceding his being adjudicated a bankrupt, he had obtained gold and silver watches of the value of 2,000l. from different tradesmen by fraud and false pretences, and without intending to pay for the same.
+
+OCR Text: -It an- pealedll that the prisoner carried on business as a dealer in watches in Clerkenwell.
+Ground Truth: —It appeared that the prisoner carried on business as a dealer in watches in Clerkenwell.
+
+OCR Text: The watches were olbtnined from the London agents of several minufactusrers in Switzerland.
+Ground Truth: The watches were obtained from the London agents of several manufacturers in Switzerland.
+
+OCR Text: -The jury found the plrisoner''o uilty."
+Ground Truth: —The jury found the prisoner "Guilty."
+
+OCR Text: -He was sentenced to 12 months' hard labour.
+Ground Truth: –He was sentenced to 12 months' hard labour.
+
+OCR Text: EsMnAc,7ItaE NT 13Y AN OriogE BOY.
+Ground Truth: EMBEZZLEMENT BY AN OFFICE BOY.
+
+OCR Text: -The Man- chester magistrates yesterday remanded James l1ulme, oilice bhy, on a charge of embezzling over 2001., the snoley of llla employers, Messrs. Peace and Scott, Of the City.
+Ground Truth: —The Manchester magistrates yesterday remanded James Hulme, office boy, on a charge of embezzling over 200l., the money of his employers, Messrs. Peace and Scott, of the City.
+
+OCR Text: The prisoner had received the money and failed to account for it,
+Ground Truth: The prisoner had received the money and failed to account for it.

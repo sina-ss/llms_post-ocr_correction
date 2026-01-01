@@ -1,0 +1,35 @@
+OCR Text: AFFILIATION (CASES,
+Ground Truth: AFFILIATION CASES.
+
+OCR Text: -~ -' I-- , T-7- I I On Thursday Lienitenant-celont'! J51'7. V. .a~lorJre, unattachled, of 17, Cromwell- terrace, Jlepent's-park, appeared at Clerk- envell police-cort to show cause why Iso should not contribute towards the support of an illegitimate child of Miss Louisa Bell, of 3, Baker-street, Clerkenwell, born on the Sth of June of last year.
+Ground Truth: On Thursday Lieutenant-colonel John V. Mackenzie, unattached, of 17, Cromwell-terrace, Regent's-park, appeared at Clerkenwell police-court to show cause why he should not contribute towards the support of an illegitimate child of Miss Louisa Bell, of 3, Baker-street, Clerkenwell, born on the 8th of June of last year.
+
+OCR Text: -It was proved that the defendant had visited the com- plainant from time to time, and had paid her 1301.
+Ground Truth: –It was proved that the defendant had visited the complainant from time to time, and had paid her 130l.
+
+OCR Text: She admitted that she had had two children previously by a person named Leigh, hut she denied that he was the father of the third.
+Ground Truth: She admitted that she had had two children previously by a person named Leigh, but she denied that he was the father of the third.
+
+OCR Text: -The magistrate made an order on the defendant to pay Ys. Cd. per week until the child had attained the are of 16.
+Ground Truth: –The magistrate made an order on the defendant to pay 3s. 6d. per week until the child had attained the age of 16.
+
+OCR Text: Tizomaos So~rrly, the son of a builder, re- siding at 1, Manor-cottages, East-end, Finchley, was summoned to the same court to show cause why he should not con- tribute towards the support ef al illegiti- mate female child of which Lucy Bordinz, domestic servant, of Barnsbury-villas, Is- lington, alleged him to be the father.
+Ground Truth: Thomas Sorrell, the son of a builder, residing at 1, Manor-cottages, East-end, Finchley, was summoned to the same court to show cause why he should not contribute towards the support of an illegitimate female child of which Lucy Bording, domestic servant, of Barnsbury-villas, Islington, alleged him to be the father.
+
+OCR Text: -MIr. Iticlhetts statted that both parties had for- merly resided at 1FinchlJey, and at the time the complainant made the acquaintance of the defendant he was then an ap- prentice to Mtr. Joslin, a stonemason there.
+Ground Truth: —Mr. Ricketts stated that both parties had formerly resided at Finchley, and at the time the complainant made the acquaintance of the defendant he was then an apprentice to Mr. Joslin, a stonemason there.
+
+OCR Text: They worre regarded as lovers, and lie seduced her under a Promise of marriage.
+Ground Truth: They were regarded as lovers, and he seduced her under a promise of marriage.
+
+OCR Text: When the child was born the defendant visited the complainantazain promised her marriage, and subsequently paid ler some small sums of money towards the support of the child.
+Ground Truth: When the child was born the defendant visited the complainant, again promised her marriage, and subsequently paid her some small sums of money towards the support of the child.
+
+OCR Text: After that he made an arrange- ment with a Mrs. Hillier, of Higbzate, to pay towards the support of complainant's child, but instead of doing so he went to Colehester, and nothing more was heard or seen of him until he was accidentally found by the complainant's father, and these pro- ceedings were taken.
+Ground Truth: After that he made an arrangement with a Mrs. Hillier, of Highgate, to pay towards the support of complainant's child, but instead of doing so he went to Colchester, and nothing more was heard or seen of him until he was accidentally found by the complainant's father, and these proceedings were taken.
+
+OCR Text: Mr. Ricketts con- cluded by asking for an order.
+Ground Truth: Mr. Ricketts concluded by asking for an order.
+
+OCR Text: -Mdr. Hosack made an order on the defendant to pay 3s. (id. per week and the costs till the child attained the age of 16.
+Ground Truth: —Mr. Hosack made an order on the defendant to pay 3s, 6d. per week and the costs till the child attained the age of 16.

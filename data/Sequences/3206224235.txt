@@ -1,0 +1,104 @@
+OCR Text: FROM THE LONDON GAZETTE
+Ground Truth: FROM THE LONDON GAZETTE.
+
+OCR Text: TUFSDAT JAN.9.
+Ground Truth: TUESDAY, JAN. 9.
+
+OCR Text: BANK]WPTCERS ANNULLED.
+Ground Truth: BANKRUPTCIES ANNULLED.
+
+OCR Text: - . Cooke, Freemantle, Southpmpton, builder
+Ground Truth: —R. Cooke, Freemantle, Southampton, builder
+
+OCR Text: -H. W. Waddell, late of Bond-court, Wallbrook, London, wine merchant.
+Ground Truth: —H. W. Waddell, late of Bond-court, Wallbrook, London, wine merchant.
+
+OCR Text: Notice of adjudication and first meeting of creditols.
+Ground Truth: Notice of adjudication and first meeting of creditors.
+
+OCR Text: Bankrupts to surrender at the Bankruptcy-court, London.
+Ground Truth: Bankrupts to surrender at the Bankruptcy-court, London.
+
+OCR Text: BANEinstTT.
+Ground Truth: BANKRUPTS.
+
+OCR Text: -J. Townaend, Orpington, Kent, butcher
+Ground Truth: —J. Townsend, Orpington, Kent, butcher
+
+OCR Text: - 3. H. Webster, Norwich
+Ground Truth: —J. E. Webster, Norwich
+
+OCR Text: - .Ceens, Fulham road, Brompton, monume ntal letter-cutter
+Ground Truth: —J. Clements, Fulham road, Brompton, monumental letter-cutter
+
+OCR Text: -T. Fuller,.Wood- street, Cheapside, mnantle manufacturer
+Ground Truth: —J. Fuller, Wood-street, Cheapside, mantle manufacturer
+
+OCR Text: -fl- Marchant, Piccadilly, licensed victualler
+Ground Truth: —H. Marchant, Piccadilly, licensed victualler
+
+OCR Text: -F. North Throgmortoni- street, stockbroker
+Ground Truth: —F. North, Throgmorton-street, stockbroker
+
+OCR Text: -H. Johnson end,. Addie, York- street, Lambeth, slate merchants
+Ground Truth: —R. Johnson and J. Addie, York-street, Lambeth, slate merchants
+
+OCR Text: -3. Warren, Old Kent- e~aupholsterer
+Ground Truth: —E. Warren, Old Kent-road, upholsterer
+
+OCR Text: - W. Miller, Spitaldields-market, end C berland-street, Shoreditch, butcher
+Ground Truth: —W. Miller, Spitalfields-market, and Cumberland-street, Shoreditch, butcher
+
+OCR Text: -T. B. Booth, Wolvrton Bershir, mlilur
+Ground Truth: —T. B. Booth, Wolverton, Berkshire, milliner
+
+OCR Text: A udsoeWyhan-. viAlas andswANrth LED . Wet J.FicinserMddlse, artis
+Ground Truth: —A. Hudson, Wykhamvillas, Wandsworth—E E. West, Pinner, Middlesex, artist
+
+OCR Text: broponSsan-row, Klingso-ee~aloanddroape silkedyer
+Ground Truth: —C. Longland, Noble-street, City, commission agent
+
+OCR Text: -H son, Bradford, Yorkshire, yarn and carpet dealer.
+Ground Truth: —J. Henderson, Bradford, Yorkshire, yarn and carpet dealer.
+
+OCR Text: Niotice of Adjudications and First Meetings of Creditors.
+Ground Truth: Notice of Adjudications and First Meetings of Creditors.
+
+OCR Text: iBankrupts to surrender at the Bankruptcy-court. Lendon.
+Ground Truth: Bankrupts to surrender at the Bankruptcy-court, London.
+
+OCR Text: BANERUITs.
+Ground Truth: BANKRUPTS.
+
+OCR Text: -F. Hfughes, Greenwvich, Kent, vocalist
+Ground Truth: —F. Hughes, Greenwich, Kent, vocalist
+
+OCR Text: -Gi. Rain, Colney-beath, Rertfordshire, blacksmith-H. Davis, L~orrimore-square, Kennington, attorney-at-law
+Ground Truth: —G. Bain, Colney-heath, Hertfordshire, blacksmith-R. Davis, Lorrimore-square, Kennington, attorney-at-law
+
+OCR Text: - W J. ! abgood, Degenham, Essex, out of business
+Ground Truth: —W. J. Habgood, Dagenham, Essex, out of business
+
+OCR Text: -Sir J. Ben- !son, Cecil-street, Strand, and Cork, Ireland, civil engineer
+Ground Truth: —Sir J. Benson, Cecil-street, Strand, and Cork, Ireland, civil engineer
+
+OCR Text: :-T. Copsey, Saint Mary-street, East, beer-house keeper
+Ground Truth: —T. Copsey, Saint Mary-street, East, beer-house keeper
+
+OCR Text: - H. Log, Msningree, Essex, butcher- W Gilchrilst, Camb~dgeterrce, aokey, licensed victualter
+Ground Truth: —H. Long, Manningtree, Essex, butcher—W Gilchrist, Cambridge-terrace, Hackney, licensed victualler
+
+OCR Text: -3. Wat- son incng-ane atd Fenchurch-atreet, housekeeper
+Ground Truth: —J. Watson, Mincing-lane, and Fenchurch-street, housekeeper
+
+OCR Text: -- Norbur~ento-place, Petnilcollector toa line drperll.
+Ground Truth: —F. B. Norbury, Penton-place, Pentonville, collector to a linen draper
+
+OCR Text: TurerBrick-lane, Bethual-grenad Uppr Cste,.Witehrtfarmer
+Ground Truth: —D. Turner, Brick-lane, Bethnal-green, and Upper Chute, Wiltshire, farmer
+
+OCR Text: -Gorge Corby, North- ampon, bekeeler satoer .printer, end, news egesit- H. . Bnso, Slrun'sbun, LimehGilS6, grocer
+Ground Truth: -George Corby, Northampton, bookseller, stationer, printer, and news agent J. Benson, Salmon's-lane, Limehouse, grocer
+
+OCR Text: -B. H. M,,nayonndsi-cO~tand Essex-street, Strand, attor-
+Ground Truth: —R. H. Munday, Fountain-court, and Essex-street, Strand, attorney-at-law

@@ -1,0 +1,56 @@
+OCR Text: I TEE CASE OF ATTEMPTED BURKING.,
+Ground Truth: THE CASE OF ATTEMPTED BURKING.
+
+OCR Text: YARMOUTH, WEDNEsDAY
+Ground Truth: YARMOUTH, WEDNESDAY.
+
+OCR Text: -The investigation be. fore the magistrates into the revolting case of attempted murder of a woman on the North Denes, a secluded portion of the sands on the beach to the north of this town, by placing a pitch-plaster over her face, and inflicting dreadful injuries upon her person, was resumed yesterday at the town-hall.
+Ground Truth: —The investigation before the magistrates into the revolting case of attempted murder of a woman on the North Denes, a secluded portion of the sands on the beach to the north of this town, by placing a pitch-plaster over her face, and inflicting dreadful injuries upon her person, was resumed yesterday at the town-hall.
+
+OCR Text: Samauel Howth, the man who is charged with committing the diabolical outrage, on being placed at the bar, seemed little changed since the last inquirr.
+Ground Truth: Samuel Howth, the man who is charged with committing the diabolical outrage, on being placed at the bar, seemed little changed since the last inquiry.
+
+OCR Text: Dressed as a labourer, he watched the witnesses giving their evidence very intently, without, however, evincing the least uneasiness or concern.
+Ground Truth: Dressed as a labourer, he watched the witnesses giving their evidence very intently, without, however, evincing the least uneasiness or concern.
+
+OCR Text: It has not been remarked that his capture was effected within two hours after the atrocious attempt.
+Ground Truth: It has not been remarked that his capture was effected within two hours after the atrocious attempt.
+
+OCR Text: The poor woman, it will be remetbered, continued in apparently a lifeless state for souse time after sae was discovered lying on the sands.
+Ground Truth: The poor woman, it will be remembered, continued in apparently a lifeless state for some time after she was discovered lying on the sands.
+
+OCR Text: Partly recovering her senses at the hospital, whither she had been conveyed, she named her assailant (the prisoner), thus enabling the police to act promptly in the matter.
+Ground Truth: Partly recovering her senses at the hospital, whither she had been conveyed, she named her assailant (the prisoner), thus enabling the police to act promptly in the matter.
+
+OCR Text: Repairing to a house where the amity resided, in Yarmouth, they found him sitting by the aide of the fire coolly smoking his pipe.
+Ground Truth: Repairing to a house where the family resided, in Yarmouth, they found him sitting by the side of the fire coolly smoking his pipe.
+
+OCR Text: le had divested himself of his s10p, stock, and boots.
+Ground Truth: He had divested himself of his slop, stock, and boots.
+
+OCR Text: He seemed perfectly calm and collected, although from his heated appearance it was evident that he bad recently been labouring under sorse unusual excitement.
+Ground Truth: He seemed perfectly calm and collected, although from his heated appearance it was evident that he had recently been labouring under some unusual excitement.
+
+OCR Text: The life of the unfortunate woman being despaired of by the medical man, and its order that there should be no mistake as to the identity of the accused, the police had him brought to the side of the bed in the hospital, where the victim of his revolting barbarity lay.
+Ground Truth: The life of the unfortunate woman being despaired of by the medical man, and in order that there should be no mistake as to the identity of the accused, the police had him brought to the side of the bed in the hospital, where the victim of his revolting barbarity lay.
+
+OCR Text: When asked by the magistrate present whether she could recognize the person who had committed the outrage upon her, she, after much difficulty and pain, her sight being injured, exclaimed in a terrified tone, " Oh, yes, yes; there he stands (pointing to the prisoner). Pray don't let him come near me. He thought he had murdered me; he left me for dead."
+Ground Truth: When asked by the magistrate present whether she could recognize the person who had committed the outrage upon her, she, after much difficulty and pain, her sight being injured, exclaimed in a terrified tone, "Oh, yes, yes; there he stands (pointing to the prisoner). Pray don't let him come near me. He thought he had murdered me; he left me for dead."
+
+OCR Text: The prisoner heard the accusation unmoved, and in a callouslone replied, " I know nothing about her; and I call God to witness that I am innocent. You (addressing the magistrate and police) know as much about the woman as I do."
+Ground Truth: The prisoner heard the accusation unmoved, and in a callous tone replied, "I know nothing about her; and I call God to witness that I am innocent. You (ad dressing the magistrate and police) know as much about the woman as I do."
+
+OCR Text: At the proceedings yesterday, the examination was somewhat irregularly conducted, in consequerce of frequent altercations araostg the members of the bench-a circumstance, we understand, of no uncommon occurrence, and which attracted the attention of the judges at the assizes.
+Ground Truth: At the proceedings yesterday, the examination was somewhat irregularly conducted, in consequence of frequent altercations among the members of the bench-a circumstance, we understand, of no uncommon occurrence, and which attracted the attention of the judges at the assizes.
+
+OCR Text: It would almost appear that thejustices are jealous of each other in the performance of their duties, and this is attributed, as we were informed, to the high party feeling which prevails in the port.
+Ground Truth: It would almost appear that the justices are jealous of each other in the performance of their duties, and this is attributed, as we were informed, to the high party feeling which prevails in the port.
+
+OCR Text: It was only after some time and care that the evidence cald be properly taken and arranged.
+Ground Truth: It was only after some time and care that the evidence could be properly taken and arranged.
+
+OCR Text: The witnesses already examined, and of whose testimony reports have already appeared in LLOYD's NEWSPAPERt, were again subjected to examination, and the other evidence taken extended to some length.
+Ground Truth: The witnesses already examined, and of whose testimony reports have already appeared in LLOYD'S NEWSPAPER, were again subjected to examination, and the other evidence taken extended to some length.
+
+OCR Text: The bench were unanimous in committing him to Norwich castle for trial at the next assizes, on the charge of attempting to suffocate and murder Mary Ann Proudfoot
+Ground Truth: The bench were unanimous in committing him to Norwich castle for trial at the next assizes, on the charge of attempting to suffocate and murder Mary Ann Proudfoot.

@@ -1,0 +1,47 @@
+OCR Text: THE STRANGE CONFESSION OF: MURDER AT BRIGHTON.
+Ground Truth: THE STRANGE CONFESSION OF MURDER AT BRIGHTON.
+
+OCR Text: i| Herbert Arthur Green, clerk, 5, Palace-street, Buckingbam-gate,Pim'lido," was charged on his own confession at Brightdn on Saturdaywith mnrdering bis child, Louisa, aged five, by administering chlorolyne,l at Brighton, on the 5th inst.
+Ground Truth: Herbert Arthur Green, clerk, 5, Palace-street, Buckingham-gate, Pimlico, was charged on his own confession at Brighton on Saturday with murdering his child, Louisa, aged five, by administering chlorodyne, at Brighton, on the 5th inst.
+
+OCR Text: The case was r emanded from West- mihster police.court.
+Ground Truth: The case was remanded from Westminster police-court.
+
+OCR Text: -The prisoner was dressed in black, ad his face bore an anxious, woo-begone expression.
+Ground Truth: —The prisoner was dressed in black, and his face bore an anxious, woe-beg one expression.
+
+OCR Text: Inspector Dyer, of the Metropolitan police, stated that on the 11th inst.- the prisoner, accompanied by the Rev.' Hill Jones, curate of St. Paul's, Eaton-square, came to Rochester-road station and made a statement, in which he confessed that~on the 5th inst. he took his two little girls, aged seven and five, to Brighton intending to drown himself and them.
+Ground Truth: Inspector Dyer, of the Metropolitan police, stated that on the 11th inst. the prisoner, accompanied by the Rev. Hill Jones, curate of St. Paul's, Eaton-square, came to Rochester-road station and statement, in which he sea made confessed that on the 5th inst. he took his two little girls, aged seven and five, to Brighton intending to drown himself and them.
+
+OCR Text: When at Brighton he gave each child some chlorodyne from a toy pail and took them for a paddle in the sea.
+Ground Truth: When at Brighton he gave each child some chlorodyne from a toy pail and took them for a paddle in the sea.
+
+OCR Text: The children screamed so loudly that he brought them back -and they were taken ti the County hbspital,' where Louisa died next mornoigc.
+Ground Truth: The children screamed so loudly he brought them back and they were taken to the County hospital, where Louisa died next morning.
+
+OCR Text: He afterwards attempted to Gommit' suicide.: and was charged at Brighton, but w&as. liberated on his wife oromiising to look after him.
+Ground Truth: He afterwards attempted to commit suicide, and was charged at Brighton, but was liberated on his wife promising to look after him.
+
+OCR Text: he conscientiously believed: he had been the cause of -his'child'O death.
+Ground Truth: He conscientiously believed he had been the cause of his child's death.
+
+OCR Text: Arthur Harold Mansell, assistant to Mr. Read, chemist, Backingham-palace. road, identified the prisoneras the man to whom ho sold a bottle -of chlorddyne on the 4th inst.
+Ground Truth: Arthur Harold Mansell, assistant to Mr. Read, chemist, Buckingham-palace-road, identified the prisoner as the man to whom he sold a bottle of chlorodyne on the 4th inst.
+
+OCR Text: Francis Mortimer Rowland, assistant toothe horse surgeon of the County. hos- pital, said that the child was brought to. that institution on the 4th inut ,and-he re- mained with her until she died.
+Ground Truth: Francis Mortimer Rowland, assistant to the house surgeon of the County hospital, said that the child was brought to that institution on the 4th inst., and he remained with her until she died.
+
+OCR Text: A nost- mortem was made, and some flni& was found in the left pleura and ionim con-. gestion, with a slight' consolidation of the bgsis of both lungs;
+Ground Truth: A postmortem was made, and some fluid was found in the left pleura and some congestion, with a slight consolidation of the basis of both lungs.
+
+OCR Text: He1 believed death was due to the. con- dition of the lungs and secondary shock,
+Ground Truth: He believed death was due to the condition of the lungs and secondary shock.
+
+OCR Text: > The feuid in the stomach* smelt like peppermint.
+Ground Truth: The fluid in the stomach smelt like peppermint.
+
+OCR Text: Such a smell might be found with* anything saturated with oilorodyhte.
+Ground Truth: Such a smell might be found with anything saturated with chlorodyne.
+
+OCR Text: The prisoner, who had no questions to' ask, was remanded for a week.
+Ground Truth: The prisoner, who had no questions to ask, was remanded for a week.

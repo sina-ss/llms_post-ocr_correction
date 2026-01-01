@@ -1,0 +1,59 @@
+OCR Text: THE ATTEMPTED WIFE MURDER AT 3HACKNEY.
+Ground Truth: THE ATTEMPTED WIFE MURDER AT HACKNEY.
+
+OCR Text: On Thursday, Francis Moretti, twenty-one, con- fectioner, was indicted, at the Central Criminal court for feloniously wounding Elizabeth Moretti, his wife, with intent to murder her; and in a second count he was charged with an intent to do her grievous bodily harm.
+Ground Truth: On Thursday, Francis Moretti, twenty-one, confectioner, was indicted, at the Central Criminal court for feloniously wounding Elizabeth Moretti, his wife, with intent to murder her; and in a second count he was charged with an intent to do her grievous bodily harm.
+
+OCR Text: -The prisoner was also charged with unlawfully wounding himself with intent to kill himself.
+Ground Truth: —The prisoner was also charged with unlawfully wounding himself with intent to kill himself.
+
+OCR Text: The prisoner was a foreigner, and. at the time the occurrence took place he was carrying on the busi- ness of a confectioner at 105, Hackney-road, where he resided with his wife, to whom he was rluria-ed shortly before Christmas last.
+Ground Truth: The prisoner was a foreigner, and at the time the occurrence took place he was carrying on the business of a confectioner at 105, Hackney-road, where he resided with his wife, to whom he was married shortly before Christmas last.
+
+OCR Text: It appeared that on the 9th May the prisoner and his wife had a slight quarrel but nothing much to speak of, and at night they were the same as usual, and went to bed about eleven oclock.
+Ground Truth: It appeared that on the 9th May the prisoner and his wife had a slight quarrel, but nothing much to speak of, and at night they were the same as usual, and went to bed about eleven o'clock.
+
+OCR Text: The prisoner's wile was awoke in the morning about six o'clock b y something at her throat, nd found herself covered with blood and her throat cut.
+Ground Truth: The prisoner's wife was awoke in the morning about six o'clock by something at her throat, and found herself covered with blood and her throat cut.
+
+OCR Text: The prisoner was by her side, and had then an ice spoon in his hand.
+Ground Truth: The prisoner was by her side, and had then an ice spoon in his hand.
+
+OCR Text: She vent to the window and called out, and got on to the cistern, and from there down into the garden, and then into the heuce of a neighsboulr, by whomelshe was im- mediately taken to the hospital.
+Ground Truth: She went to the window and called out, and got on to the cistern, and from there down into the garden, and then into the house of a neighbour, by whom she was immediately taken to the hospital.
+
+OCR Text: Upon proceed- ing afterirards to the house, the prisoner was found up-st~re with his throat cut very severely.
+Ground Truth: Upon proceeding afterwards to the house, the prisoner was found up-stairs with his throat cut very severely.
+
+OCR Text: A razer wase found il, one of the rooms down stairs, and there wvere marks of blood on the floor from that room to the room upstairs. where the prisoner was found.
+Ground Truth: A razor was found in one of the rooms down stairs, and there were marks of blood on the floor from that room to the room upstairs, where the prisoner was found.
+
+OCR Text: The prisoner was taken to the hospital, where lie and his wife remaineduntil the 20th of June.
+Ground Truth: The prisoner was taken to the hospital, where he and his wife remained until the 20th of June.
+
+OCR Text: The wound iri his wife's throat was very severe, the windpipe having been severed; and she wvas for some time in extreme danger.
+Ground Truth: The wound in his wife's throat was very severe, the windpipe having been severed; and she was for some time in extreme danger.
+
+OCR Text: The prisoner's wound was also a very severe one.
+Ground Truth: The prisoner's wound was also a very severe one.
+
+OCR Text: The prosecutrix was still in a very weak state and appeared to have entirely lost her voice, her evidence having to be repeated; and the ourgeon from the hospital expressed a doubt whether she would ever recover.
+Ground Truth: The prosecutrix was still in a very weak state and appeared to have entirely lost her voice, her evidence having to be repeated; and the surgeon from the hospital expressed a doubt whether she would ever recover.
+
+OCR Text: In-answer to Mr. Nontague Williams the prose- aoutsis said the prisoner had always treated her with the greatest kindness.
+Ground Truth: In answer to Mr. Montague Williams the prosecutrix said the prisoner had always treated her with the greatest kindness.
+
+OCR Text: He had sometimes been rather strange in his nanner, and told the customers that they came to rob him, and on the day previous to the occurrence lee went into the garden and tore up the earth.
+Ground Truth: He had sometimes been rather strange in his manner, and told the customers that they came to rob him, and on the day previous to the occurrence he went into the garden and tore up the earth.
+
+OCR Text: She added that prisoner's father died a lunatic.
+Ground Truth: She added that prisoner's father died a lunatic.
+
+OCR Text: When thejsrieones- was discharged from the izospi- tal on the 20th of June, he was taken into custody, ;and when told that he would be charged with cutting his winle's and his own throat, he asked how lie could be guilty when he was not in his right senses.
+Ground Truth: When the prisoner was discharged from the hospital on the 20th of June, he was taken into custody, and when told that he would be charged with cutting his wife's and his own throat, he asked how he could be guilty when he was not in his right senses.
+
+OCR Text: Thedefence set up by the prisoner's counsel was that'he was not in his right mind at the time the act was committed; but no witnesses were called
+Ground Truth: The defence set up by the prisoner's counsel was that he was not in his right mind at the time the act was committed; but no witnesses were called.
+
+OCR Text: -The jury acquitted the prisoneron the groundof insanity.
+Ground Truth: —The jury acquitted the prisoner on the ground of insanity.

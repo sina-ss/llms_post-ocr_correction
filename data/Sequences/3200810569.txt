@@ -1,0 +1,62 @@
+OCR Text: A BOY KILLED AT BATTZRSEA.
+Ground Truth: A BOY KILLED AT BATTERSEA.
+
+OCR Text: Ma. A. BRAXTON fircics, the Mid-Srirrey coroner, beld au inquiry at the Slar and Garter, LAttarsea, with refer- ence to the death of Charler Kuch, aged nine. ion of a baker residing rat 239, Battersea Park-rnrad, Battersea, who was killed by being knocked down and run over by a goods truck on the London, Brighton, and Seuth C)ast Railwvay near Victoria-road, Battersea, on Jaune 25th.
+Ground Truth: MR. A. BRAXTON HICKS, the Mid-Sarrey coroner, held an inquiry at the Star and Garter, Battersea, with reference to the death of Charler Kuch, aged nine son of a baker residing at 239, Battersea Park-road, Battersea, who was killed by being knocked down and run over by a goods truck on the London, Brighton, and South Coast Railway near Victoria-road, Battersea, on June 25th.
+
+OCR Text: Evidence of identification having been given, James Harper, a boy twelve years of age, residing at 68, Alfred- street, stated that he had occasion. to go to a goods shed at Victoria-road, and the deceased went with him,
+Ground Truth: Evidence of identification having been given, James Harper, a boy twelve years of age, residing at 68, Alfred- street, stated that he had occasion to go to a goods shed at Victoria-road, and the deceased went with him.
+
+OCR Text: While the witness was attending to some horses the deceased went to look at some shunting operations which wvere being carriedon near C'wviigtvos's dust-heap.
+Ground Truth: While the witness was attending to some horses the deceased went to look at some shunting operations which were being carried on near Covington's dust-heap.
+
+OCR Text: After- wards the witness heard thart the deceased had met with an accident.
+Ground Truth: Afterwards the witness heard that the deceased had met with an accident.
+
+OCR Text: Alfred Rhodes, of 125, Battersea Park-road, head shunter in the employ of the London and Brighton I.Ailway, deposed that sbortlv hefore one o'eloek lie shunted an enipty coal train from the road called the "Rival Puge." He found the deceased sitting in the six-foot way.
+Ground Truth: Alfred Rhodes, of 129, Battersea Park-road, head shunter in the employ of the London and Brighton Railway, deposed that shortly before one o'clock he shunted an empty coal train from the road called the "Rival Pugs.” He found the deceased sitting in the six-foot way.
+
+OCR Text: The witness walked towards him, and heard him call out, " Jim, Jim !" aud on goivg nearer he said to the witnes, "'Do take me away-X am crushed."
+Ground Truth: The witness walked towards him, and heard him call out, "Jim, Jim!" and ongoing nearer he said to the witness, "Do take me away—I am crushed."
+
+OCR Text: The witness said, " What crushed you?' and be replied, "rhat egine,"and did niot speak again.
+Ground Truth: The witness said, "What crushed you?" and be replied, "That engine," and did not speak again.
+
+OCR Text: Tre wi;ners could noi understand wvhs' enigi e he reant.
+Ground Truth: The witness could not understand what engine he meant.
+
+OCR Text: I-eneirt for a doctor, but the boy died anlmrst irnniediately.
+Ground Truth: He sent a doctor, but the boy died almost immediately.
+
+OCR Text: Henry William Gough, an engine-driver in the employ of the Lounoiin and South-Western Railway, deposed that he was in charge of a train which left Brent, near Hendon, and reached Battersea yard at seventeen minutes past twelve.
+Ground Truth: Henry William Gough, an engine-driver in the employ of the London and South-Western Railway, deposed that he was in charge of a train which left Brent, near Hendon, and reached Battersea-yard at seventeen minutes past twelve.
+
+OCR Text: He was not aware that he had knocked anyone down, and knew nothing of the accident till live o'clock the same afternoon. Dr. George Bu'rr-oughs certified that death was due to an injury to the lungs, caused by a severe blow on the chest.
+Ground Truth: He was not aware that he had knocked anyone down, and knew nothing of the accident till five o'clock the same afternoon, Dr. George Burroughs certified that death was due to an injury to the lungs, caused by a severe blow on the chest.
+
+OCR Text: The jury returned a verdict of accidental death, and requestel the coroner to write to Mr. Covington and ask him to prevent boys going on to his premises.
+Ground Truth: The jury returned a verdict of accidental death, and requested the coroner to write to Mr. Covington and ask him to prevent boys going on to his premises.
+
+OCR Text: CHARGE OFs BURuooAny.
+Ground Truth: CHARGE OF BURGLARY.
+
+OCR Text: -Joseph Smith, fifty, address refused, was charged, at the Lambeth Police-court, before Mr. Hopkins, in bling concerned with another man not in custody in burglariously breaking and enter- ing the dwelling-hlouse of Or. Karie, 191, Fentiman-road, with intent to steal therein.
+Ground Truth: —Joseph Smith, fifty, address refused, was charged, at the Lambeth Police-court, before Mr. Hopkins, in being concerned with another man pot in custody in burglariously breaking and entering the dwelling-house of Dr. Kane, 191, Fentiman-road, with intent to steal therein.
+
+OCR Text: It was shown that the prisoner was detected in the house, and made an attempt to escape through the hack.
+Ground Truth: It was shown that the prisoner was detected in the house, and made an attempt to escape through the back.
+
+OCR Text: Hle was stopped by an inhabitant and detained until the police arrived, when he was taken into custody.
+Ground Truth: He was stopped by an inhabitant and detained until the police arrived, when he was taken into custody.
+
+OCR Text: Inspector Wilson stated that he examined the preni~ses, and found that an entry had been effected by the dining-roorn window, feet-mrarks being clearly seen in the wiridow-iilh and on the carpet in the room.
+Ground Truth: Inspector Wilson stated that he examined the premises, and found that an entry had been effected by the dining-room window, feet-marks being clearly seen on the window-sill and on the carpet in the room.
+
+OCR Text: Police-cornstable. 293 W stated that in October, 1S34 the prisoner, at the Surrey Sessions, was sentenced to five years' penal servitude for house-break- ing, after a previouq conviction of eighteen months for a sirilar offence.
+Ground Truth: Police-constable 203 W stated that in October, 1834, the prisoner, at the Surrey Sessions, was sentenced to five years' penal servitude for house-breaking, after a previous conviction of eighteen months for a similar offence.
+
+OCR Text: There vwere also other convictions allegedcagAinatthe prisoner.
+Ground Truth: There were also other convictions alleged against the prisoner.
+
+OCR Text: Mr. Hopkins committed the prisoner to take his trial at the Central Criminal Court.
+Ground Truth: Mr. Hopkins committed the prisoner to take his trial at the Central Criminal Court.

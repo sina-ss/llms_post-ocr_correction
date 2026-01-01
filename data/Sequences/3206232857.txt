@@ -1,0 +1,125 @@
+OCR Text: - EkPLOMON ON THE THAMES-.
+Ground Truth: EXPLOSION ON THE THAMES.
+
+OCR Text: 3 About nine o'clock on Wednesday morning a st tug narned the Edward, worked on the high-pressure principle, belonging to' Miessrs. Oyett and (o.. licensed lighterraen, of- Beer lane Lowter SThemes street, blew up on the'river, naer tile Cestom-hous, and those on board, two in number, were instantly killed.
+Ground Truth: About nine o'clock on Wednesday morning a steanstug named the Edward, worked on the high-pressure principle, belonging to Messrs. Olyett and Co., licensed lightermen, of Beer-lane, Lower Thames-street, blew up on the river, near the Custom-house, and those on board, two in number, were instantly killed.
+
+OCR Text: At the moment of the accident the tug was moored to some barges in the tier of ship- ping on the north side of the river, between tile Custom-house and the Tower.
+Ground Truth: At the moment of the accident the tug was moored to some barges in the tier of shipping on the north side of the river, between the Custom-house and the Tower.
+
+OCR Text: The engineer hal come ashore to get his breakfast.
+Ground Truth: The engineer had come ashore to get his breakfast.
+
+OCR Text: The captain, Mr. Eivans, was on deck, walking to and fso, bnd the stokrer, George Williamas, was below, attending, it; was supposed, to the fires, when suddenly a terraifi explosion was heard and in an instant a lare mass was obseered to shoot out of the vessel toa gea height and then. fall into the riversoame 300 or 40S yards from the vessel, which at the came moment disappeared under water.
+Ground Truth: The captain, Mr. Evans, was on deck, walking to and fro, and the stoker, George Williams, was below, attending, it was supposed, to the fires, when suddenly a terrific explosion was heard and in an instant a large masa was observed to shoot out of the vessel to a great height and then fall into the river some 300 or 400 yards from the vessel, which at the same moment disappeared under water.
+
+OCR Text: The mass proved to be the burst boiler, weighing several tons.
+Ground Truth: The mass proved to be the burst boiler, weighing several tons.
+
+OCR Text: A body subsne quently came to the surface, which proved to be that of the stoker Williams.
+Ground Truth: A body subsequently came to the surface, which proved to be that of the stoker Williams.
+
+OCR Text: His head was completel blown off by the explosion, showing that death saug have been instantaneous.
+Ground Truth: His head was completely blown off by the explosion, showing that death must have been instantaneous.
+
+OCR Text: The body of the master, Mr. Evans, has not yet been recovered.
+Ground Truth: The body of the master, Mr. Evans, has not yet been recovered.
+
+OCR Text: Aseaian attached to the Hollaudia steamer, which was getting under way at the. time for a voyage to Rolland, was struck by some of the pieces of the wreck, and was so badly injured that be had to be removed at once to Guy'shospital.
+Ground Truth: A seaman attached to the Hollandia steamer, which was getting under way at the time for a voyage to Holland, was struck by some of the pieces of the wreck, and was so badly injured that he had to be removed at once to Guy's hospital.
+
+OCR Text: The unfortusate man succumbed to his injuries on Friday.
+Ground Truth: The unfortunate man succumbed to his injuries on Friday.
+
+OCR Text: The exploded boiler was raised on Thursday morn. ing, and the wreck of the vessel has been lifted, ast got in shore on the mud.
+Ground Truth: The exploded boiler was raised on Thursday morning, and the wreck of the vessel has been lifted, and got in shore on the mud.
+
+OCR Text: On Friday Mr. Richards opened an inquest on the body of Joseph Williams, the stoker.
+Ground Truth: On Friday Mr. Richards opened an inquest on the body of Joseph Williams, the stoker.
+
+OCR Text: -Thomas Charles Towers, the engineer of the Edward tug, was called, and informed by the Coroner that as the ev. dence might criminate bim he would be at liberty to cross-examine any of the witnesses.
+Ground Truth: —Thomas Charles Towers, the engineer of the Edward tug, was called, and informed by the Coroner that as the evidence might criminate him he would be at liberty to cross-examine any of the witnesses.
+
+OCR Text: -Josepb Wil. liams, the father of the deceased man, identified the body.
+Ground Truth: —Joseph Williams, the father of the deceased man, identified the body.
+
+OCR Text: H~is soni was seventeen years old.
+Ground Truth: His son was seventeen years old.
+
+OCR Text: -Jeiu Williams, the brother of the deceased, deposed g On Sunday afternoon la~st I was on board the steam tug Edward with my brother.
+Ground Truth: —John Williams, the brother of the deceased, deposed: On Sunday afternoon last I was on board the steam tug Edward with my brother.
+
+OCR Text: It was moored off the Custom-house stairs.
+Ground Truth: It was moored off the Custom-house stairs.
+
+OCR Text: There were two en- gineers on board, and the man Thomas Towers, the engine-driver of the tug.
+Ground Truth: There were two engineers on board, and the man Thomas Towers, the engine-driver of the tug.
+
+OCR Text: I was standing against the fore-cabin, and I heard the man named Barclay tel Towers to get into the boiler and screw up the bolt.
+Ground Truth: I was standing against the fore-cabin, and I heard the man named Barclay toll Towers to get into the boiler and screw up the bolt.
+
+OCR Text: Towers got into the boiler, and Barclay said. " Done play with it, but screw it up."
+Ground Truth: Towers got into the boiler, and Barclay said, "Don't play with it, but screw it up."
+
+OCR Text: -The Crowner (to Mr. Towers): Have you anything to ask this writnessF
+Ground Truth: —The Coroner (to Mr. Towers): Have you anything to ask this witness?
+
+OCR Text: - Towers: Yes. I never got into theboilerat all.
+Ground Truth: —Towers: Yes. I never got into the boiler at all.
+
+OCR Text: -The Coroner: Thati is a statemnent.
+Ground Truth: —The Coroner: That is a statement.
+
+OCR Text: Youcan only asks question of the witness.
+Ground Truth: You can only ask a question of the witness.
+
+OCR Text: -The Coroner: Wereall the mensober ?
+Ground Truth: —The Coroner: Were all the men sober?
+
+OCR Text: -Witnes i:Towersdid notsaem verysober.
+Ground Truth: —Witness: Towers did not seem very sober.
+
+OCR Text: They had a bottle with something in it
+Ground Truth: They had a bottle with something in it.
+
+OCR Text: -Edward JeremniahOlyatt deposed: I am'a licensed lighter. man.
+Ground Truth: —Edward Jeremiah Olyatt deposed: I am a licensed lighterman.
+
+OCR Text: The vessel belonged to me.
+Ground Truth: The vessel belonged to me.
+
+OCR Text: It was a steam tug, formerly called the Thistle, but re-christened the Edward.
+Ground Truth: It was a steam tug, formerly called the Thistle, but re-christened the Edward.
+
+OCR Text: She was timber-built, and regicterei at 12 tons' burden.
+Ground Truth: She was timber-built, and registered at 12 tons' burden.
+
+OCR Text: She carried two engines of the nominal power of 12 horses.
+Ground Truth: She carried two engines of the nominal power of 12 horses.
+
+OCR Text: The engines and bost were built about two years ago.
+Ground Truth: The engines and boat were built about two years ago.
+
+OCR Text: The boiler was worked at an average pressure of 701b.
+Ground Truth: The boiler was worked at an average pressure of 70lb.
+
+OCR Text: -Coroner: Has It never been worked at a higher pressure
+Ground Truth: —Coroner: Has it never been worked at a higher pressure?
+
+OCR Text: 7-Witness': I should not like to say, as I was not always on board.
+Ground Truth: —Witness: I should not like to say, as I was not always on board.
+
+OCR Text: -Examination continued: Towers has been In my employ for three years.
+Ground Truth: —Examination continued: Towers has been in my employ for three years.
+
+OCR Text: He has been temporarily employed as the river of the engine for about sAx weeks.
+Ground Truth: He has been temporarily employed as the driver of the engine for about six weeks.
+
+OCR Text: Coroner: Is it- customary to pt 1,a yunag man in such a responsible position without being duly qualifed ?
+Ground Truth: —Coroner: Is it customary to put a young man in such a responsible position without being duly qualified?
+
+OCR Text: -witness: I believe it is customary.
+Ground Truth: —Witness: I believe it is customary.
+
+OCR Text: -At this stage the inquiry was adjournedfora week.
+Ground Truth: —At this stage the inquiry was adjourned for a week.

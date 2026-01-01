@@ -1,0 +1,89 @@
+OCR Text: THE CHARGE AGAINST MOLLOY.,
+Ground Truth: THE CHARGE AGAINST MOLLOY.
+
+OCR Text: reotrick Mello, aged 26, of 43, York-street, D - blin, described as a clerk, was further charged at Bowstreet police-court, on Thursday, with having committed wilful and corrupt perjury, in evidence given in the Parnell commissio on Dc. 7,1888.
+Ground Truth: Patrick Molloy, aged 26, of 43, York-street, Dublin, described as a clerk, was further charged at Bow-street police-court, on Thursday, with having committed wilful and corrupt perjury, in evidence given in the Parnell commission, on Dec. 7, 1888.
+
+OCR Text: Mr. John Walker, recalled for cross-examination, said : It was on the second occasion I met prisouor I told him I knew all about him.
+Ground Truth: Mr. John Walker, recalled for cross-examination, said: It was on the second occasion I met prisoner I told him I knew all about him.
+
+OCR Text: I did not tell hint that if he answered certain questions I would repay him or that he would lose nothing by it.
+Ground Truth: I did not tell him that if he answered certain questions I would repay him or that he would lose nothing by it.
+
+OCR Text: I did not tell him I would recoup him for any loss for giving evidence for the Times.
+Ground Truth: I did not tell him I would recoup him for any loss for giving evidence for the Times.
+
+OCR Text: I did not offer him anything for loss of time.
+Ground Truth: I did not offer him anything for loss of time.
+
+OCR Text: I never offered him money to give evidence.
+Ground Truth: I never offered him money to give evidence.
+
+OCR Text: He never said he would require money before he went into the witness-box.
+Ground Truth: He never said he would require money before he went into the witness-box.
+
+OCR Text: On the occasion of the interview at Mr. Beauchamp's house, Mr. Beauchamp came in and said, " This is Mr. Walker, who is acting on behalf of the Time.e."
+Ground Truth: On the occasion of the interview at Mr. Beauchamp's house, Mr. Beauchamp came in and said, "This is Mr. Walker, who is acting on behalf of the Times."
+
+OCR Text: I told him Molloy wanted a guarantee.
+Ground Truth: I told him Molloy wanted a guarantee.
+
+OCR Text: He told Molloy it was all right.
+Ground Truth: He told Molloy it was all right.
+
+OCR Text: Molloy paused for a moment.
+Ground Truth: Molloy paused for a moment.
+
+OCR Text: He said he would make the statement to me.
+Ground Truth: He said he would make the statement to me.
+
+OCR Text: M lr. Beauchamp is. not agent for the Tines, and if Mr. Soames had sworn that he was it is noY within my knowledge.
+Ground Truth: Mr. Beauchamp is not agent for the Times, and if Mr. Soames had sworn that he was it is not within my knowledge.
+
+OCR Text: I communicated with Ir. Houston, secretary Qf the Irish Loyal and Patriotic league. with reference to the guarantee.
+Ground Truth: I communicated with Mr. Houston, secretary of the Irish Loyal and Patriotic league, with reference to the guarantee.
+
+OCR Text: I have been in Mr. Beauchamp's employ three years.
+Ground Truth: I have been in Mr. Beauchamp's employ three years.
+
+OCR Text: Before that I was engaged in the election at South Tyrone by Mr. Russell in the first instance, and afterwards by the Loyal and Patriotic league.
+Ground Truth: Before that I was engaged in the election at South Tyrone by Mr. Russell in the first instance, and afterwards by the Loyal and Patriotic league.
+
+OCR Text: Wnat is your pay from the 1isles ?
+Ground Truth: What is your pay from the Times?
+
+OCR Text: -I never heard anything about pay at all.
+Ground Truth: –I never heard anything about pay at all.
+
+OCR Text: I have been paid nothing.
+Ground Truth: I have been paid nothing.
+
+OCR Text: I have seen several witnesses on behalf of the Timnes, and have taken the statements of some.
+Ground Truth: I have seen several witnesses on behalf of the Times, and have taken the statements of some.
+
+OCR Text: I have taken the statements of two witnesses who have given evidence before the commission.
+Ground Truth: I have taken the statements of two witnesses who have given evidence before the commission.
+
+OCR Text: The prisoner's stasement was one, and Thomas O'connor's was another.
+Ground Truth: The prisoner's statement was one, and Thomas O'Connor's was another.
+
+OCR Text: Are vou aware that he has made a sworn retractation of the evidence given by him before the Coinmission, and that the statement was false ?
+Ground Truth: Are you aware that he has made a sworn retraction of the evidence given by him before the Commission, and that the statement was false?
+
+OCR Text: -I can only say that the Fr-eemean's Joereal has published a statement to that effect, which I don't believe.
+Ground Truth: –I can only say that the Freeman's Journal has published a statement to that effect, which I don't believe.
+
+OCR Text: I have an action against the Freemae's eouernea for libel.
+Ground Truth: I have an action against the Freeman's Journal for libel.
+
+OCR Text: I do not believe that Thomas O'Connor made the statement.
+Ground Truth: I do not believe that Thomas O'Connor made the statement.
+
+OCR Text: After being formally cautioned the prisoner said: I plead "Not guilty."
+Ground Truth: After being formally cautioned the prisoner said: I plead "Not guilty."
+
+OCR Text: I reserve my defence; I have nothing to say.
+Ground Truth: I reserve my defence; I have nothing to say.
+
+OCR Text: He was committed for trial.
+Ground Truth: He was committed for trial.

@@ -1,0 +1,38 @@
+OCR Text: A W EST-END RIOT.
+Ground Truth: A WEST-END RIOT.
+
+OCR Text: At the 'Marlboroughl.street police-court on T)lur!ldav W.%th. Tys9 was chareed vwithl being drulnk and disorderly; John i,';., t nv sO c clltieged withlassaultingg De. tccziivs- jesnt T1,omas Pickles and Wil- li:ni Robertson, of the C division ; Helena thr(I and LXlq Ma t',,W5 were charged is:;h :sn^ulting Seriealt Picklesand Police- con.t.;ble Jdssatif,; I-i C; and Mianize ;'. ; se~f. as charged with assaulting
+Ground Truth: At the Marlborough-street police-court on Thursday, Edith Rayne was charged with being drunk and disorderly; John Denton was charged with assaulting Detective-serjeant Thomas Pickles and William Robertson, of the C division; Helena Cage and Lily Matthews were charged with assaulting Serjeant Pickles and Police-constable Cadman, 141 C; and Minnie Hastings was charged with assaulting Robertson.
+
+OCR Text: 2'oueitefltnilieafreY Cadman, 141 a, said ho found .Ilylie shout half-paRt 12 at aught drunk11 and snaking a great disturbance in l,.eiit-sailet.
+Ground Truth: —Geoffrey Cadman, 141 C, said he found Rayne about half-past 12 at night drunk and making a great disturbance in Regent-street.
+
+OCR Text: A gentlenmai complained to iirws that Iayne had oput her arms rounl his ;;.ch. and cat he could usot get rid ,t lie,
+Ground Truth: A gentleman complained to him that Rayne had put her arms round his neck, and that he could not get rid of her.
+
+OCR Text: A's Iayne would not go away he look h~er into ectody, when she behaved in a) ye": excited manner, and threw her- ;;eli doi.n, and whilst lie was trying to get }c:r n1p retvael lrsons, amongst others tuine of the feundile prisoners, struck him writh their umrnrellas.
+Ground Truth: As Rayne would not go away he took her into custody, when she behaved in a very excited manner, and threw herself down, and whilst he was trying to get her up several persons, amongst others some of the female prisoners, struck him with their umbrellas.
+
+OCR Text: Caffie kicked, and Pia:ttliew struck him with her umbrella.
+Ground Truth: Caffie kicked, and Matthews struck him with her umbrella.
+
+OCR Text: - Iteten tive William l obertson, who appeared to have receivod very severe injuries, one eye being totally closed, stated that on 'o'ng to (Jadman's assistance Hastings kicksed him, and Denton struck him several tinues abiut the eyessayingwhen hetold him i;s wa"s an olicer, that he did not care.
+Ground Truth: –Detective William Robertson, who appeared to have received very severe injuries, one eye being totally closed, stated that on going to Cadman's assistance Hastings kicked him, and Denton struck him several times about the eyes, saying when he told him he was an officer, that he did not care.
+
+OCR Text: -De- tective-serjeant Pickles said he heard some one say"lere's Pickles " and Denton turned ro-)und and struck him in the eve. (The wit- ness had a bad blank eye.)
+Ground Truth: —Detective-serjeant Pickles said he heard someone say "Here's Pickles," and Denton turned round and struck him in the eye. (The witness had a bad black eye.)
+
+OCR Text: He saw Caffie t-a'e hold of Robertson by the hair and hold hitts while Hastings kicked him twice.
+Ground Truth: He saw Caffie take hold of Robertson by the hair and hold him while Hastings kicked him twice.
+
+OCR Text: -Re- plying to the prisoner, Pickles said he did lot say, " Can't you ' sneak' any watches to-night.? Don't they bang low enough?"
+Ground Truth: —Replying to the prisoner, Pickles said he did not say, "Can't you sneak' any watches to-night? Don't they hang low enough?"
+
+OCR Text: -Mr. ihfannfield said he considered it a very diegraceful riot.
+Ground Truth: –Mr. Mansfield said he considered it a very disgraceful riot.
+
+OCR Text: It was the duty of every- body to assist the police, and they might be indicted if they did not do so.
+Ground Truth: It was the duty of everybody to assist the police, and they might be indicted if they did not do so.
+
+OCR Text: Rlayne vwould be fined Os., Matthews discharged, and the other prisonerswould be committed for two rmonths each rith hard labour.
+Ground Truth: Rayne would be fined 40s., Matthews discharged, and the other prisoners would be committed for two months each with hard labour.

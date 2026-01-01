@@ -1,0 +1,11 @@
+OCR Text: SCIENCE 1STINSrTVCMONFOIWdWoMEE.
+Ground Truth: SCIENCE INSTRUCTION FOR WOMEN.
+
+OCR Text: -Ain Impor- tant experiment is alioultfo be oWied ait the South K[:enisington niuseuma to pro~iote tli instrndtion'oof, w/omaen in sciencec.
+Ground Truth: —An important experiment is about to be tried at the South Kensington museum, to promote the instruction of women in science.
+
+OCR Text: By pe'rnmissiou'of tle-3Lord:P~re sident, Profdssors' Hnuxfie, GnIthrib; and '.Oiver-are about to' commence a course of lectures on: Natral Science, besiiiuigiu November.
+Ground Truth: By permission of the Lord President, Professors Huxley, Guthrie, and Oliver are about to commence a course of lectures on Natural Science, beginning in November.
+
+OCR Text: The'fes3,,;will not exceed ashihlinga3 le'oto're, with voluntay examin6-: tions, and the termsl, ,will even hbe lobwejr tos,'c~h,,o a governesses.
+Ground Truth: The fees will not exceed a shilling a lecture, with voluntary examinations, and the terms will even be lower to schools and governesses.

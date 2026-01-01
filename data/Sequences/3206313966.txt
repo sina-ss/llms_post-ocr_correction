@@ -1,0 +1,41 @@
+OCR Text: SUICIDE OF A FORTA PAINTER.,
+Ground Truth: SUICIDE OF A PORTR PAINTER.
+
+OCR Text: Mr. Brent has just held an inquiry at the George, Brook. street
+Ground Truth: Mr. Brent has just held an inquiry at the George, Brook street.
+
+OCR Text: Holborn, touching the death of Mr. Gee. Smart, a well-known portrait painter, aged forty-sir, who committed self-destructiou, under very painful circumstances, ins miserable lodging, in Bell-oourt, Gray's-imn-lane.
+Ground Truth: Holborn, touching the death of Mr. Geo. Smart, a well-known portrait painter, aged forty-six, who committed self-destruction, under very painful circumstances, in a miserable lodging, in Bell-court, Gray’s-inn-lane.
+
+OCR Text: The deceased was in very reduced circumstances, and had lived in his late lodging nearly three years, during which period he never permitted any person to enter his apartment, no doubt induced from a mistaken feeling of shame at its mean appearance.
+Ground Truth: The deceased was in very reduced circumstances, and had lived in his late lodging nearly three years, during which period he never permitted any person to enter his apartment, no doubt induced from a mistaken feeling of shame at its mean appearance.
+
+OCR Text: His own aspect at all times was exceedingly wretched, and his tattered clothes frequently attracted the commiseration of the neighbours, foritwaswellknownwho hewas, and his talents were appreciated by those about him, to whom he was in the habit'of exhibiting some of the portraits which he painted.
+Ground Truth: His own aspect at all times was exceedingly wretched, and his tattered clothes frequently attracted the commiseration of the neighbours, for it was well known who he was, and his talents were appreciated by those about him, to whom he was in the habit of exhibiting some of the portraits which he painted.
+
+OCR Text: A short time before' his unhappy death he spoke to his landlordo about being unable to pay his rent, some two or three shillings' a wleek, when the landlord, much to his credits instead of upbraiding the poor fellow and giving himo notice to leave, told him that he might run on as long as he pleased without psaying, in the hope that the times would get better with him.
+Ground Truth: A short time before his unhappy death he spoke to his landlord about being unable to pay his rent, some two or three shillings a week, when the landlord, much to his credit, instead of upbraiding the poor fellow and giving him notice to leave, told him that he might run on as long as he pleased without paying, in the hope that the times would get better with him.
+
+OCR Text: 'Mfr. Smart was last sees alive on Saturday, and his non-appearance from that period up to Wednesday afternoon excited the apprehension of his laidlord; the more so, as everything appeared so quiet in the room.
+Ground Truth: Mr. Smart was last seen alive on Saturday, and his non-appearance from that period up to Wednesday afternoon excited the apprehension of his landlord; the more se, as everything appeared so quiet in the room.
+
+OCR Text: Obtaining no answer to repeated knookings at his door, the landlord at length, with the assistan~e of the police, forcibly entered the apartment, when a terrible spectacle met their view, as the poor creature's remauns, in a fearfully putrefied state, lay stretched an some dirty old rags,.which had served for his bed, and therewas a deep gash across his throat, which, to use the words of Mr. Strange, the surgeon, whto was called to sea the body, "nearly divided his head 'from the trunlk, the wound extending down to the very vertebrre."
+Ground Truth: Obtaining no answer to repeated knockings at his door, the landlord at length, with the assistance of the police, forcibly entered the apartment, when a terrible spectacle met their view, as the poor creature's remains, in a fearfully putrefied state, lay stretched on some dirty old rags, which had served for his bed, and there was a deep gash across his throat, which, to use the words of Mr. Strange, the surgeon, who was called to see the body, “nearly divided his head from the trunk, the wound extending down to the very vertebræ.”
+
+OCR Text: The razor with which the deed had been committed was lying near bins^.
+Ground Truth: The razor with which the dead had been committed was lying near him.
+
+OCR Text: In the room were found a stale loaf, fouxpeuce halI~enny in money, end somec ragged garments, which 'had served the doeesed for clothing by day and 'for a bed at night.
+Ground Truth: In the room were found a stale loaf, four pence-halfpenny in money, and some ragged garments, which had served the deceased for clothing by day and for a bed at night.
+
+OCR Text: The only 'article of furniture was a chair without a bottom.
+Ground Truth: The only article of furniture was a chair without a bottom.
+
+OCR Text: There were likewise found in the room two beautifully executed portraits by the deceased, of a; lady 'and gentleman; 'the former not quito finished,
+Ground Truth: There were likewise found in the room two beautifully executed portraits by the deceased, of a lady and gentleman; the former not quite finished.
+
+OCR Text: The decaed had been very eccentric in his habits end had takeuto intemsperan~e.
+Ground Truth: The deceased had been very eccentric in his habits, and had taken to intemperance.
+
+OCR Text: At the suggestiond ot he coroner, the jury returned a verdict of suicide, leaving the state of the deeaed's mind an open verdiet.
+Ground Truth: At the suggestion of the coroner, the jury returned a verdict of suicide, leaving the state of the deceased's mind an open verdict.

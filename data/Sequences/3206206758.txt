@@ -1,0 +1,74 @@
+OCR Text: TO CORRESPONDENTS.,
+Ground Truth: TO CORRESPONDENTS.
+
+OCR Text: We cannot, ntuDEst A2Y csEOU ANC. undertake toe retrun of M .Si&
+Ground Truth: We cannot, UNDER ANY CIRCUMSTANCES, undertake the return of MSS.
+
+OCR Text: WEs[et CLSRaGv.-Next week.
+Ground Truth: WELSH CLERGY. —Next week.
+
+OCR Text: Fit.tlx.-N r~om this week-h
+Ground Truth: FELIX. —No room this week.
+
+OCR Text: M. ,t R.-Must apply to the assignee tunder the baakrilptcy. if there is.1 anydavefd doe to their late father the childreD ore entitled to it, unless by his will he has directed otherwise.
+Ground Truth: S. M. R. —Must apply to the assignee under the bankruptcy. If there is any dividend due to their late father the children are entitled to it, unless by his will he has directed otherwise.
+
+OCR Text: E. WELL8s-lles te 1ho postnaster is qulite juitified.
+Ground Truth: E. WELLS. —Yes; the postmaster is quite justified.
+
+OCR Text: 0. 11. EsoL^iNot-NOo to all tho qulestions.
+Ground Truth: O. H. ENGLAND. —No, to all the questions.
+
+OCR Text: J. 0..-Youlr icomrfe exceeding 1001. per annumt, you are liable to the tax. You cannot ma^ke anyS dedu¢'Uona for the support of ZYour parentar
+Ground Truth: J. C. —Your income exceeding 100l. per annum, you are liable to the tax. You cannot make any deductions for the support of your parents.
+
+OCR Text: A Cotesrattr BEADEoO.-Tbe Queen wsa married on Feb. 10, 1840.
+Ground Truth: A CONSTANT READER. —The Queen was married on Feb. 10, 1840.
+
+OCR Text: A YoUtso MAN.-If the fundE are at 95, lOOI. Console will cost you the former sum, with the addition of the broker's comiiesion.
+Ground Truth: A YOUNG MAN. —If the funds are at 95, 100l Console will cost you the former sum, with the addition of the broker's commission.
+
+OCR Text: Cur-No; thoecounties of Norfolk and Lincoln do net join. The Waste dividee themn from each other.
+Ground Truth: COX. —No; the counties of Norfolk and Lincoln do not join. The Wash divides them from each other.
+
+OCR Text: A ConsTANT RiAnEs.-ConCoL see any will at Doctors'comnmons. Thecue he is in search of may have been proved in som~e other prerogatlve coutrt.
+Ground Truth: A CONSTANT READER. —Cannot eve any will at Doctors' commons. The one he is in search of may have been proved in some other prerogative court.
+
+OCR Text: AneFrCrtTONS.-Yeflr remedy is by bill in chaeery against the trustees
+Ground Truth: AFFLICTION. —Your remedy is by bill in chancery against the trustees.
+
+OCR Text: G. A.-No; the notice ought to have been given on September 28.
+Ground Truth: G. A. —No; the notice ought to have been given on September 28.
+
+OCR Text: A CoNSTANT RBADER.-The government emigration office is in Park street, Westminster. You will obtain the information there.
+Ground Truth: A CONSTANT READER. —The government emigration office is in Park street, Westminster. You will obtain the information there.
+
+OCR Text: T. W. G.-Yes, to both questions.
+Ground Truth: T. W. G. —Yes, to both questions.
+
+OCR Text: Boon, FRANK F1loPEFcL.-Stephens's " Bsok or the Farm." It is au expensive work, but the only one likely to answer your purpoSs.
+Ground Truth: POOR FRANK HOPEFUL. —Stephane's "Book of the Farm." It is an expensive work, but the only one likely to answer your purpose.
+
+OCR Text: A WORMNuS MATr.-Can summon to the county court for the 1ii
+Ground Truth: A WORKING MAN. —Can summon to the county court for the 10l.
+
+OCR Text: C. G.-You will have to pay the 101, unless you can prove that the consideration was, that no attempt sheuld be made to affiliate the child.
+Ground Truth: C. G. —You will have to pay the 10l, unless you can prove that the consideration was, that no attempt should be made to affiliate the child.
+
+OCR Text: CEARLES PoucE-The psealty can only bh recovered by the crown. A common informer cannot now sue for it.
+Ground Truth: CHARLES PRICE. —The penalty can only be recovered by the crown. A common informer cannot now sue for it.
+
+OCR Text: . aC W.-No; but the magistrates Can refuse the lcence altegether aend, doubtless they will do so if you depart from ths con ditions upon which it was granted.
+Ground Truth: R. C. W. —No; but the magistrates can refuse the licence altogether; and, doubtless they will do so if you depart from the conditions upon which it was granted.
+
+OCR Text: W. B S.-The Infant Orpbaa asylum is the only institution. You, cannot place a child there by payment of a small sum; he must be elected by a majcrity of votes of the suboenbers
+Ground Truth: W. B S. —The Infant Orphan asylum is the only institution. You cannot place a child there by payment of a small sum; he must be elected by a majority of votes of the subscribers
+
+OCR Text: b. PARSoNs.-The act does not apply. A discharged soldiet cannot sell spirituous liquors or beer without a licencs.
+Ground Truth: M. PARSONS. —The act does not apply. A discharged sol die cannot sell spirituous liquors or beer without a licence.
+
+OCR Text: MARY DAvIoON.-Mnst obtain a presentation from a goverDor ou the Blue Coat school, which is not to be had without great inrerest. These presentatioca are not generally obtained by those who have the most need of them.
+Ground Truth: MARY DAVISON. —Must obtain a presentation from a governor of the Blue Coat school, which is not to be had without great interest. These presentations are not generally obtained by those who have the most need of them.
+
+OCR Text: JODNo SoMITE-Y01 will have tio pay the amount due for rent, and the costs incurred by the landlord in recovering the same.
+Ground Truth: JOHN SMITH. —You will have to pay the amount due for rent, and the costs incurred by the landlord in recovering the same.

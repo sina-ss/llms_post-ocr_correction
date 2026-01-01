@@ -1,0 +1,26 @@
+OCR Text: Salooefr Wass istnanc bu AB Watn pu eHON
+Ground Truth: SHOCKING WIFE MURDER NEAR WOLVERHAMPTON.
+
+OCR Text: -On Tnesday nsght Christopher Edwards, aged 35, a loektmibh living at iWilleishall, near Woiverhamp. ton, murdered bis wife klosannob, rather younger than himself, under very revolting circumnstances.
+Ground Truth: –On Tuesday night Christopher Edwards, aged 35, a locksmith living at Willenhall, near Wolverhampton, murdered his wife Rosannah, rather younger than himself, under very revolting circumstances.
+
+OCR Text: Returnang homne under te ind.uence of drnle, he ordered her to go upstairs, and, after lociang the front and heck doors, follow/ed her with a beavy pricer in oae hand and a candlestick in the other.
+Ground Truth: Returning home under the influence of drink, he ordered her to go upstairs and, after looking the front and back doors, followed her with a heavy poker in one hand and a candlestick in the other.
+
+OCR Text: In the upper room he struck her across the eye, inflicting a fearful svound.
+Ground Truth: In the upper room he struck her across the eye, inflicting a fearful wound.
+
+OCR Text: he unfortunate woman ealled for assistance, hut to no puspose.
+Ground Truth: The unfortunate woman called for assistance, but to no purpose.
+
+OCR Text: eher husband then struck her a succession of blows on the head with the knob end of the poker, and in a few minutes she was dead.
+Ground Truth: Her husband then struck her a succession of blows on the head with the knob end of the poker, and in a few minutes she was dead.
+
+OCR Text: When arrcsted the prsoner said :-" She commenced on me, and I punirshed her.. I don't think she's dead. She ought't to be. I don't think they'll give more than 12 sonthf, will ;they ?"
+Ground Truth: When arrested the prisoner said: –“She commenced on me, and I punished her. I don’t think she’s dead. She oughtn’t to be. I don’t think they’ll give more than 12 months, will they?”
+
+OCR Text: Tle narrowlb escape:d lyoch- Ing by the populace.
+Ground Truth: He narrowly escaped lynching by the populace.
+
+OCR Text: Tnnf Pad.NE s HENRi OF TrE Na ErBNRLAoDS died a thteproburg on W-ednesday muornin s,
+Ground Truth: THE PRINCESS HENRY OF THE NETHERLANDS died at Luxemburg on Wednesday morning.

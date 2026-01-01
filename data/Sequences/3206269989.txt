@@ -1,0 +1,53 @@
+OCR Text: MONETARY REVIEW.,
+Ground Truth: MONETARY REVIEW.
+
+OCR Text: CITY, SATur)DAY AF'iERNOON.
+Ground Truth: CITY, SATURDAY AFTERNOON.
+
+OCR Text: -The feature of the week was Tbursday's advanceintheBankrate-from3to 4 per cent.
+Ground Truth: —The feature of the week was Thursday's advance in the Bank rate—from 3 to 4 per cent.
+
+OCR Text: Under the influence of renlisations caused by this increase, the Stock markets were generally dull.
+Ground Truth: Under the influence of realizations caused by this increase, the Stock markets were generally dull.
+
+OCR Text: Rome railways were specially flat, being affected by the continuance of the dock strike, and Brighton Deferred.
+Ground Truth: Home railways were especially flat, being affected by the continuance of the dock strike, and Brighton Deferred.
+
+OCR Text: Great Northern A, and Shefileld Deferred fell from 1 to 1P per cent.
+Ground Truth: Great Northern A, and Sheffield Deferred fell from 1 to 13/4 per cent.
+
+OCR Text: The rest of tie markets were dull, but there was no decline.
+Ground Truth: The rest of the markets were dull, but there was no decline.
+
+OCR Text: Yesterday a very moderate business was done, and prices, on the whole, were dull.
+Ground Truth: Yesterday a very moderate business was done, and prices, on the whole, were dull.
+
+OCR Text: Home railways, apart from Brighten Deferred, were all lower at the last, the decline ranging from I to I per Cent.
+Ground Truth: Home railways, apart from Brighton Deferred, were all lower at the last, the decline ranging from ¼ to 6/8 per cent.
+
+OCR Text: In Voreign Bonds there was no feature beyond a little I m- provement in Peruvian issues.
+Ground Truth: In Foreign Bonds there was no feature beyond a little improvement in Peruvian issues.
+
+OCR Text: Amerioan railways, after being weak, left off stronger on better prices from New York,and GrandTrunk stocks werea shade higher.
+Ground Truth: American railways, after being weak, left off stronger on better prices from New York, and Grand Trunk stocks were a shade higher.
+
+OCR Text: To-day business was extremely quiet, the attendance of members being small.
+Ground Truth: To-day business was extremely quiet, the attendance of members being small.
+
+OCR Text: Tle markets, however, were firm for the speculative descriptious, but Consols gave way J per cent. to P97 to 7 ior both money ano the eccount.
+Ground Truth: The markets, however, were firm for the speculative descriptions, but Consols gave way 1/8 per cent. to 97 3/8 to 97 ¾ for both money and the account.
+
+OCR Text: In Home railways, Brighton Deferred, North British deferred, and, North-Eaxstern rose *, South-Eastern deferred e.
+Ground Truth: In Home railways, Brighton Deferred, North British deferred, and, North-Eastern rose ½. South-Eastern deferred 1/8.
+
+OCR Text: Among Foreign bonda. Egvptian Domain advanced .1, ditto Daira t, Itlian Five per cents. L.
+Ground Truth: Among Foreign bonds, Egyptian Domain advanced ¼, ditto Daira, Italian Five per cents. ¼.
+
+OCR Text: In American end Canadian railways Louisville improved J.
+Ground Truth: In American and Canadian railways Louisville improved 7/8.
+
+OCR Text: During the week ending Wednesday night there was an oi~ux of 315,0001. in gold from the Bank of England.
+Ground Truth: During the week ending Wednesday night there was an efflux of 315,000l. in gold from the Bank of England.
+
+OCR Text: The sum of 50,0001. in sovereigns was withdrawn from the Bank for Eigypt to-day.
+Ground Truth: The sum of 50,000l. in sovereigns was withdrawn from the Bank for Egypt to-day.

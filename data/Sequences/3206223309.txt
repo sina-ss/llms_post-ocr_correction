@@ -1,0 +1,89 @@
+OCR Text: FEARFUL SCENE AT AN EXECUTION IN IRELAND.
+Ground Truth: FEARFUL SCENE AT AN EXECUTION IN IRELAND.
+
+OCR Text: TULLA31bRE, WednescaRy
+Ground Truth: TULLAMORE, Wednesday.
+
+OCR Text: -The convict, Laurence King, who was found guilty at the h itt assizes of the wilful murder' of Lieutenant Olutterbuck of the 5th fusiliers, Under circumsntehees of peculiar atro- city, suffered the-extreme penaity of the law this morning in front o f the county gaol.
+Ground Truth: —The convict, Laurence King, who was found guilty at the last assizes of the wilful murder of Lieutenant Clutterbuck, of the 5th fusiliers, under circumstances of peculiar atrocity, suffered the extreme penalty of the law this morning in front of the county gaol.
+
+OCR Text: The Rev. Mr. I'lroy counselled his flock from the altar on Sun- day 'to remsih at home, and they' obeyed his wishes.
+Ground Truth: The Rev. Mr. M'Ilroy counselled his flock from the altar on Sunday to remain at home, and they obeyed his wishes.
+
+OCR Text: Mr. Anderson.& the andler sheriff of thd county, ar- rived at eloven o'clock, andt1e usual prelininaris having been arranged in the chapel, the procession ase formed
+Ground Truth: Mr. Anderson, the undersheriff of the county, arrived at eleven o'clock, and the usual preliminaries having been arranged in the chapel, the procession was formed.
+
+OCR Text: It consisted of the Rcv. d WIlroy, who' led the way, followed by the prisoner; 'the Rev. Mf.Flood, andtheiRev. Mr. Higgins.
+Ground Truth: It consisted of the Rev. M. M'Ilroy, who led the way, followed by the prisoner, the Rev. Mr. Flood, and the Rev. Mr. Higgins.
+
+OCR Text: The hang- man slunk after the prisoner.
+Ground Truth: The hangman slunk after the prisoner.
+
+OCR Text: The deputy governor, Mr. Burke, theunder sherjff, and a numbert of turn- keys-fdfollowd.
+Ground Truth: The deputy governor, Mr. Burke, the undersheriff, and a number of turn keys followed.
+
+OCR Text: i The prisoner was very* firm, and walked with an elastic step, prayisng as he *ersit'in conjunction with the cergymen, and kissing now aend then a crecifix hich Was held' before himt..
+Ground Truth: The prisoner was very firm, and walked with an elastic step, praying as he went in conjunction with the clergymen, and kissing now and then a crucifix which was held before him.
+
+OCR Text: He wae not' at all pale or nervous.
+Ground Truth: He was not at all pale or nervous.
+
+OCR Text: In fact, he 'eas the firmest man of- the party.'
+Ground Truth: In fact, he was the firmest man of the party.
+
+OCR Text: He was only about twenty years of age, and though 'under the middle height he was of inuscislar build.
+Ground Truth: He was only about twenty years of age, and though under the middle height he was of muscular build.
+
+OCR Text: 'Those who air in a-,psition to judgoeitate that 'he got very fat during his imprisofmfbnt.
+Ground Truth: Those who are in a position to judge state that he got very fat during his imprisonment.
+
+OCR Text: The procession w ended its way slowlyup ia narrow flight of stone steps which led to thi gallows.
+Ground Truth: The procession wended its way slowly up a narrow flight of stone steps which led to the gallows.
+
+OCR Text: At the foot of, this grin-nlooking ma- chine the prisont 'and the clergy knelt mdd prayed for a hort tinme. and they went oh the drop.
+Ground Truth: At the foot of this grim-looking machine the prisoner and the clergy knelt and prayed for a short time, and they went on the drop.
+
+OCR Text: King' gazed about hlin'fer a moment and addressing the people said-" "I hope you will all pray forme, I 'ain guilty and ready to - die fir it."
+Ground Truth: King gazed about him for a moment, and addressing the people said— "I hope you will all pray for me, I am guilty and ready to die for it."
+
+OCR Text: The hangman pat the rope'round his nack, ahd drew the nodse tight with unuececiary'roughness.
+Ground Truth: The hangman put the rope round his neck, and drew the noose tight with unnecessary roughness.
+
+OCR Text: - He next tied a white bag over the head, and concluded his preparation '6f the culprit by firmly tyig his' legs.
+Ground Truth: He next tied a white bag over the head, and concluded his preparation of the culprit by firmly tying his legs.
+
+OCR Text: Thisoccupied nearly five minutes.
+Ground Truth: This occupied nearly five minutes.
+
+OCR Text: He then'desc6nded and untied a string.
+Ground Truth: He then descended and untied a string.
+
+OCR Text: The heavy bang'of a board wvas heard, the rope went through the blockI with a whizzing sound, and the doom ed -man dangled at its end.
+Ground Truth: The heavy bang of a board was heard, the rope went through the block with a whizzing sound, and the doomed man dangled at its end.
+
+OCR Text: He fell abost four feet, and 'if the' rope had been eighteen inches longer he tiodld'`IAe-tnuched, the roof of the gaol.
+Ground Truth: He fell about four feet, and if the rope had been eighteen inches longer he would have touched, the roof of the gaol.
+
+OCR Text: For half a miniathdnomovement was discerni- ble in him.
+Ground Truth: For half a minute no movement was discernible in him.
+
+OCR Text: Then he "vwls seized with convulsions.
+Ground Truth: Then he was seized with convulsions.
+
+OCR Text: He drew up his feet, 'and clenched his hands, and shrugged his shoulders -ainy nahytimses, and these dying aponies kasted for fully'five' minutes.
+Ground Truth: He drew up his feet, and clenched his hands, and shrugged his shoulders many, many times, and these dying agonies lasted for fully five minutes.
+
+OCR Text: -The knot of the toga bad been p laced, or had slipped to the hack of ~his neck, and be died a fearful death from suffocatioss.
+Ground Truth: The knot of the rope had been placed, or had slipped to the back of his neck, and he died a fearful death from suffocation.
+
+OCR Text: A low- wail' ,'utside' was the only symptom of feeling.
+Ground Truth: A low wail outside was the only symptom of feeling.
+
+OCR Text: In half an hour the body was lowered and placed in a coffin'for burial 'within the gaol.
+Ground Truth: In half an hour the body was lowered and placed in a coffin for burial within the gaol.
+
+OCR Text: Thus ebded a shocking tragedy..
+Ground Truth: Thus ended a shocking tragedy.
+
+OCR Text: -Fsten's Jonr-eal.
+Ground Truth: —Freeman's Journal.

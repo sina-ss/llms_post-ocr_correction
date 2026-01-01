@@ -1,0 +1,92 @@
+OCR Text: THE TAUNTON RAILVAY DISASTER.
+Ground Truth: THE TAUNTON RAILWAY DISASTER.
+
+OCR Text: 'Y ON Safurday the Taunton Assizes opened, Mr. Justice le Grantham presiding.
+Ground Truth: ON Saturday the Taunton Assizes opened, Mr. Justice Grantham presiding.
+
+OCR Text: His lordship, in addressing the . grand jury, referred to the charge against George Rice, a- signalman, of causing the death of ten persons at Norton or Fitewarren, and said that it was undoubted that the e defendant had a duty to perform and did niot do it, and le that in consequence of his not doing so the lives of ten kg persons at least were sacrificed.
+Ground Truth: His lordship, in addressing the grand jury, referred to the charge against George Rice, signalman, of causing the death of ten persons at Norton Fitzwarren, and said that it was undoubted that the defendant had a duty to perform and did not do it, and that in consequence of his not doing so the lives of ten persons at least were sacrificed.
+
+OCR Text: The law on the point was that everyone who contracted to perform certain duties upon which the preservation of life depended, and s0 who neglected to perform those duties, and thereby caused 15 the death of any person, committed the same offence as if le he had caused the same effect by an act done.
+Ground Truth: The law on the point was that everyone who contracted to perform certain duties upon which the preservation of life depended, and who neglected to perform those duties, and thereby caused the death of any person, committed the same offence as if he had caused the same effect by an act done.
+
+OCR Text: It would I be for the jury to consider what was the state of the man's le mind when he was guilty of the offence-in other words, is whether the neglect was culpable.
+Ground Truth: It would be for the jury to consider what was the state of the man's mind when he was guilty of the offence—in other words, whether the neglect was culpable.
+
+OCR Text: He considered that 4-they should find a true bill.
+Ground Truth: He considered that they should find a true bill.
+
+OCR Text: -The grand jury retired, ,ad Jfreturned into court with a true bill against the prisoner
+Ground Truth: —The grand jury retired, and returned into court with a true bill against the prisoner.
+
+OCR Text: They made a presentment to the effect that the attention of the Government should be called to the great danger involved in allowing trains to be shunted upon the main a lines
+Ground Truth: They made a presentment to the effect that the attention of the Government should be called to the great danger involved in allowing trains to be shunted upon the main lines.
+
+OCR Text: -George Rise, sixty-three, signalman, was then :e indicted for the manslaughter of Robert Walkerand nine -other persons at Norton Fitzwarren on November 11th
+Ground Truth: —George Rice, sixty-three, signalman, was then indicted for the manslaughter of Robert Walker and nine other persons at Norton Fitzwarren on November 11th.
+
+OCR Text: - :oMr. Douglas Metcalfe and Mr. Warry prosecuted; and dI Mr. Charles Mathews defended, whilst a mumber of counsel r- watched the proceedings on behalf of the Great Western )r Company.
+Ground Truth: —Mr. Douglas Metcalfe and Mr. Warry prosecuted; and Mr. Charles Mathews defended, whilst a number of counsel watched the proceedings on behalf of the Great Western Company.
+
+OCR Text: -The prisoner pleaded not guilty
+Ground Truth: —The prisoner pleaded not guilty.
+
+OCR Text: -Noblo, the 1- driver of the goods train, wos examined, and said he was on the up line nine or ten dfinutes before the special came up.
+Ground Truth: —Noble, the driver of the goods train, was examined, and said he was on the up line nine or ten minutes before the special came up.
+
+OCR Text: The red light oln his engine had just been rernbved as the special came in sight.
+Ground Truth: The red light on his engine had just been removed as the special came in sight.
+
+OCR Text: He did not think the driver of the special could have seen witness's light at a grsater a- distance than one hundred and fifty yards, and if the red 1e light had been showing the speed of the special could not n have been materially reduced, as it is a light train, and the le rails were greasy.
+Ground Truth: He did not think the driver of the special could have seen witness's light at a greater distance than one hundred and fifty yards, and if the red light had been showing the speed of the special could not have been materially reduced, as it is a light train, and the rails were greasy.
+
+OCR Text: -Evidence was given that the prisoner sy a few months ago sustained a fracture of the ribs and is slight lacerations about the head.
+Ground Truth: —Evidence was given that the prisoner a few months ago sustained a fracture of the ribs and slight lacerations about the head.
+
+OCR Text: His hours were from a quarter-past nine a.m. to a quarter past seven p.m. in tealternate weeks.
+Ground Truth: His hours were from a quarter-past nine a.m. to a quarter past seven p.m. in alternate weeks.
+
+OCR Text: -Tovey, the telegraph cleik at Exeter, is proved apprising Rice of the dispatch of the special train.
+Ground Truth: —Tovey, the telegraph clerk at Exeter, proved apprising Rice of the dispatch of the special train.
+
+OCR Text: -Albert Allen, signalman at the Victor cross- ing, next to Norton, on the Exeter side, proved 'n receiving the same. notification, and receiving at eighteen ir minutes past one, "Line clear."
+Ground Truth: —Albert Allen, signalman at the Victor crossing, next to Norton, on the Exeter side, proved receiving the same notification, and receiving at eighteen minutes past one, "Line clear."
+
+OCR Text: -Mr. Kemp, the Norton 5 stationmaster, gave particulars as to when Rice went on d duty.
+Ground Truth: —Mr. Kemp, the Norton station-master, gave particulars as to when Rice went on duty.
+
+OCR Text: Mr. Wallington, a survivor of the first carriage, y also gave evidence,
+Ground Truth: Mr. Wallington, a survivor of the first carriage, also gave evidence.
+
+OCR Text: -Dr. Willcocics stated that three le weeks before the collision Rice was at his surgery, and he r prescribed for pains in his head.
+Ground Truth: —Dr. Willcocks stated that three weeks before the collision Rice was at his surgery, and he prescribed for pains in his head.
+
+OCR Text: -Mr. Campfield, district superintendent, said it was optional wisth the signalman d to shunt the goods train on one of the branch lines.
+Ground Truth: —Mr. Campfield, district superintendent, said it was optional with the signalman to shunt the goods train on one of the branch lines.
+
+OCR Text: This concluded the case for the prosecutionSt
+Ground Truth: This concluded the case for the prosecution.
+
+OCR Text: -Mr. Charles Mathews called no evidence onl behalf of the prisoner, but asked the jury to acquit him.
+Ground Truth: —Mr. Charles Mathews called no evidence on behalf of the prisoner, but asked the jury to acquit him.
+
+OCR Text: He said they could not h convict him for an error of judgment or exercise of faulty discretion.
+Ground Truth: He said they could not convict him for an error of judgment or exercise of faulty discretion.
+
+OCR Text: They must have it proved that he had been guilty of an act of gross culpability and criminal negli- h genre.
+Ground Truth: They must have it proved that he had been guilty of an act of gross culpability and criminal negligence.
+
+OCR Text: He also argued that the removal of the red light from the tail of the goods train was wrong.
+Ground Truth: He also argued that the removal of the red light from the tail of the goods train was wrong.
+
+OCR Text: -The judge, in >his summing-uip, said he failed to see that the prisoner was not guilty of gross negligence, but it seemed to him e that two other persons had also omitted to do their duty.
+Ground Truth: —The judge, in his summing-up, said he failed to see that the prisoner was not guilty of gross negligence, but it seemed to him that two other persons had also omitted to do their duty.
+
+OCR Text: He also complained of the goods traffic being shunfted on it the main line, and was glad the grand jury had called attention to the matter.
+Ground Truth: He also complained of the goods traffic being shunted on the main line, and was glad the grand jury had called attention to the matter.
+
+OCR Text: He hoped it would now be S altered.
+Ground Truth: He hoped it would now be altered.
+
+OCR Text: -The jury then returned a verdict of not guilty, urand Rise was acquitted.
+Ground Truth: —The jury then returned a verdict of not guilty, and Rice was acquitted.

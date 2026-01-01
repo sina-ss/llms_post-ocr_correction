@@ -1,0 +1,131 @@
+OCR Text: POLICE INTELLIGENCE.
+Ground Truth: POLICE INTELLIGENCE.
+
+OCR Text: I 0 MANSION-HOTTSE A SoxD CAS OF LuN.AOY.
+Ground Truth: MANSION-HOUSE A SAD CASE OF LUNACY.
+
+OCR Text: -Gesrge Deeamofte, a m an{of seventy-five, having the manners and appear- abbe of a gentleman, despite his very humble attire, and described as a lieutenant on half-pay in the East Middlesex militia, wsia charged with assaulting Charles Broad, of No. S7, Fenchurch-street, and threatening to stab him with a carviiig-knife.
+Ground Truth: —George Delamotte, a man of seventy-five, having the manners and appearance of a gentleman, despite his very humble attire, and described as a lieutenant on half-pay in the East Middlesex militia, was charged with assaulting Charles Broad, of No. 87, Fenchurch-street, and threatening to stab him with a carving-knife.
+
+OCR Text: -The complainant said that on the afternoon, of Saturday, the prisoner came to his luncheon-bar and called for a1, glass of ale, Lwhich he drank and paid for.
+Ground Truth: —The complainant said that on the afternoon, of Saturday, the prisoner came to his luncheon-bar and called for a glass of ale, which he drank and paid for.
+
+OCR Text: He helped liicnself to some bread and cheese while wit- ness's backwasturned,and than called for another glass of ale, for which he paid.
+Ground Truth: He helped himself to some bread and cheese while witness's back was turned, and then called for another glass of ale, for which he paid.
+
+OCR Text: Taking offence at being asked to pay for the bread and cheese, he went to the fmuther esA of the counter, and, taking up a carvina-knife wvhich lay there, threatened to rip him lip, using at the same time an opprobrious expres- sion
+Ground Truth: Taking offence at being asked to pay for the bread and cheese, he went to the further end of the counter, and, taking up a carving-knife which lay there, threatened to rip him up, using at the same time an opprobrious expression.
+
+OCR Text: He then aimed a blow at him with the knife, but a gentleman who came in at the moment seized the prisoner by the elbows from behind, and pre- vented him doing further mischief.
+Ground Truth: He then aimed a blow at him with the knife, but a gentleman who came in at the moment seized the prisoner by the elbows from behind, and prevented him doing further mischief.
+
+OCR Text: He then dropped the knife, but afterwards, on a policeman being called in to take him into custody, struck the com- plainant a blow in the face.
+Ground Truth: He then dropped the knife, but afterwards, on a policeman being called in to take him into custody, struck the complainant a blow in the face.
+
+OCR Text: He was quite sober.
+Ground Truth: He was quite sober.
+
+OCR Text: - 'he back of the prisoner's head was covered with 'blood.
+Ground Truth: —The back of the prisoner's head was covered with blood.
+
+OCR Text: On being asked to account for the wound, lie said that a mau at the police-station, thinking he (the prisoner) was about to strike him, seized him, and threw him on his back, thereby cutting his head.
+Ground Truth: On being asked to account for the wound, he said that a man at the police-station, thinking he (the prisoner) was about to strike him, seized him, and threw him on his back, thereby cutting his head.
+
+OCR Text: The hole, he added, into which he was put at the -station -was foul almost beyond endurance.
+Ground Truth: The hole, he added, into which he was put at the station was foul almost beyond endurance.
+
+OCR Text: He lad lived with Turks and b-igands for years, but was never in so loathsome a place as that in which he had spent the last two nights; it was really a disgrace to the country.
+Ground Truth: He had lived with Turks and brigands for years, but was never in so loathsome a place as that in which he had spent the last two nights; it was really a disgrace to the country.
+
+OCR Text: He was very subject to fits, and hoped the court would be moderate and gentle with him.
+Ground Truth: He was very subject to fits, and hoped the court would be moderate and gentle with him.
+
+OCR Text: On being asked if lie had any friends. he replied he had plenty in dif- ferent pasts of the country, but did not know whe- ther any of them were in town.
+Ground Truth: On being asked if he had any friends, he replied he had plenty in different parts of the country, but did not know whether any of them wore in town.
+
+OCR Text: He himself resided near Windsor, where he was well known to many officers and gentlemen.
+Ground Truth: He himself resided near Windsor, where he was well known to many officers and gentlemen.
+
+OCR Text: He was reminded by the court that he had given an address in Deptford, and was asked to write downs his place of residence, which he did.
+Ground Truth: He was reminded by the court that he had given an address in Deptford, and was asked to write down his place of residence, which he did.
+
+OCR Text: Resuming his story, he apologised for not being able to remember the name of his land- lord, as one of his fits cas coming on him then, but the address he had given would find him, for he was very wVell known there.
+Ground Truth: Resuming his story, he apologised for not being able to remember the name of his land-lord, as one of his fits was coming on him then, but the address he had given would find him, for he was very well known there.
+
+OCR Text: He could not help launghing, lie said, when lie thought of the matter.
+Ground Truth: He could not help laughing, he said, when he thought of the matter.
+
+OCR Text: He came up to town on Saturday, as lie had not a penny, to see his broker, who gave him some money and told film to call again.
+Ground Truth: He came up to town on Saturday, as he had not a penny, to see his broker, who gave him some money and told him to call again.
+
+OCR Text: That sun he meant to last him until his half-pay was dies.
+Ground Truth: That sum he meant to last him until his half-pay was due.
+
+OCR Text: He could not remember anything wrong he lied dosse.
+Ground Truth: He could not remember anything wrong he had done.
+
+OCR Text: Ties cosuplainant, as lie was leaving his house, askeid film to apologise for wheat lie had done to his wife, hut ho had done no- thing to his wife, and he was not in the habit of apologising when lie had committed no offence.
+Ground Truth: The complainant, as he was leaving his house, asked him to apologies for what he had done to his wife, but he had done nothing to his wife, and he was not in the habit of apologizing when he had committed no offence.
+
+OCR Text: On hoing asked by the bench if any surgeon had seen the wound on his head, " Ohl, no," said he, with a pa- tronising aiil "I am my own doctor; I have had mny brains knocked out once."
+Ground Truth: On being asked by the bench if any surgeon had seen the wound on his head, "Oh, no," said he, with a patronizing air, "I am my own doctor; I have had my brains knocked out once."
+
+OCR Text: -The prisoner, who was evidently deranged, was about to add something, when the alderman, stopping him, gave directions for his being placed under the care of the prison sur- geon until inquisies could be made respecting him.
+Ground Truth: —The prisoner, who was evidently deranged, was about to add something, when the alderman, stopping him, gave directions for his being placed under the care of the prison surgeon until inquiries could be made respecting him.
+
+OCR Text: - The constable in charge of the prisoner explained that fee had behaved with great violence at the Bow- lane station, and had probably received the wound in his head in ain attempt to restrain him,
+Ground Truth: —The constable in charge of the prisoner explained that he had behaved with great violence at the Bow lane station, and had probably received the wound in his head in an attempt to restrain him.
+
+OCR Text: BOW-STREET.
+Ground Truth: BOW STREET.
+
+OCR Text: OUTRAGEOUS USE OF A POsuER.
+Ground Truth: OUTRAGEOUS USE OF A POKER.
+
+OCR Text: -Tsoinas Williame Akenseead, a young man of about nineteen, u-as charged with having on the 4th instant committed a very mue-derous assault upon Samuel Lee, aged about forty, who has been ever since confined in King's College hospital.
+Ground Truth: —Thomas William Akenhead, a young man of about nineteen, was charged with having on the 4th instant committed a very murderous assault upon Samuel Lee, aged about forty, who has been ever since confined in King's College hospital.
+
+OCR Text: -The case had been remanded feo-m time to time owing to the inability of the complain. ant to leave the hospital, tie injuries inflicted being, in the opinion of tele medical attendants, of a very dangerous character.
+Ground Truth: —The case had been remanded from time to time owing to the inability of the complainant to leave the hospital, the injuries inflicted being, in the opinion of the medical attendants, of a very dangerous character.
+
+OCR Text: -The prosecutor stated that he lived in lodgings at 50, Charles-street, Drury-lane, and wals by profession the proprietor of a travelling yan.
+Ground Truth: —The prosecutor stated that he lived in lodgings at 50, Charles-street, Drury-lane, and was by profession the proprietor of a travelling van.
+
+OCR Text: The prisoner lodged in the same house, occupy- ing an adjoining room.
+Ground Truth: The prisoner lodged in the same house, occupying an adjoining room.
+
+OCR Text: On the night in question Witeless Isaid feft a half-crown on tele mantelpiece, which the prisoner hall been seen to take away.
+Ground Truth: On the night in question witness had left a half-crown on the mantelpiece, which the prisoner had been seen to take away.
+
+OCR Text: Witness asked hlin for it, saying simply, "Come, Tom, give sue tliot half-crown you took from the ehinemey-piece."
+Ground Truth: Witness asked him for it, saying simply, "Come, Tom, give me that half-crown you took from the chimney-piece."
+
+OCR Text: He declined to give it up, swore that he had not had it, and used very violent and threatening language.
+Ground Truth: He declined to give it up, swore that he had not had it, and used very violent and threatening language.
+
+OCR Text: A quarrel ensued between them, Asic-lag which the prisoner seized a poker and aimed a blow at witness's head, which instantly felled him to the ground and left him insensible.
+Ground Truth: A quarrel ensued between them, during which the prisoner seized a poker and aimed a blow at witness's head, which instantly felled him to the ground and left him insensible.
+
+OCR Text: - Police-constable 169 F deposed that lie was on the spot a few minutes after the occurrence, and found the complainant insensible and bleeding profusely froee a dreadful wound in the head.
+Ground Truth: —Police-constable 169 F deposed that he was on the spot a few minutes after the occurrence, and found the complainant insensible and bleeding profusely from a dreadful wound in the head.
+
+OCR Text: He thought both the prisoner and complainant had been drink- ing.
+Ground Truth: He thought both the prisoner and complainant had been drinking.
+
+OCR Text: le took Complainant to the hospital, and had brought him fiom there that morning, the surgeon desiring that he should be taken back directlf after the examination, as he was still too ill to leave the hospital.
+Ground Truth: He took complainant to the hospital, and had brought him from there that morning, the surgeon desiring that he should be taken back directly after the examination, as he was still too ill to leave the hospital.
+
+OCR Text: The assault was committed at about twelve o'clock at night, and a man named Jaques, who had given evidence respecting it at the first examination, had declined to attend on the present examination.
+Ground Truth: The assault was committed at about twelve o'clock at night, and a man named Jaques, who had given evidence respecting it at the first examination, had declined to attend on the present examination.
+
+OCR Text: -The prisoner said lee did not inflict the wolunds on the complainant's head.
+Ground Truth: —The prisoner said he did not inflict the wounds on the complainant's head.
+
+OCR Text: He liad been spending the evening with complainant, and they had been drink. ig freely together.
+Ground Truth: He had been spending the evening with complainant, and they had been drinking freely together.
+
+OCR Text: After this the complainant came into fie (prisoner's) room, and accused him of the theft; and when he refused to leave the room, pri- soner put him out by force, and he fell.
+Ground Truth: After this the complainant came into his (prisoner's) room, and accused him of the theft; and when he refused to leave the room, prisoner put him out by force, and he fell.
+
+OCR Text: -The case was again remanded, the complainant being taken back to King's-college-hospital.
+Ground Truth: —The case was again remanded; the complainant being taken back to King's-college-hospital.

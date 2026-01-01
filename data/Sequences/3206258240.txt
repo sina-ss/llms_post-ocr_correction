@@ -1,0 +1,53 @@
+OCR Text: I THE HANWA.Y-STREET MYSTERY.
+Ground Truth: THE HANWAY-STREET MYSTERY.
+
+OCR Text: At Marlborough-street police-coart on Tuesday, James Walker, charged with stab- bing two persons in Hanway-street, Oxford- street, named Brown and Pollard, and causing the death of the latter, a seaman, aged 21,; and further with assaulting a lad, named Edwin Pollard, by biting him on the cheek, was again'brought up.
+Ground Truth: At Marlborough-street police-court on Tuesday, James Walker, charged with stabbing two persons in Hanway-street, Oxford-street, named Brown and Pollard, and causing the death of the latter, a seaman, aged 21; and further with assaulting a lad, named Edwin Pollard, by biting him on the cheek, was again brought up.
+
+OCR Text: -A man named Neara said a woman, called "Hitog Griffin," picked up a knife, 2in. in length, and gave it to him, but he threw it away.
+Ground Truth: —A man named Neara said a woman, called "Mog Griffin," picked up a knife, 2in. in length, and gave it to him, but he threw it away.
+
+OCR Text: In answer to the solicitor, the witness said there was no blood on the handle of the knife.
+Ground Truth: In answer to the solicitor, the witness said there was no blood on the handle of the knife.
+
+OCR Text: Mr. Hudson, house surgeon at the Middlesex hospital, said the length of the wound on Pollard was 1g-in. in extent, and Ein. deep.
+Ground Truth: Mr. Hudson, house surgeon at the Middlesex hospital, said the length of the wound on Pollard was 13/8in. in extent, and 2in. deep.
+
+OCR Text: - Edwin Pollard, a lad, repeated the evidence he gave on a previous occasion, and, in answer to questions, ad- mitted, after being severely rebuked by Mr. Newton, that he had nottoldthe truth onthe previous occasion, as he had said that the prisoner met with the injury to the head by falling, whereas he got them from kicks he (witness) inflicted on him.
+Ground Truth: –Edwin Pollard, a lad, repeated the evidence he gave on a previous occasion, and, in answer to questions, admitted, after being severely rebuked by Mr. Newton, that he had not told the truth on the previous occasion, as he had said that the prisoner met with the injury to the head by falling, whereas he got them from kicks he (witness) inflicted on him.
+
+OCR Text: -The prisoner told Mr. Newton it w/as no nse asking the' witness any questions after that statement.,
+Ground Truth: —The prisoner told Mr. Newton it was no use asking the witness any questions after that statement.
+
+OCR Text: -Alfred Brown, one of the injured men, hating given some evidence, the prisoner putesome questions, his object being to-show that there had been a regolar fight or scrimmage hetween all parties, and the wit- ness, Alfred Brown, said he did not know where he was stabbed or w~ho stabbed him.
+Ground Truth: –Alfred Brown, one of the injured men, having given some evidence, the prisoner put some questions, his object being to show that there had been a regular fight or scrimmage between all parties, and the witness, Alfred Brown, said he did not know where he was stabbed or who stabbed him.
+
+OCR Text: Hie did not even at first know he was stabbed.
+Ground Truth: He did not even at first know he was stabbed.
+
+OCR Text: -Inspectot Maddocks said that when the prisoner was charged he said, "sThe villains used a knife on me, and I did not on them."
+Ground Truth: —Inspector Maddocks said that when the prisoner was charged he said, "The villains used a knife on me, and I did not on them."
+
+OCR Text: The prisoner, who had| a wound on his head, made a statement, which he (Inspector Maddocks) took down.|
+Ground Truth: The prisoner, who had a wound on his head, made a statement, which he (Inspector Maddocks) took down.
+
+OCR Text: -M~r. Newton: This is the first time, although the case has been before me three or four timnes, that I have beard anything about this statemenit.
+Ground Truth: –Mr. Newton: This is the first time, although the case has been before me three: or four times, that I have heard anything about this statement.
+
+OCR Text: It is monstrous.
+Ground Truth: It is monstrous.
+
+OCR Text: There never w/as a case worse conducted.
+Ground Truth: There never was a case worse conducted.
+
+OCR Text: Let the matter he reported.
+Ground Truth: Let the matter be reported.
+
+OCR Text: It shall not ptop here.
+Ground Truth: It shall not stop here.
+
+OCR Text: -Mr. Atkinson, partner to Mr. ~loyd, divisional surgeon of the E division, said the prisoner's wound could nlot have been inflicted by the lad's boot, wrhich he examined in coart, but with some sharp instrument.
+Ground Truth: —Mr. Atkinson, partner to Mr. Lloyd, divisional surgeon of the E division, said the prisoner's wound could not have been inflicted by the lad's boot, which he examined in court, but with some sharp instrument.
+
+OCR Text: -The prisoner, who said he was wounded in the affray, was remanded.
+Ground Truth: –The prisoner, who said he was wounded in the affray, was remanded.

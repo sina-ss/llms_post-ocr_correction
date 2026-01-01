@@ -1,0 +1,89 @@
+OCR Text: I ALLEGED ATTEMPTED PARRICIDE.
+Ground Truth: ALLEGED ATTEMPTED PARRICIDE.
+
+OCR Text: Mr. Saunders was called from the Thames Ipolice couqt on Tuesday to take the dying depositions of Michael Kelly, a labourer, of 29, Franklin-street, Bromley-by-Bow.
+Ground Truth: Mr. Saunders was called from the Thames police court on Tuesday to take the dying depositions of Michael Kelly, a labourer, of 29, Franklin-street, Bromley-by-Bow.
+
+OCR Text: - Dennis Kelly, the son of the above, who is charged with causing the injuries, was present during the examination.
+Ground Truth: –Dennis Kelly, the son of the above, who is charged with causing the injuries, was present during the examination.
+
+OCR Text: -The ins jured man said :-I live at No. 27, Franklin- street, Bromley-by-Bow.
+Ground Truth: –The injured man said: –I live at No. 27, Franklin-street, Bromley-by-Bow.
+
+OCR Text: On Saturday night I was at home when my son Dennis (the prisoner now present) came in and ordered me out.
+Ground Truth: On Saturday night I was at home when my son Dennis (the prisoner now present) came in and ordered me out.
+
+OCR Text: I told him that I had more claim to the place than he had, and we began pushingoneanothe.
+Ground Truth: I told him that I had more claim to the place than he had, and we began pushing one another.
+
+OCR Text: I don't know whether it was a hit or a kick I received, but it was either one or the other.
+Ground Truth: I don't know whether it was a hit or a kick I received, but it was either one or the other.
+
+OCR Text: The prisoner was the only person inthe room atthe time, and it was' he who either hit or kicked me.
+Ground Truth: The prisoner was the only person in the room at the time, and it was he who either hit or kicked me.
+
+OCR Text: It hurt me very much.
+Ground Truth: It hurt me very much.
+
+OCR Text: I believe my son was sober.
+Ground Truth: I believe my son was sober.
+
+OCR Text: I had had nothing at all to drink.
+Ground Truth: I had had nothing at all to drink.
+
+OCR Text: I was anite well up to the time, and it was the kickeor hit I received t~hat iade me ill.
+Ground Truth: I was quite well up to the time, and it was the kick or hit I received that made me ill.
+
+OCR Text: I had had no quarrel with my son for three or four weeks.
+Ground Truth: I had had no quarrel with my son for three or four weeks.
+
+OCR Text: My son is 19 years of age and lives at home, but has not been doing any work for a good while.
+Ground Truth: My son is 19 years of age and lives at home, but has not been doing any work for a good while.
+
+OCR Text: I have been keeping him.
+Ground Truth: I have been keeping him.
+
+OCR Text: -In cross-examination by the prisoner the prosecutor said: I did not fall off the chair and injure myself.
+Ground Truth: —In cross-examination by the prisoner the prosecutor said: I did not fall off the chair and injure myself.
+
+OCR Text: I was not blind drunk, or anything like it.
+Ground Truth: I was not blind drunk, or anything like it.
+
+OCR Text: I did go to sweep the crockeryware off the side.
+Ground Truth: I did go to sweep the crockery ware off the side.
+
+OCR Text: -The deposition having been read over to the injured man and his mark affixed, the prisoner was brought back to the court and remanded for a week.
+Ground Truth: –The deposition having been read over to the injured man and his mark affixed, the prisoner was brought back to the court and remanded for a week.
+
+OCR Text: DIscovERY OF ExPLosIvEs IN LoNDoN.
+Ground Truth: DISCOVERY OF EXPLOSIVES IN LONDON.
+
+OCR Text: -A discovery of a number of shells and hand grenades has been made in Stoke Newington.
+Ground Truth: –A discovery of a number of shells and hand grenades has been made in Stoke Newington.
+
+OCR Text: While two labourers were digging on the site of an old cowshed' they found about two dozen of these missiles, which afterwards fell into the hands of a number of boys, by whom they were distributed.
+Ground Truth: While two labourers were digging on the site of an old cowshed they found about two dozen of these missiles, which afterwards fell into the hands of a number of boys, by whom they were distributed.
+
+OCR Text: A boy who became possessed of one ot them placed it inside a washhouse copper, where it quickly ex- ploded, doing great damage.
+Ground Truth: A boy who became possessed of one of them placed it inside a washhouse copper, where it quickly exploded, doing great damage.
+
+OCR Text: Another shell also exploded in the street after being thrown down by a boy.
+Ground Truth: Another shell also exploded in the street after being thrown down by a boy.
+
+OCR Text: It has since been ascertained that many years ego the house near the cowshed in which the projectiles were found was occupied retired commander of the Royal Navy, who constructed a grotto which was mainly composed of warlike missiles, from some of which the charges had probably not been drawtn.
+Ground Truth: It has since been ascertained that many years ago the house near the cowshed in which the projectiles were found was occupied retired commander of the Royal Navy, who constructed a grotto which was mainly composed of warlike missiles, from some of which the charges had probably not been drawn.
+
+OCR Text: THa AcTION AeAINST LORn PERTE,
+Ground Truth: THE ACTION AGAINST LORD PERTH.
+
+OCR Text: -The hearinlgof the case of "todwick v. the Earl of Perth and others " was concluded in the Queen's Bench division on Thursday.
+Ground Truth: —The hearing of the case of “Lodwick v. the Earl of Perth and others" was concluded in the Queen's Bench division on Thursday.
+
+OCR Text: The action was to recover 1001., which the plaintiff paid for shares in the Carriage Co.. operative Supply association, by reason, as he alleged, of misrepresentations in the company's prospectus, issued in 1880.
+Ground Truth: The action was to recover 100l., which the plaintiff paid for shares in the Carriage Co-operative Supply association, by reason, as he alleged, of misrepresentations in the company's prospectus, issued in 1880.
+
+OCR Text: The jury found a verdict for the plaintiff against. nil the defendants, and judgment was' given accordingly against all of them except Lord Perth, as to whom the plaintiff has to move for judgment.
+Ground Truth: The jury found a verdict for the plaintiff against all the defendants, and judgment I was given accordingly against all of them except Lord Perth, as to whom the plaintiff has to move for judgment.
+
+OCR Text: Execution against the other defeudants wiss blays4 PFa .wcO .
+Ground Truth: Execution against the other defendants was stayed for a week.

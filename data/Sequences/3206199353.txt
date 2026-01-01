@@ -1,0 +1,44 @@
+OCR Text: DEATH IN A W.NSHt-HOUSEL
+Ground Truth: DEATH IN A WASH-HOUSE.
+
+OCR Text: - On Tuesday, Mbr. W. Carter heldl an inquest, at the Tiinity Arms tayern, News_ ingto, on the body of Susan Hobbs, aged eighty-eight years, who was foamd dead in a cellar or wash-house, at 11, SI an stree,.Dover-road.
+Ground Truth: —On Tuesday, Mr. W. Carter held an inquest, at the Trinity Arms tavern, Newington, on the body of Susan Hobbs, aged eighty-eight years, who was found dead in a cellar or wash-house, at 11, Swan-street, Dover-road.
+
+OCR Text: Mrs. Cutler, the deceease4ds daughter, stated that her niotlier was in the recelpt of 6s. Gd. weekly from the parish of Gravesend, but for the art five mnoiths she had beei residing with witness, being Infirm and incapable of assisting herself, owin g to her ad- vanced age.
+Ground Truth: Mrs. Cutler, the deceased's daughter, stated that her mother was in the receipt of 1s. 6d. weekly from the parish of Gravesend, but for the act five months she had been residing with witness, being Infirm and incapable of assisting herself, owing to her advanced age.
+
+OCR Text: NYitness rented the hause, which contained seven rooms, and they were chiesly let out to lodgers.
+Ground Truth: Witness rented the house, which contained seven rooms, and they were chiefly let out to lodgers.
+
+OCR Text: The deceased lived in an underground. back-room; and on Sunday morning last witness found the deceased com. - plaining ot difficulty in breathing.
+Ground Truth: The deceased lived in an underground back-room; and on Sunday morning last witness found the deceased complaining of difficulty in breathing.
+
+OCR Text: Sie gave her a little warm brandy and water, which seemed to relieve her.
+Ground Truth: She gave her a little warm brandy, and water, which seemed to relieve her.
+
+OCR Text: Shortly afterwards witness went to her, and discovered .that the deceased was dead and cold.
+Ground Truth: Shortly afterwards witness went to her, and discovered that the deceased was dead and cold.
+
+OCR Text: No imedical man was called to see her before or after death.
+Ground Truth: No medical man was called to see her before or after death.
+
+OCR Text: The officer said that when he entered the place where the dead body was lying he was nearly suIlocated by the dreadful efflui vium which filled the rooi.
+Ground Truth: The officer said that when he entered the place where the dead body was lying he was nearly suffocated by the dreadful effluvium which filled the room.
+
+OCR Text: There was a sink ia the corner that conmuniicated with the comnion sewer, and the placeaseemied to hint to be more like a cellar or wash- house.
+Ground Truth: There was a sink in the corner that communicated with the common sewer, and the place seemed to him to be more like a cellar or wash house.
+
+OCR Text: It was quite unfit for a human person to sleep in,, more especially an aged woman like the deceased.
+Ground Truth: It was quite unfit for a human person to sleep in, more especially an aged woman like the deceased.
+
+OCR Text: _ Coroner. Coeald lot a better place be found for your aged mother to sleep in ?
+Ground Truth: —Coroner: Could not a better place be found for your aged mother to sleep in?
+
+OCR Text: -Mrs. Cutler: No, sir; and she seemed veryhmappy theie.
+Ground Truth: —Mrs. Cutler: No, sir; and she seemed very happy there.
+
+OCR Text: -Coroner: You have tendered yourself liable, by tie Metropolitan Building Act, which camue into operation on the 1st of July, 1846, to a fine of 20s, every day thaut such a place is occupied otherwise than as a warehosee or store-room
+Ground Truth: —Coroner: You have rendered yourself liable, by the Metropolitan Building Act, which came into operation on the 1st of July, 1846, to a fine of 20s. every day that such a place is occupied otherwise than as a warehouse or store-room.
+
+OCR Text: -The jury concurred in the observatiojsl of the coroner, and returned a verdict of " Natural dea ."
+Ground Truth: —The jury concurred in the observations of the coroner, and returned a verdict of "Natural death."

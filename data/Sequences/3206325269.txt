@@ -1,0 +1,128 @@
+OCR Text: AWlFrUL TRAGEDY NEAR BLACKBURN.,
+Ground Truth: AWFUL TRAGEDY NEAR BLACKBURN.
+
+OCR Text: A CHILD OUTRAGED, MURDERED, AND CUT TO PIECES.
+Ground Truth: A CHILD OUTRAGED, MURDERED, AND CUT TO PIECES.
+
+OCR Text: On Thursday morning, i Mrs. White, residing at Eastwell-terrace, Blackburn, discovered in a field, about 100 yards from Whalley-road, the body of a girl.
+Ground Truth: On Thursday morning, a Mrs. White, residing at Eastwell-terrace, Blackburn, discovered in a field, about 100 yards from Whalley-road, the body of a girl.
+
+OCR Text: The head, arms, and legs had been cut off and taken away, the trunk only which was wrapped in a newspaper, having been left.
+Ground Truth: The head, arms, and legs had been cut off and taken away, the trunk only, which was wrapped in a newspaper, having been left.
+
+OCR Text: From the condition of the trunk it was evident that a criminal assault had been committed prior to the murder.
+Ground Truth: From the condition of the trunk it was evident that a criminal assault had been committed prior to the murder.
+
+OCR Text: The discovery was soon noised abroad, and created considerable consternation in the town.
+Ground Truth: The discovery was soon noised abroad, and created considerable consternation in the town.
+
+OCR Text: Inquiries made by the police authorities elicited the fact that on Tuesday Emily Holland. daughter of James Holland, a meschanic, residing at 110, Mossstreet, and aged seven years, left home at a quarterpast four o'clock in the afternoon, and had not sin-e returned.
+Ground Truth: Inquiries made the police authorities elicited the fact that on Tuesday Emily Holland, daughter of James Holland, a mechanic, residing at 110, Moss-street, and aged seven years, left home at a quarter-past four o'clock in the afternoon, and had not since returned.
+
+OCR Text: Soon after leaving home she was sent, according to a story of her playmates, by a man to purchase some tobacco for him at a shop in the neighbourhood of her parents' house.
+Ground Truth: Soon after leaving home she was sent, according to a story of her playmates, by a man to purchase some tobacco for him at a shop in the neighbourhood of her parents' house.
+
+OCR Text: The man is described as being 40 years of age, 5ft. 6in. or 7in. in height, of fresh complexion, with dark hair, slight whiskers if any, and dressed in a dark mixture cloth coat, dark vest and trowsers, and clogs.
+Ground Truth: The man is described as being 40 years of age, 5ft. 6in. or 7in. in height, of fresh complexion, with dark hair, slight whiskers if any, and dressed in a dark mixture cloth coat, dark vest and trowsers, and clogs.
+
+OCR Text: From some hair found about the trunk, it is believed to be the body of the girl Holland, who is supposed to have been decoyed away, ravished. and then butchered in the inhuman manner described.
+Ground Truth: From some hair found about the trunk, it is believed to be the body of the girl Holland, who is supposed to have been decoyed away, ravished, and then butchered in the inhuman manner described.
+
+OCR Text: On Thursday afternoon the police found the legs of the murdered child in a drain at a place called Cunliffe, in the township of Rishton, about a mile and a half from the scene of the tragedy.
+Ground Truth: On Thursday afternoon the police found the legs of the murdered child in a drain at a place called Cunliffe, in the township of Rishton, about a mile and a half from the scene of the tragedy.
+
+OCR Text: A tributary of the Blakewater runs close bv where the body was found, and it is supposed that the villain, after doing his "bbutchering "work with a hatchet, washed the body in the stream.
+Ground Truth: A tributary of the Blake-water runs close by where the body was found, and it is supposed that the villain, after doing his "butchering "work with a hatchet, washed the body in the stream.
+
+OCR Text: On Friday Mr. Coroner Hargreaves opened an inquest at Blackburn town hall on the body of the child, and which is supposed to be that of Emily Holland, aged seven years, the daughter of John Holland, mechanic, of 110, Moss-street.
+Ground Truth: On Friday Mr. Coroner Hargreaves opened an inquest at Blackburn town hall on the body of the child, and which is supposed to be that of Emily Holland, aged seven years, the daughter of John Holland, mechanic, of 110, Moss-street.
+
+OCR Text: Mary Ellen Eccles, a girl 12 years of age, deposed to spearking to Emily Holland shortly' after four o'clock, in Birley-street, near her residence, and she said she was going for half an ounce of tobacco for a man in the street-a man wearing a mixture coat, black dirty trowsers, and with clogs cut open and down at the heel.
+Ground Truth: Mary Ellen Eccles, a girl 12 years of age, deposed to speaking to Emily Holland shortly after four o'clock, in Birley-street, near her residence, and she said she was going for half an ounce of tobacco for a man in the street—a man wearing a mixture coat, black dirty trowsers, and with clogs cut open and down at the heel.
+
+OCR Text: Elizabeth Holland said she had seen the trunk of the body at the town hall, aeid she was certain it was that of her child.
+Ground Truth: Elizabeth Holland said she had seen the trunk of the body at the town hall, and she was certain it was that of her child.
+
+OCR Text: She could tell, because she was small made, with little bones.
+Ground Truth: She could tell, because she was small made, with little bones.
+
+OCR Text: They could almost count the ribs on her skin.
+Ground Truth: They could almost count the ribs on her skin.
+
+OCR Text: She had never seen her daughter since she left home atone on Tuesday.
+Ground Truth: She had never seen her daughter since she left home at one on Tuesday.
+
+OCR Text: Dr. Maitland said he had examined the trunk of the body of a female child, about seven or eight years of age ; also the legs, one of which, the right leg, corresponded with the trunk.
+Ground Truth: Dr. Maitland said he had examined the trunk of the body of a female child, about seven or eight years of age; also the legs, one of which, the right leg, corresponded with the trunk.
+
+OCR Text: The body was smeared with blood and covered with hair.
+Ground Truth: The body was smeared with blood and covered with hair.
+
+OCR Text: He was satisfied that the child had been abused before the murder.
+Ground Truth: He was satisfied that the child had been abused before the murder.
+
+OCR Text: The legs and arms had been cut off, and the thigh bones broken and smashed.
+Ground Truth: The legs and arms had been cut off, and the thigh bones broken and smashed.
+
+OCR Text: A good-sized sharp knife had no doubt been used.
+Ground Truth: A good-sized sharp knife had no doubt been used.
+
+OCR Text: It was quite possible thlat the murderer had cut the throat of the child first, then carried the body away, and afterwards severed it.
+Ground Truth: It was quite possible that the murderer had cut the throat of the child first, then carried the body away, and afterwards severed it.
+
+OCR Text: There were two distinct cuts on the windpipe, one going right through.
+Ground Truth: There were two distinct cuts on the windpipe, one going right through.
+
+OCR Text: It was desirable to make a post-mortem examination.
+Ground Truth: It was desirable to make a post-mortem examination.
+
+OCR Text: Richard Fairclough deposed to finding the legs of the child at Ri8hton.
+Ground Truth: Richard Fairclough deposed to finding the legs of the child at Rishton.
+
+OCR Text: They were wrapped in two copies of the Preston Bcrald.
+Ground Truth: They were wrapped in two copies of the Preston Herald.
+
+OCR Text: Police-constable Rostron gave evidence as to taking possession of the trunk of the body.
+Ground Truth: Police-constable Rostron gave evidence as to taking possession of the trunk of the body.
+
+OCR Text: It was folded in two copies of the Prestos> Berald, slated Match the 11th, 1876, and March t a 18th, 1876.
+Ground Truth: It was folded in two copies of the Preston Herald, dated Match the 11th, 1876, and March the 18th, 1876.
+
+OCR Text: In the parcels -were some dark hairs, which had evidently been cut or torn from somebody.
+Ground Truth: In the parcels were some dark hairs, which had evidently been cut or torn from somebody.
+
+OCR Text: A few white ones were amongst them.
+Ground Truth: A few white ones were amongst them.
+
+OCR Text: A Juror remarked that the newspapers being in consecutive order pointed to the fact that the murderer was not a tramp.
+Ground Truth: A Juror remarked that the newspapers being in consecutive order pointed to the fact that the murderer was not a tramp.
+
+OCR Text: -Chief-constable Potts said they had evidence that the man in wh'bse company she was seen was a tramp.
+Ground Truth: —Chief-constable Potts said they had evidence that the man in whose company she was seen was a tramp.
+
+OCR Text: -A Juror expressed his belief that the papers had been bought at some shop on the way to Brooklionse.
+Ground Truth: —A Juror expressed his belief that the papers had been bought at some shop on the way to Brookhouse.
+
+OCR Text: The father of Emily Holland was next called, and stated his belief that the remains were those of his daughter Emily.
+Ground Truth: The father of Emily Holland was next called, and stated his belief that the remains were those of his daughter Emily.
+
+OCR Text: The hair found in the papers corresponded with that of his daughter, dark brown.
+Ground Truth: The hair found in the papers corresponded with that of his daughter, dark brown.
+
+OCR Text: The inquiry was then adiourned.
+Ground Truth: The inquiry was then adjourned.
+
+OCR Text: Three tramps were arrested on Friday, but as thev were able satisfactorily to account for themselves thev were discharged.
+Ground Truth: Three tramps were arrested on Friday, but as they were able satisfactorily to account for themselves they were discharged.
+
+OCR Text: Neither head, armsn nor clothing of the child had been found up to yesterday.
+Ground Truth: Neither head, arms, nor clothing of the child had been found up to yesterday.
+
+OCR Text: Dr. Maitland on Friday made a post-mortem examination of the deceased, and in her stomach found potato peelings, ham, and seeds of figs, food which Emily eollandhadfor dinner on Monday.
+Ground Truth: Dr. Maitland on Friday made a post-mortem examination of the deceased, and in her stomach found potato peelings, ham, and seeds of figs, food which Emily Holland had for dinner on Monday.
+
+OCR Text: The doctor states that as the food would have digested in four hours the child must have been murdered before dark on Tuesday night.,
+Ground Truth: The doctor states that as the food would have digested in four hours the child must have been murdered before dark on Tuesday night.
+
+OCR Text: This clearly established the identity.
+Ground Truth: This clearly established the identity.

@@ -1,0 +1,77 @@
+OCR Text: THE DIURDER BY A MOTHER.,
+Ground Truth: THE MURDER BY A MOTHER.
+
+OCR Text: On Tuesday Mr. Manning held an inquiry at St. George's Hospital as to the death of George Durrant, aged three years, who expired in the hospital on the 31st nlt. from the effects of injuries he received at the hands of his mother on December 24.
+Ground Truth: On Tuesday Mr. Manning held an inquiry at St. George's Hospital as to the death of George Durrant, aged three years, who expired in the hospital on the 31st ult. from the effects of injuries he received at the hands of his mother on December 24.
+
+OCR Text: Frederick Durrant, a coachman, of 5, Cornwall-mews, South Kensington, said the deceased was his Son, and he saw him in good health on the 24th ult., at half-past two in the afternoon.
+Ground Truth: Frederick Durrant, a coachman, of 5, Cornwall-mews, South Kensington, said the deceased was his son, and he saw him in good health on the 24th ult., at half-past two in the afternoon.
+
+OCR Text: He next saw him at nine o'clock on the following morning, when he was in the hospital.
+Ground Truth: He next saw him at nine o'clock on the following morning, when he was in the hospital.
+
+OCR Text: Witness knew nothing of the occurrence.
+Ground Truth: Witness knew nothing of the occurrence.
+
+OCR Text: -Frederick Durrant, a lad of 14 years, said that at about half-past two on the afternoon of the 24th, he and his father went out together, leaving the deceased at home with his three sisters.
+Ground Truth: –Frederick Durrant, a lad of 14 years, said that at about half-past two on the afternoon of the 24th, he and his father went out together, leaving the deceased at home with his three sisters.
+
+OCR Text: On returning home at half-past five he heard the deceased crying.
+Ground Truth: On returning home at half-past five he heard the deceased crying.
+
+OCR Text: He ran upstairs to the first floor front room, anw on entering found him running about with his throat cut.
+Ground Truth: He ran upstairs to the first floor front room, and on entering found him running about with his throat cut.
+
+OCR Text: He carried him to the surgery of Dr. Tyrrell, who, on hearing of the circumstances of the case, sent for a constable, by whom the child was conveyed to the hospital.
+Ground Truth: He carried him to the surgery of Dr. Tyrrell, who, on hearing of the circumstances of the case, sent for a constable, by whom the child was conveyed to the hospital.
+
+OCR Text: Witness returned home, and found his sisters there, but his mother was gone.
+Ground Truth: Witness returned home, and found his sisters there, but his mother was gone.
+
+OCR Text: In answer to the coroner, the witness said the deceased's head fell back while he was carrying him to the doctor's.
+Ground Truth: In answer to the coroner, the witness said the deceased's head fell back while he was carrying him to the doctor's.
+
+OCR Text: W-itness did not know at wlat time his father came home that night.
+Ground Truth: Witness did not know at what time his father came home that night.
+
+OCR Text: He had not seen his mother since the 24th ult., neither did he think his father had.
+Ground Truth: He had not seen his mother since the 24th ult., neither did he think his father had.
+
+OCR Text: The deceased spoke very plainly when he told witness of his mother havingeut his throat.
+Ground Truth: The deceased spoke very plainly when he told witness of his mother having cut his throat.
+
+OCR Text: -- Inspector White, T division, stationed 4Kensington, said that at 5.40 on the 24th ult. a wolsan caine to the police-station and said, " I have murdered my child."
+Ground Truth: —Inspector White, T division, stationed at Kensington, said that at 5.40 on the 24th ult. a woman came to the police station and said, "I have murdered my child."
+
+OCR Text: Witness asked her her name, and she replied, "Louisa Durrant. I live at 5, Cornwall-suevs."
+Ground Truth: Witness asked her, her name, and she replied, "Louisa Durrant. I live at 5, Cornwall-mews."
+
+OCR Text: Witness asked her if her statement was true, and she said, " Yes I did it by cutting its threat."
+Ground Truth: Witness asked her if her statement was true, and she said, “Yes; I did it by cutting its throat."
+
+OCR Text: Witness then sent a constable to the address given to make inquiries, and while he was gone the woman jumped up from her seat and said, "I am jealous of my husband. Will God forgive me for this awful sin? I can hear hin crying now. Myb husband has had a child by another womnan. What will they do? Will it be the gallows? "
+Ground Truth: Witness then sent a constable to the address given to make inquiries, and while he was gone the woman jumped up from her seat and said, "I am jealous of my husband. Will God forgive me for this awful sin? I can hear him crying now. My husband has had a child by another woman. What will they do? Will it be the gallows?"
+
+OCR Text: -By the Coroner: The wonman made the statement quite voluntarily, and witness did not have time to caution her.
+Ground Truth: –By the Coroner: The woman made the statement quite voluntarily, and witness did not have time to caution her.
+
+OCR Text: She was perfectly sober, but very much excited, and appeared to be in great distress
+Ground Truth: She was perfectly sober, but very much excited, and appeared to be in great distress.
+
+OCR Text: -Sergearit W. Brand, of the Criminal Investigation Department, stated that, from instructions received from the previous witness, he proceeded to 5, Cornwall-mews, and there found two children sitting in the first floor front room, cryisg.
+Ground Truth: —Sergeant W. Brand, of the Criminal Investigation Department, stated that, from instructions received from the previous witness, he proceeded to 5, Cornwall-mews, and there found two children sitting in the first floor front room, crying.
+
+OCR Text: The shirt (produced) was lying on the table saturated with blood, and by its side was a razor, half open and also stained with blood.
+Ground Truth: The shirt (produced) was lying on the table saturated with blood, and by its side was a razor, half open and also stained with blood.
+
+OCR Text: There was also a large quantity of blood about the floor.
+Ground Truth: There was also a large quantity of blood about the floor.
+
+OCR Text: -Police-constable Elias Taylor, 234 T, said he was on duty in tho Gloecester-load when apage-boycmll edhim toDr. Tyrrell's surgery, and on proceeding there he found thedeceased with his throat cut, and in answer to his questions, the child told him his mother had cut his throat.
+Ground Truth: —Police-constable Elias Taylor, 234 T, said he was on duty in the Gloucester-road when a page-boy called him to Dr. Tyrrell's surgery, and on proceeding there he found the deceased with his throat cut, and in answer to his questions, the child told him his mother had cut his throat.
+
+OCR Text: He conveyed the child to the hospital, and having left him there, proceeded to the house 5, Cornwalimews, where he found another constable, who told him that the woman had given herself up.
+Ground Truth: He conveyed the child to the hospital, and having left him there, proceeded to the house 5, Cornwall-mews, where he found another constable, who told him that the woman had given herself up.
+
+OCR Text: -The Coroner summed up the evidence, andi after 15 minutes' deliberation its private, the ju'y returned a verdict of " Wilful murder against Louisa Durrant, the motluer."
+Ground Truth: —The Coroner summed up the evidence, and after 15 minutes' deliberation in private, the jury returned a verdict of “Wilful murder against Louisa Durrant, the mother."

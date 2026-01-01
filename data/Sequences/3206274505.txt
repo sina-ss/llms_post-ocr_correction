@@ -1,0 +1,62 @@
+OCR Text: BATERSEA WIFE MURDER.
+Ground Truth: BATTERSEA WIFE MURDER.
+
+OCR Text: Samuel Haines Harvell, 42. dealer, was indicted at the old Bailey, on Thursday, for the wilful murder of his wife.
+Ground Truth: Samuel Haines Harvell, 42, dealer, was indicted at the Old Bailey, on Thursday, for the wilful murder of his wife.
+
+OCR Text: -Mr. ForrrstFulton and Mr. Avory prosecuted; and Mr. Bodkin defended.
+Ground Truth: —Mr. Forrest Fulton and Mr. Avory prosecuted; and Mr. Bodkin defended.
+
+OCR Text: -The occur- rence took place in the Plough-road, Battersea.
+Ground Truth: —The occurrence took place in the Plough-road, Battersea.
+
+OCR Text: Prisoner was the manager of a business in the York-road and of another in the Plough-road.
+Ground Truth: Prisoner was the manager of a business in the York-road and of another in the Plough-road.
+
+OCR Text: Evidence was given to the effect that in November last the prisoner parchased a revolver from wpawnbroker-a friend of his-in the York-road, and a retired constable deposed that in July last the prisoner instructed him to watch his wife, who, he said, was in the habit of going out in the evening at about seven o'clock.
+Ground Truth: Evidence was given to the effect that in November last the prisoner purchased a revolver from a pawnbroker—a friend of his—in the York-road, and a retired constable deposed that in July last the prisoner instructed him to watch his wife, who, he said, was in the habit of going out in the evening at about seven o'clock.
+
+OCR Text: The prisoner afterwards told him that -he should not-require his ser- vices again, as the wvoman had gone away, and " there was a good riddance of liar."~ ~ ~ ~~~~er
+Ground Truth: The prisoner afterwards told him that he should not require his services again, as the woman had gone away, and "there was a good riddance of her."
+
+OCR Text: Setjeant Hudson deposed that the pri- soner came into the Battersea police- station at about half-past eight in the morning, and said that he had shot his wife.
+Ground Truth: Serjeant Hudson deposed that the prisoner came into the Battersea police-station at about half-past eight in the morning, and said that he had shot his wife.
+
+OCR Text: He asked for a piece of paper to write to his brother, and? taking the ri- velver frombispocket, said, "Here's the revolver; it is labded in three cham- bers."
+Ground Truth: He asked for a piece of paper to write to his brother, and, taking the revolver from his pocket, said, "Here's the revolver; it is loaded in three chambers."
+
+OCR Text: Witness asked if his wife was dead, and he said, s" I don't know."
+Ground Truth: Witness asked if his wife was dead, and he said, "I don't know."
+
+OCR Text: Prisoner wrote on. the paper asking his brother to go to 17, Plough-road, and take charge of the pince.
+Ground Truth: Prisoner wrote on the paper asking his brother to go to 17, Plough-road, and take charge of the place.
+
+OCR Text: He also asked his brother to take care of his children.
+Ground Truth: He also asked his brother to take care of his children.
+
+OCR Text: Inspector Milloney said two of the chambers of the revolver had been re- cently. disclharged.
+Ground Truth: Inspector Milloney said two of the chambers of the revolver had been recently discharged.
+
+OCR Text: The deceased was founddead in bed.
+Ground Truth: The deceased was found dead in bed.
+
+OCR Text: She had been shot through the head.
+Ground Truth: She had been shot through the head.
+
+OCR Text: When charged with the murder piisoner said, " Yes, that's ai right."
+Ground Truth: When charged with the murder prisoner said, "Yes, that's all right."
+
+OCR Text: I I The medical evidence went to show that deceased was shot whileasleep, and that she had been dead three or four hours when disooveted.
+Ground Truth: The medical evidence went to show that deceased was shot while asleep, and that she had been dead three or four hours when discovered.
+
+OCR Text: She had been shot through the temple.
+Ground Truth: She had been shot through the temple.
+
+OCR Text: The jury, after about an hour's delibe- ration, found the prisoner " Guilty," but recommended him to mercy on account of the medical evidence as te the state of his mind
+Ground Truth: The jury, after about an hour's deliberation, found the prisoner “Guilty”, but recommended him to mercy on account of the medical evidence as to the state of his mind.
+
+OCR Text: Prisoner had nothing to say, he said, why sentence should not be passed.
+Ground Truth: Prisoner had nothing to say, he said, why sentence should not be passed.
+
+OCR Text: Mr. Justice Day sentenced prisoner to death, and said the recommendation shouldbeforwsardedto the proper quarter.
+Ground Truth: Mr. Justice Day sentenced prisoner to death, and said the recommendation should be forwarded to the proper quarter.

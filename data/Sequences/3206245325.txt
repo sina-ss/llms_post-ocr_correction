@@ -1,0 +1,47 @@
+OCR Text: I CHARGE OF WILFUL BIURDE R.
+Ground Truth: CHARGE OF WILFUL MURDER.
+
+OCR Text: harlstte Cuttcr, aged 23; an unmarried woman, was indicted at the Old Bailey on Thursday, for the wilful murder of her I male illegitimate child.
+Ground Truth: Charlotte Cutler, aged 23, an unmarried woman, was indicted at the Old Bailey on Thursday, for the wilful murder of her male illegitimate child.
+
+OCR Text: The prisoner was admitted into the Kingston union work- house on the 3rd of June, and the child was horn next morning.
+Ground Truth: The prisoner was admitted into the Kingston union workhouse on the 3rd of June, and the child was horn next morning.
+
+OCR Text: On the 2nd of July she was discharged fronm the union, taking the child with her, and it was stated that at this time it appeared well and hearty.
+Ground Truth: On the 2nd of July she was discharged from the union, taking the child with her, and it was stated that at this time it appeared well and hearty.
+
+OCR Text: The prisoner, after leaving the workhouse, called at a public-house at Norbiton.
+Ground Truth: The prisoner, after leaving the workhouse, called at a public-house at Norbiton.
+
+OCR Text: She left in the afternoon with her child, which was never again seen alive.
+Ground Truth: She left in the afternoon with her child, which was never again seen alive.
+
+OCR Text: On the 18th of Jully the body of a child was discovered in a ditch at Mortlake, stud the case for the prosecution seas that the prisoner had wil- fully caused the child's death by throwing it into the ditch.
+Ground Truth: On the 18th of July the body of a child was discovered in a ditch at Mortlake, and the case for the prosecution was that the prisoner had wilfully caused the child's death by throwing it into the ditch.
+
+OCR Text: Several articles of cloth- ing were found on the body of the child, which were identified by the nurse of the workhouse.
+Ground Truth: Several articles of clothing were found on the body of the child, which were identified by the nurse of the workhouse.
+
+OCR Text: When first asked what had become of her child, she replied, "It's all light," and said that she had sent it to Weybride.
+Ground Truth: When first asked what had become of her child, she replied, "It's all right," and said that she had sent it to Weybridge.
+
+OCR Text: She afterwards said that as sho was going home with the child, she met a woman near the bridge at Mortlake, and she gave her a shilling to take care of it, and se went away with it ; she did riot knowwlhat becarieof the child afterwards.
+Ground Truth: She afterwards said that as she was going home with the child, she met a woman near the bridge at Mortlake, and she gave her a shilling to take care of it, and she went away with it; she did not know what became of the child afterwards.
+
+OCR Text: She afterwards inquired if a man, whose name she mentioned, and who she said was the father of her child, was in trouble, and when she was told lie was not she said that he ought to have been, as lie had taken charge of the child.
+Ground Truth: She afterwards inquired if a man, whose name she mentioned, and who she said was the father of her child, was in trouble, and when she was told he was not she said that he ought to have been, as he had taken charge of the child.
+
+OCR Text: -Dr. Mullenh, a sur- geon, practising at Mortlake, spoke to the condition of the child, and said lie was un- able to state what was the cause of death.
+Ground Truth: —Dr. Mullens, a surgeon, practising at Mortlake, spoke to the condition of the child, and said he was unable to state what was the cause of death.
+
+OCR Text: H6 added that the child was 23 inches long, and lie believed that it waan from four to six mouths old. and he thought it highly improbable that a child only a month old should attain the length mentioned.
+Ground Truth: He added that the child was 23 inches long, and he believed that it was from four to six months old, and he thought it highly improbable that a child only a month old should attain the length mentioned.
+
+OCR Text: -Mr. Warner Sleigh submitted that upon this evidence there was no case to go to the jury, as there was nothing to contradict the suggestion that the prisoner's child was alive at the resent moment.
+Ground Truth: —Mr. Warner Sleigh submitted that upon this evidence there was no case to go to the jury, as there was nothing to contradict the suggestion that the prisoner's child was alive at the present moment.
+
+OCR Text: -The learned judge declined to stop the else, and Mr. Sleigh called Dr. Rogers, the medical officer of the Strand union, who stated that it was a very extraordinary ccurrence for n child a month old to be 2: inches long; and lie was of opinion, from the evidence in this case, that the child found in the ditch was at least three months old.
+Ground Truth: –The learned judge declined to stop the case, and Mr. Sleigh called Dr. Rogers, the medical officer of the Strand union, who stated that it was a very extraordinary occurrence for a child a month old to be 23 inches long; and he was of opinion, from the evidence in this case, that the child found in the ditch was at least three months old.
+
+OCR Text: -The jury in the result "Acquitted" the prisoner.
+Ground Truth: –The jury in the result "Acquitted" the prisoner.

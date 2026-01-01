@@ -1,0 +1,80 @@
+OCR Text: I MIDDLESEX SESSIONS.,
+Ground Truth: MIDDLESEX SESSIONS.
+
+OCR Text: The June sessions commenced on Monday, at the Guildhaal, Westminster.
+Ground Truth: The June sessions commenced on Monday, at the Guildhall, Westminster.
+
+OCR Text: The calendar contained the names of 54 prisoners for trial; 47 were charged with felony and 7 with miedemeanour.
+Ground Truth: The calendar contained the names of 54 prisoners for trial; 47 were charged with felony and 7 with misdemeanor.
+
+OCR Text: TnE ROBBERY AT SIB C. NAFrcmS.
+Ground Truth: THE ROBBERY AT SIR C. NAPIER'S.
+
+OCR Text: -EizUneek Jenkins, fiftyfour, a matronlylooking woman, was indicted for stealing the sum of 161. lis. 7Ud, and other sums, the moneys of Sir Charles Napier, her master.
+Ground Truth: — Elizabeth Jenkins, fifty-four, a matronly looking woman, was indicted for stealing the sum of 16l. 11s. 71/2d., and other sums, the moneys of Sir Charles Napier, her master.
+
+OCR Text: -The prisoner entered Sir Charles's service as housekeeper before he went out in command of the Baltic fleet in 1854, and was discharged by him in February last, when about 51. was due to her for wages, for which she was to oall the next day, but -she did not trouble herself about it.
+Ground Truth: —The prisoner entered Sir Charles's service a housekeeper before he went out in command of the Baltic fleet in 1854, and was discharged by him in February last, when about 5l. was due to her for wages, for which she was to call the next day, but she did not trouble herself about it.
+
+OCR Text: Sir Charles ap. peared to have been very precise in keeping his we counts with the prisoner, and paid her regularly every month money with which she was to pay tradesmen's bills, but she appropriated the money to her own use, and allowed the accounts to run on in the tradesmen's books.
+Ground Truth: Sir Charles appeared to have been very precise in keeping his accounts with the prisoner, and paid her regularly every month money with which she was to pay tradesmen' bills, but she appropriated the money to her own use and allowed the accounts to run on in the tradesmen' books.
+
+OCR Text: In some instances the tradesmen wrote to Sir Charles requesting payment, but the letters never reached his hands, for the prisoner used to intercept them, and destroyed all those containing bills, or re. lating to matters of account which she had received money to settle, and sometimes she even prevented official letters addressed to him coming into his pose session.
+Ground Truth: In some instances, the tradesmen wrote to Sir Charles requesting, payment, but the letters never reached his hands, for the prisoner used to intercept them, and destroyed all those containing bills, or relating to matters of account which she had received money to settle, and sometimes she even prevented official letters addressed to him coming into his possession.
+
+OCR Text: She did this in coilusien with another ser. vant, the butler, it was suggested, with whom she was living, at 24, Clifton-street, Shepherd's-bush, when she was taken into custody, by applying the steam from the spout of a kettle of balling water to the gummed back of the envelopes, and those which they did not object to Sir Charles having ware again gumme d dowrn. dried, and put on his table.
+Ground Truth: She did this in collusion with another servant, the butler, it was suggested, with whom she was living, at 24, Clifton-street, Shepherd's bush when she was taken into custody, by applying the steam from the spout of a kettle of boiling water to the gummed back of the envelopes, and those which they did not object to Sir Charles having were again gummed down, dried, and put on his table.
+
+OCR Text: After the prisoner left, some of Sir Charles's tradesmen's letters came to his hands direct and untampered with, and then the prisoners system of fraud was made ap. parent.
+Ground Truth: After the prisoner left, some of Sir Charles's tradesmen's letters came to his hands direct and untampered with, and then the prisoner's system of fraud was made a parent.
+
+OCR Text: When the prisoner was apprehended she said the prosecutor was an old vagabond, expressed her surprise that he should have the daring hardihood and impudence to follow her, and said the receipts for the money would be found in an old hair trunk she had left behind her.
+Ground Truth: When the prisoner was apprehended she said the prosecutor was an old vagabond, expressed her surprise that he should have the daring hardihood and impudence to follow her, and said the receipts for the money would be found in an old hair trunk she had left behind her.
+
+OCR Text: This Sir Charles told her had been searched, and no such receipts found.
+Ground Truth: This Sir Charles told her had been searched, and no such receipts found.
+
+OCR Text: The total amount of which she had plundered her master was about 200I.
+Ground Truth: The total amount of which she had plundered her master was about 200l.
+
+OCR Text: -The jury found prisoner " Guilty."
+Ground Truth: —The jury found prisoner "Guilty."
+
+OCR Text: The leaned judge said a worse case could not be con. ceived, and not only as a punishment to her, but as an example ard warning to other; the unanimous judgment of the ceuct was that the prisoner be kept in penal servitude for five years.
+Ground Truth: The learned judge said a worse case could not be conceived, and not only as a punishment to her, but as an example and warning to others, the unanimous judgment of the court was that the prisoner be kept in penal servitude for five years.
+
+OCR Text: -The prisoner seemed astouided, and said she did not deserve it.
+Ground Truth: —The prisoner seemed astounded, and said she did not deserve it.
+
+OCR Text: -liThe learned judge: Indeed you do, most richly; a worse case I never heard of.
+Ground Truth: The learned judge: Indeed, you do, most richly; a worse case I never heard of.
+
+OCR Text: ROBBsRY B3Y A SxnVANT.
+Ground Truth: ROBBERY BY A SERVANT.
+
+OCR Text: -Charleo Dyer, twenty. seven, warehouseman, in the employment of Messrs. H. J. and Donald Nicoll, was indicted for stealing six yards of cloth an:d other akrticles, value 71, the pro. party of his masters.
+Ground Truth: —Charles Dyer, twenty-seven, warehousemen, in the employment of Messrs. H. J. and Donald Nicoll, was indicted for stealing six yards of cloth and other articles, value 7l., the property of his masters.
+
+OCR Text: He pleaded guilty, and the learned judge sentenced him to twelve months' hard labour, remarking that robberies by servants were the worst cases of larceny a court of justice had to deal with.
+Ground Truth: He pleaded guilty, and the learned judge sentenced him to twelve months' hard labour, remarking that robberies by servants were the worst cases of larceny a court of justice had to deal with.
+
+OCR Text: A Tuara EscAPE.
+Ground Truth: A LUCKY ESCAPE.
+
+OCR Text: -Jarnes Gill, nineteen, was indicted for feloniously stealing three brass weights, value Is. 6d., a quantity of brass chain, and a portion of a scale, the property of Benjamin Greenhill, a cale. maker, of High Holborn, his master; and JoAhn Sipless, thirty one, a marine store dealer, in White Lion. street, Seven Dials, was indicted for feloniously receiving the same.
+Ground Truth: —James Gill, nineteen, was indicted for feloniously stealing three brass weights, value 4s 6d, a quantity of brass chain, and a portion of a scale, the property of Benjamin Greenhill, scale maker, of High Holborn, his master; and John Sipless, thirty-one, a marine store dealer, in White Lion-street, Seven Dials, was indicted for feloniously receiving the same.
+
+OCR Text: Gill pleaded guilty, and was called as a witness for the prosecution.
+Ground Truth: Gill pleaded guilty, and was called as a witness for the prosecution.
+
+OCR Text: The other priner bought the weights, which were manufac. tured a nd stamped, aLt lees than the price of old brass; but the jury found out a doubt, of which they gave him the benefit, and acquitted him.
+Ground Truth: The other prisoner bought the weights, which were manufactured and stamped, at less than the price of old brass; but the jury found out a doubt, of which they gave him the benefit, and acquitted him.
+
+OCR Text: - The Judge: The jury have acquitted you, and the verdict is theirs, not mine; had you been found guilty I should have given you a very exemplary punishment, for this is not the first time you have stood in that dock for receiving stolen goods.
+Ground Truth: —The Judge: The jury have acquitted you, and the verdict is theirs, not mine; had you been found guilty I should have given you a very exemplary punishment, for this is not the first time you have stood in that dock for receiving stolen goods.
+
+OCR Text: It is such as you 'who make the thieves, and you are very lucky that you have escaped again.
+Ground Truth: It is such as you who make the thieves, and you are very lucky that you have escaped again.
+
+OCR Text: -The prisoner Gill was sen. tenced to three months' hard labour.
+Ground Truth: The prisoner Gill was sentenced to three months' hard labour.

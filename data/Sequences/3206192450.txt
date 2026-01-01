@@ -1,0 +1,98 @@
+OCR Text: ALLEGED POISONING OF 2 CHILD BY ITS MOTHER.
+Ground Truth: ALLEGED POISONING OF A CHILD BY ITS MOTHER.
+
+OCR Text: On Monday, the inquest on Mary Theresa Dore, aged four months, lately residing with her mother at No. 4, Lower Gros- venor-place, was brought to a close before Mr. Bedfcrd, at the Malpus Arms, Charles-street, Grosvenor-square.
+Ground Truth: On Monday, the inquest on Mary Theresa Dore, aged four months, lately residing with her mother at No. 4, Lower Grosvenor-place, was brought to a close before Mr. Bedford, at the Malpus Arms, Charles-street, Grosvenor-square.
+
+OCR Text: The evidence previously heard appeared in our journal of last Sunday, and which proved that the child had died from arsenic.
+Ground Truth: The evidence previously heard appeared in our journal of last Sunday, and which proved that the child had died from arsenic.
+
+OCR Text: The follow- ing is the substance of theadditional evidence given on Monday: -Mr. Bioxam, surgeon, of Ryde, Isle of Wight, said that on Thursday, the lath ult., he was called to attend the deceased by the itother, who had just arrived in that town vith a female friend.
+Ground Truth: The following is the substance of the additional evidence given on Monday: —M. Bloxam, surgeon, of Ryde, Isle of Wight, said that on Thursday, the 13th ult., he was called to attend the deceased by the mother, who had just arrived in that town with a female friend.
+
+OCR Text: He found it suffering from violent sickness and vomiting, but heirad no reason to believe that it had taken poison, and he sent sone medicine consisting of powders aco nrixtrre.
+Ground Truth: He found it suffering from violent sickness and vomiting, but he had no reason to believe that it had taken poison, and he sent some medicine consisting of powders and mixture.
+
+OCR Text: The next niorning he was called again, when the mother told him that the deceased had still been very sick, but that the last dose had remained on its stomach.
+Ground Truth: The next morning, he was called again, when the mother told him that the deceased had still been very sick, but that the last dose had remained on its stomach.
+
+OCR Text: He observed that a quantity of bile was mixed with what the deceased brought frotn its stomach, and judged it was labouring under intus-susception of tele bowels.
+Ground Truth: He observed that a quantity of bile was mixed with what the deceased brought from its stomach, and judged it was labouring under intus-susception of the bowels.
+
+OCR Text: Tie mother then trck the child back tu Lotcdin.-Mr. H. Waterworth, assistant to the last witness, sail that lie made up the medicine prescribed.
+Ground Truth: The mother then took the child back to London-Mr. H. Waterworth, assistant to the last witness, said that he made up the medicine prescribed.
+
+OCR Text: There was no arsenic kept in the surgery.
+Ground Truth: There was no arsenic kept in the surgery.
+
+OCR Text: -E. S. Spry, sister of the mother of deceased, said she resided with the rest of the family, at Nos. 4 and 5, Lower Grosvenor-place.
+Ground Truth: —E. S. Spry, sister of the mother of deceased, said she resided with the rest of the family, at Nos. 4 and 5, Lower Grosvenor-place.
+
+OCR Text: The deceased htld the thrush from a fortnight after its birth.
+Ground Truth: The deceased had the thrush from a fortnight after its birth.
+
+OCR Text: Tie first change of importance she observed was on Wednesdlay night, when it appeared to have the stotnach .ache, and the next morning Mr. Woolmer, the family medical attend- ant, was sent for. but he was absent, and Mr. oDriver, one of his assistants, arrived.
+Ground Truth: The first change of importance she observed was on Wednesday night, when it appeared to have the stomach-ache, and the next morning Mr. Woolmer, the family medical attend ant, was sent for, but he was absent, and Mr. Driver, one of his assistants, arrived.
+
+OCR Text: The deceased was not then vomiting.
+Ground Truth: The deceased was not then vomiting.
+
+OCR Text: The surgeon was asked if ajourney to the Isle of Wight votld do the child harm, and he replied that it would not.
+Ground Truth: The surgeon was asked if a journey to the Isle of Wight would do the child harm, and he replied that it would not.
+
+OCR Text: Sorse medicine was sent, and at half-past eight o'clock the mother and child started for the Isle of Wight.
+Ground Truth: Some medicine was sent, and at half-past eight o'clock the mother and child started for the Isle of Wight.
+
+OCR Text: Tie next day thiv both returned, and on the day after, Saturday, the l15th, the c hild died.
+Ground Truth: The next day they both returned, and on the day after, Saturday, the 15th, the child died.
+
+OCR Text: The child was fed sometimes on rusks.
+Ground Truth: The child was fed sometimes on rusks.
+
+OCR Text: The mother and grandmother attended to it, but if anything improper had been given, witisess must have seen it.
+Ground Truth: The mother and grandmother attended to it, but if anything improper had been given, witness must have seen it.
+
+OCR Text: They were both exceedingly fond of the child.
+Ground Truth: They were both exceedingly fond of the child.
+
+OCR Text: -Mr. Rogers, analytical chemist, said helhad anealysed the medicine prescribed by Mr. Woolmer's assistant, and found nothing of a deleterious nature.
+Ground Truth: —Mr. Rogers, analytical chemist, said he led analyzed the medicine prescribed by Mr. Woolmer's assistant, and found nothing of a deleterious nature.
+
+OCR Text: Me added to his evidence, given on a former day, that the child must, from the appearance of the stomach, have taken arsenic at least two days before death.
+Ground Truth: He added to his evidence, given on a former day, that the child must, from the appearance of the stomach, have taken arsenic at least two days before death.
+
+OCR Text: -Mrs. Morton, of 2S, Grosvenor-street West, Eaton-sqirare, said she had had lodgings in the house along with the deceased and tne family, and it was she who took the snother and child to the Isle of Wight. in return for former kindnesses ishe had received.
+Ground Truth: —Mrs. Merton, of 28, Grosvenor-street West, Eaton square, said she had had lodgings in the house along with the deceased and the family, and it was she who took the mother and child to the Isle of Wight, in return for former kindnesses she had received.
+
+OCR Text: Tire trip had been arranged for a fortnight.
+Ground Truth: The trip had been arranged for a fortnight.
+
+OCR Text: Witness rode in a first-class carriage, and ithe motlier, to save expense, in a second- class.
+Ground Truth: Witness rode in a first-class carriage, and the mother, to save expense, in a second class.
+
+OCR Text: Crossing over fi-om Gosport to Ryde the child seemed in a great deal of pain and screamed dreadiully.
+Ground Truth: Crossing over from Gosport to Ryde the child seemed in a great desi of pain and screamed dreadfully.
+
+OCR Text: The mother and grandmother always showed the utmost affection for the child.
+Ground Truth: The mother and grandmother always showed the utmost affection for the child.
+
+OCR Text: - Mrs. Spry, the grandmother, here said she kept no arsenic in the house; and Mrs. Bore, the mother, that she had never seen arsenic in tier life.
+Ground Truth: Mrs. Spry, the grandmother, here said she kept no arsenic in the house: and Mrs. Dore, the mother, that she had never seen arsenic in her life.
+
+OCR Text: -Mr. S. Woolmer, assistant to Iris uncle, Mr. Woolmer, of Lower Victoria-row, described the composition of the medicine he had made up.
+Ground Truth: —Mr. S. Woolmer, assistant to his uncle, Mr. Woolmer, of Lower Victoria-row, described the composition of the medicine he had made up.
+
+OCR Text: The arsenic was kept in a stoppered bottle, tied over with leathter, on a hsighl shelf.
+Ground Truth: The arsenic was kept in a stoppered bottle, tied over with leather, on a high shelf.
+
+OCR Text: -The coroner then summed rrp the evidence, and the jstry, atter a de- liberation of two hosurs, returned the following verdict:-" That the deceased, Mary Arme Theresa Dore, came by her death by the administration of arsenic with the guilty knowledge of the persons in whose custody she was-viz., Mary Spry and Mary Ann Dore, and we find the said Mary Spry and Mary Asr Dore guilty of wilful murder."
+Ground Truth: -The coroner then summed up the evidence, and the jury, after a deliberation of two hours, returned the following verdict: — "That the deceased, Mary Anne Theresa Dore, came by her death by the administration of arsenic with the guilty knowledge of the persons in whose custody she was—viz., Mary Spry and Mary Ann Dore, and we find the said Mary Spry and Mary Ann Dore guilty of wilful murder."
+
+OCR Text: -Mrs. Spry, on hearing the verdict announced, exclaimed, "I hope the Lord will forgive you all, genttlemen."
+Ground Truth: —Mrs. Spry, on hearing the verdict announced, exclaimed, "I hope the Lord will forgive you all, gentlemen."
+
+OCR Text: -Mrs. Dore, the mother, burst into tears.
+Ground Truth: —Mrs. Dore, the mother, burst into tears.
+
+OCR Text: -They were both committed to Newgate.
+Ground Truth: —They were both committed to Newgate.

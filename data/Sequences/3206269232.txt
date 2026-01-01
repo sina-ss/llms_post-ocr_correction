@@ -1,0 +1,77 @@
+OCR Text: ALLEGED BABY FARMING._
+Ground Truth: ALLEGED BABY FARMING.
+
+OCR Text: A inquest was held at Newport Pagnell, North Backs, on Monday, on a boy named Lovell, aged two- and-a-half years, who died suddenly while in the charge of a Mrs. Arnold, of Newport Paenell.
+Ground Truth: A inquest was held at Newport Pagnell, North Bucks, on Monday, on a boy named Lovell, aged two-and-a-half years, who died suddenly while in the charge of a Mrs. Arnold, of Newport Pagnell.
+
+OCR Text: Jessie Chapman, of Newington-villas, Zion-road, Thornton-heath, Croydon, deposed that about two- I nnd-a-half years ago the child was brought to her by Mrs. Arnold, who said it belonged to her niece, and she could not keep it herself.
+Ground Truth: Jessie Chapman, of Newington-villas, Zion-road, Thornton-heath, Croydon, deposed that about two-and-a-half years ago the child was brought to her by Mrs. Arnold, who said it belonged to her niece, and she could not keep it herself.
+
+OCR Text: It was then only five or six weeks old, and was a very small child.
+Ground Truth: It was then only five or six weeks old, and was a very small child.
+
+OCR Text: Witness was licensed to take children.
+Ground Truth: Witness was licensed to take children.
+
+OCR Text: The infant had always been a miserable one, and she had taken It backwards and forwards to Bartholomew's hospital.
+Ground Truth: The infant had always been a miserable one, and she had taken it backwards and forwards to Bartholomew's hospital.
+
+OCR Text: It was inretty well when she took it back to Mrs. Arnold, but it could not walk by itself.
+Ground Truth: It was pretty well when she took it back to Mrs. Arnold, but it could not walk by itself.
+
+OCR Text: Arnold first paid her 25s. a month, which was subsequently reduced to 6s.
+Ground Truth: Arnold first paid her 25s. a month, which was subsequently reduced to 5s.
+
+OCR Text: 21. 17s. was now owing.
+Ground Truth: 2l. 17s. was now owing.
+
+OCR Text: Arnold told witness that the mother was dying of consumption in a hospital.
+Ground Truth: Arnold told witness that the mother was dying of consumption in a hospital.
+
+OCR Text: A lady once called about adopting the child, she having answered an advertisement
+Ground Truth: A lady once called about adopting the child, she having answered an advertisement.
+
+OCR Text: After the last inquest in London in which Arnold was concerned witneas tried to induce her totakethe boy.
+Ground Truth: After the last inquest in London in which Arnold was concerned witness tried to induce her to take the boy.
+
+OCR Text: Once Arnold told her she was going to see about another baby.
+Ground Truth: Once Arnold told her she was going to see about another baby.
+
+OCR Text: She knew otherpeopleahad had children from Arnold.
+Ground Truth: She knew other people had had children from Arnold.
+
+OCR Text: None of the doctors that had seen the child had suggested that it was suffering from inflammation of the bowels.
+Ground Truth: None of the doctors that had seen the child had suggested that it was suffering from inflammation of the bowels.
+
+OCR Text: A medical man told her that she could safely take it to Newport Pagnell.
+Ground Truth: A medical man told her that she could safely take it to Newport Pagnell.
+
+OCR Text: Mrs. Arnold, a well-dressed woman, was examined as to the maternity of the deceased. but now asserted she had had no communication with the mother.
+Ground Truth: Mrs. Arnold, a well-dressed woman, was examined as to the maternity of the deceased, but now asserted she had had no communication with the mother.
+
+OCR Text: She did not know who she was even, but the man who gave her the child said she was dead.
+Ground Truth: She did not know who she was even, but the man who gave her the child said she was dead.
+
+OCR Text: She had only seen the father at Clapham junction.
+Ground Truth: She had only seen the father at Clapham junction.
+
+OCR Text: In communi- cations with him she wrote to High Holborn.
+Ground Truth: In communications with him she wrote to High Holborn.
+
+OCR Text: She heard of Mr. Williams by advertisement.
+Ground Truth: She heard of Mr. Williams by advertisement.
+
+OCR Text: She had none of Williams' letters by her.
+Ground Truth: She had none of Williams' letters by her.
+
+OCR Text: The jury were not satisfied with the evidence, and the inquiry was ad- journed for an analysis of the stomach.
+Ground Truth: The jury were not satisfied with the evidence, and the inquiry was adjourned for an analysis of the stomach.
+
+OCR Text: A FRcIvoLoUs OBJEcTIox.
+Ground Truth: A FRIVOLOUS OBJECTION.
+
+OCR Text: -Justices Field and Cave, in Divisional court of Queen's Bench. had before them, on Monday, the case of " The Queen v. the Corporation of Newcastle," whose committee had disapproved of plans of a building lodged with them, on the grounds that it would be unsuitable to the locality and injurious to the neighbourhood to have such a building, to be let in tenements, as pro- posed.
+Ground Truth: —Justices Field and Cave, in Divisional court of Queen's Bench, had before them, on Monday, the case of "The Queen v. the Corporation of Newcastle," whose committee had disapproved of plans of a building lodged with them, on the grounds that it would be unsuitable to the locality and injurious to the neighbourhood to have such a building, to be let in tenements, as proposed.
+
+OCR Text: The court held that the corporation had no power to disapprove of the proposed building on such grounds, and made a rule for a saamuis absolute.
+Ground Truth: The court held that the corporation had no power to disapprove of the proposed building on such grounds, and made a rule for a mandamus absolute.

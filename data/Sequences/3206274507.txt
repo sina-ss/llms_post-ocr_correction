@@ -1,0 +1,47 @@
+OCR Text: A PorIcE SUpERINTENDENT CON- VICTED.
+Ground Truth: A POLICE SUPERINTENDENT CONVICTED.
+
+OCR Text: -Jaeres Grant, 45, superinten- dent in the Hampshire constabulary, was indicted at Winchester assizes for for- gery and embezzlemnent.
+Ground Truth: –James Grant, 45, superintendent in the Hampshire constabulary, was indicted at Winchester assizes for forgery and embezzlement.
+
+OCR Text: Prisoner had held his office for many years, and every confidence was reposed in him.
+Ground Truth: Prisoner had held his office for many years, and every confidence was reposed in him.
+
+OCR Text: He had forged numbers of receipts and appro. printed money, taking altogether several hundred pounds.
+Ground Truth: He had forged numbers of receipts and appropriated money, taking altogether several hundred pounds.
+
+OCR Text: -The judge sentenced the prisoner to fivo years' penal servi tude, and commnnnted severely on. the loose way in which the public accounts of H3ampshire were audited.
+Ground Truth: –The judge sentenced the prisoner to five years' penal servitude, and commented severely on the loose way in which the public accounts of Hampshire were audited.
+
+OCR Text: A PATENT MEDICINE LresEn.
+Ground Truth: A PATENT MEDICINE LIBEL.
+
+OCR Text: -Dr. Deere Fox, of Leeds, at Leeds assizes obtasned a verdict for, 1,0001. for a libel published by the proprietors of a patent medicine.
+Ground Truth: —Dr. Dacre Fox, of Leeds, at Leeds assizes, obtained a verdict for 1,000l. for a libel published by the proprietors of a patent medicine.
+
+OCR Text: The libel consisted in the de.- fendant's publishing in one of their pamphlets a statement that the plaintiff had wrongly treated a patient; that he had all but lost his life under the treat- ment, andthat his life had boen savedby taking their patent medicine.
+Ground Truth: The libel consisted in the defendant's publishing in one of their pamphlets a statement that the plaintiff had wrongly treated a patient; that he had all but lost his life under the treatment, and that his life had been saved by taking their patent medicine.
+
+OCR Text: SEQUEL To AN EIOPEXENcT.
+Ground Truth: SEQUEL TO AN ELOPEMENT.
+
+OCR Text: -At Staf- ford. assizes John Wise, 35, steel fitter; woas charged with murdering Mary Davis, at Sedgisy.
+Ground Truth: —At Stafford assizes John Wise, 35, steel fitter, was charged with murdering Mary Davis, at Sedgley.
+
+OCR Text: The prisoner's wife had eloped with M~rs. Davis's son, and he: vainly followed the pair to Liverpool with a loaded revolver.
+Ground Truth: The prisoner's wife had eloped with Mrs. Davis's son, and he vainly followed the pair to Liverpool with a loaded revolver.
+
+OCR Text: He then 'asked Mrs. Davis for information, and saying, "I would treat them like that," pre- sented a revolver, which went off and shot her.
+Ground Truth: He then asked Mrs. Davis for information, and saying, "I would treat them like that," presented a revolver, which went off and shot her.
+
+OCR Text: -The jury convicted Wise of "Manslaughter," but strongly recom- mended him to mercy.
+Ground Truth: —The jury convicted Wise of “Manslaughter," but strongly recommended him to mercy.
+
+OCR Text: Mr. Juastice Mathew sentenced him to six days' im- prisonment, and Wise was released.
+Ground Truth: Mr. Justice Mathew sentenced him to six days' imprisonment, and Wise was released.
+
+OCR Text: CcH OES OF B}IeTrnD4TIOXn.
+Ground Truth: CHARGES OF INTIMIDATION.
+
+OCR Text: -Wi1- -ieA trow, an organiping officer of the DoCkers' union, was convicted at Win hester of intimidating sailors sad in- eiting to violence during the Dock strike at Southampton last September, and was sentenced to three months' hard labour.
+Ground Truth: —William Sprow, an organising officer of the Dockers' union, was convicted at Winchester of intimidating sailors and inciting to violence during the Dock strike at Southampton last September, and was sentenced to three months' hard labour.

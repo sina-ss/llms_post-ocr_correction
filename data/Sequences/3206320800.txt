@@ -1,0 +1,83 @@
+OCR Text: THE BURGLARY AT WINDSOR.
+Ground Truth: THE BURGLARY AT WINDSOR.
+
+OCR Text: At Windsor, on Thursday, William Jones and Geo7re Wood were charged with committing a rob- bery at Mir. Beach's house.
+Ground Truth: At Windsor, on Thursday, William Jones and George Wood were charged with committing a robbery at Mr. Beach's house.
+
+OCR Text: Jones was also charged with shooting Police-constable Hogan, with intentl to kill him.
+Ground Truth: Jones was also charged with shooting Police-constable Hogan, with intent to kill him.
+
+OCR Text: Some delay arose in the proceedings, it being found that the shooting took place out of the borough.
+Ground Truth: Some delay arose in the proceedings; it being found that the shooting took place out of the borough.
+
+OCR Text: A county magistrate was sent for, and sat with the Mayor and borough magistrates.
+Ground Truth: A county magistrate was sent for, and sat with the Mayor and borough magistrates.
+
+OCR Text: Police- constable Hogan '(iho appeared in court with his head bandag~ed) gave evidence, and the prisoners were then committed for the robbery, Jones was re- manided on the charge of shooting until yesterday, when hewas again brought upandeoommitted fortriaL
+Ground Truth: Police-constable Hogan (who appeared in court with his head bandaged) gave evidence, and the prisoners were then committed for the robbery, Jones was remanded on the charge of shooting until yesterday, when he was again brought up and committed for trial.
+
+OCR Text: * A VILLAIN ESCAPING PUNISHMENT.
+Ground Truth: A VILLAIN ESCAPING PUNISHMENT.
+
+OCR Text: At Bdw-street police-court, on Thursday, Henry Jrofts, confectioner, living in Hyde-road, Horton, was charged with assaulting Thomas Lejybourne.
+Ground Truth: At Bow-street police-court, on Thursday, Henry Crofts, confectioner, living in Hyde-road, Hoxton, was charged with assaulting Thomas Leybourne.
+
+OCR Text: - The complainant, who is a wine merchant, of Old- street, deposed that he heard on W~ednesday that his sister, who. ta :baroly 16 years of age, had left her home with the defendant.
+Ground Truth: –The complainant, who is a wine merchant, of Old-street, deposed that he heard on Wednesday that his sister, who is barely 16 years of age, had left her home with the defendant.
+
+OCR Text: Witness accordingly made iquiries, and ascertained that they Wero'living at a house of ill-fame in Dalston.
+Ground Truth: Witness accordingly made inquiries, and ascertained that they were living at a house of ill-fame in Dalston.
+
+OCR Text: He met the defendant on the stairs, and a struggle ensued, during which the girl managed to escape.
+Ground Truth: He met the defendant on the stairs, and a struggle ensued, during which the girl managed to escape.
+
+OCR Text: Witness applied; to the police for assistance to search the place, but was informed that it could not be done.
+Ground Truth: Witness applied to the police for assistance to search the place, but was informed that it could not be done.
+
+OCR Text: The witness lost all trace of his sister and the de- fendant and returned home.
+Ground Truth: The witness lost all trace of his sister and the defendant and returned home.
+
+OCR Text: Some time afterwards he was visited by a policeman, and ascertained that his sister and'the defendant had been driven to 12, Upper Woburn-place.
+Ground Truth: Sometime afterwards he was visited by a policeman, and ascertained that his sister and the defendant had been driven to 12, Upper Woburn-place.
+
+OCR Text: He went there on Wednesday morning at eight o'clock with his brother.
+Ground Truth: He went there on Wednesday morning at eight o'clock with his brother.
+
+OCR Text: They went to a room and knocked at the door, and the de- fendant came out.
+Ground Truth: They went to a room and knocked at the door, and the defendant came out.
+
+OCR Text: Witness and his brother begged their sister to accompany them home, but the de- fendant exclaimed, "Alice, don't go."
+Ground Truth: Witness and his brother begged their sister to accompany them home, but the defendant exclaimed, "Alice, don't go."
+
+OCR Text: The girl re- fused to go, and witness and his brother were oom- pelled to carry her out bodily.
+Ground Truth: The girl refused to go, and witness and his brother were compelled to carry her out bodily.
+
+OCR Text: _ .While they were trying to getthe girlinto a cab which was wa'itig for them defendant seized witness by the whiskers and struck him-a blow in the face.
+Ground Truth: While they were trying to get the girl into a cab which was waiting for them defendant seized witness by the whiskers and struck him a blow in the face.
+
+OCR Text: Defendant was then giveninto custody.
+Ground Truth: Defendant was then given into custody.
+
+OCR Text: -Wm. -Leybourne was called, and gavecorroborative evidence.
+Ground Truth: —Wm. Leybourne was called, and gave corroborative evidence.
+
+OCR Text: InreplytoMr. Vaughan, the brothers said they were not quite certain of the age of their sister, but they-believed her to be under 16.
+Ground Truth: In reply to Mr. Vaughan, the brothers said they were not quite certain of the age of their sister, but they believed her to be under 16.
+
+OCR Text: They knew the defendant well, because their father had lent him money, and sethimup inbusiness.
+Ground Truth: They knew the defendant well, because their father had lent him money, and set him up in business.
+
+OCR Text: The prisoner said the witness assaulted him first.-
+Ground Truth: The prisoner said the witness assaulted him first.
+
+OCR Text: Mr. Vaughan -said- that he had never heard of such a case of base intratitudc.
+Ground Truth: Mr. Vaughan said that he had never heard of such a case of base ingratitude.
+
+OCR Text: The defendant, a married man, had received assistance from a- father, and in return had debauched his daughter.
+Ground Truth: The defendant, a married man, had received assistance from a father, and in return had debauched his daughter.
+
+OCR Text: The girl's age being uncertain he could only deal with the assault.
+Ground Truth: The girl's age being uncertain he could only deal with the assault.
+
+OCR Text: He fined the defendant 51., with the alternative of one month's imprisonment.
+Ground Truth: He fined the defendant 5l., with the alternative of one month's imprisonment.

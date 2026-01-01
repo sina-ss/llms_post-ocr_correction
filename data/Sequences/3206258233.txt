@@ -1,0 +1,65 @@
+OCR Text: MIDDLESEX SESSIONS,
+Ground Truth: MIDDLESEX SESSIONS.
+
+OCR Text: i s _ _- _ _ -- __ ROBBERY FYox LORD OARDaOSS'
+Ground Truth: ROBBERY FROM LORD CARDROSS.
+
+OCR Text: Wilmot, 43, was indicted for steat' scarf pin, value 301., from the erS g Lord Cardross, on Lord Dlayor's dPers I crowd.
+Ground Truth: – # Wilmot, 43, was indicted for stealing a scarf pin, value 30l., from the person of Lord Cardross, on Lord Mayor's day, in the crowd.
+
+OCR Text: -The jury found Wilm ot at i thq
+Ground Truth: —The jury found Wilmot "Guilty."
+
+OCR Text: -The Assistant-judge sentenced h- -The servitude enced ~Ir to seven years' penal servitude, to be folio' by three years' police supervie
+Ground Truth: The Assistant-judge sentenced him to seven years' penal servitude, to be followed by three years' police supervision.
+
+OCR Text: -03 �We5 soner left the dock protesting pr
+Ground Truth: –The prisoner left the dock protesting his innocence
+
+OCR Text: 1SOBJUNEn A W iDOw.
+Ground Truth: ROBBING A WIDOW.
+
+OCR Text: -Geye r'lee labourer, and Josephb Hdlf, 23, Waorere,; 23 indicted for stealing from thbo deli were house of MaryAnnFreeman, Houll Iweng, street, Caledonianroad Ielingtoanworthe of 30G.-Warren was found "Guilt" aurn Hall "INot guilty."
+Ground Truth: —George Warren, 23 labourer, and Joseph Hall, 23, labourer, were indicted for stealing from the dwelling house of Mary Ann Freeman, Hollingsworth street, Caledonian-road, Islington, the sum of 30l.—Warren was found "Guilty" and Hall "Not guilty."
+
+OCR Text: -Warren lodged witha the prosecutrix for three and a half wear
+Ground Truth: —Warren lodged with the prosecutrix for three and a half years.
+
+OCR Text: on Sunday, Aug. 10, she went to chZrchs leaving him alone in the house.
+Ground Truth: On Sunday, Aug. 10, she went to church, leaving him alone in the house.
+
+OCR Text: When heh returned she found Hall there.
+Ground Truth: When she returned she found Hall there.
+
+OCR Text: Warren left the next day, and she discovered that her savings, amounting to 301. or 331., had been stolen.
+Ground Truth: Warren left the next day, and she discovered that her savings, amounting to 30l, or 33l., had been stolen.
+
+OCR Text: -The Assistsntjudge said it was a hard thing for the proseCutrix to lose all her savings.
+Ground Truth: –The Assistant-judge said it was a hard thing for the prosecutrix to lose all her savings.
+
+OCR Text: He ordered allj to be die. charged, and sentenced Warren to f ' months' hard labour.
+Ground Truth: He ordered Hall to be discharged, and sentenced Warren to four months' hard labour.
+
+OCR Text: rnt o ROBBING AN OFFiCER Or THE LIE GUARDs
+Ground Truth: ROBBING AN OFFICER OF THE LIFEGUARDS.
+
+OCR Text: -Alfred Atkins, 23, soldier, and Wiltiac0 Stezens,45,adealer in old china, werein. dicted for having stolen a carriage, set of harness, and other articles, value 200l the goods of Frederick Hume Spry.
+Ground Truth: –Alfred Atkins, 23, soldier, and William Stevens, 45, a dealer in old china, were indicted for having stolen a carriage, set of harness, and other articles, value 200l., the goods of Frederick Hume Spry.
+
+OCR Text: Ins the sixth count of the indictment Stevens vaes charged with having received the property knowing it to have been stolen.
+Ground Truth: In the sixth count of the indictment Stevens was charged with having received the property, knowing it to have been stolen.
+
+OCR Text: -Atk111 pleaded " Guilty."
+Ground Truth: —Atkins pleaded "Guilty."
+
+OCR Text: -The prosecutor is ser. geon-major in the 2nd Life Guards, now quartered at Knightsbridge barracks and the prisoner Atkins, who was a trooper in the regiment, acted as his servant, being in charge of his rooms and his property
+Ground Truth: –The prosecutor is surgeon-major in the 2nd Life Guards, now quartered at Knightsbridge barracks, and the prisoner Atkins, who was a trooper in the regiment, acted as his servant, being in charge of his rooms and his property.
+
+OCR Text: In September the prosecutor obtained leave of absence, and was away from barracks until about the middle of last monthiv~ien, on his return, he found things in a very U0. satisfactory state, the articles nauced being miSSing.
+Ground Truth: In September the prosecutor obtained leave of absence, and was away from barracks until about the middle of last month, when, on his return, he found things in a very unsatisfactory state, the articles named being missing.
+
+OCR Text: -tihe jury found Stevens "$Guilty," and, as the receiver, he was sentenced tolIl mnonths' hard labour.
+Ground Truth: –The jury found Stevens "Guilty," and, as the receiver, he was sentenced to 12 months' hard labour.
+
+OCR Text: Atkinewas sentenced to sin months' hard labour.
+Ground Truth: Atkins was sentenced to six months' hard labour.

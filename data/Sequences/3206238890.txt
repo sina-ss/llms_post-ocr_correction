@@ -1,0 +1,86 @@
+OCR Text: FROM THE LONDON GAZETTR
+Ground Truth: FROM THE LONDON GAZETTE.
+
+OCR Text: TUESDAY, FEBRUARY 27.
+Ground Truth: TUESDAY, FEBRUARY 27.
+
+OCR Text: LONDOE BANKRUPTS.
+Ground Truth: LONDON BANKRUPTS.
+
+OCR Text: -W. Cotton, iowndes-sqnare, Rnightsbridge
+Ground Truth: –W. Cotton, Lowndes-square, Knightsbridge
+
+OCR Text: -M. Le Comto D'Epineuil, Springfield-road. Bt. John'3-wood
+Ground Truth: –M. Le Comte D'Epineuil, Springfield-road, St. John's-wood
+
+OCR Text: -T. J. George, Manchester-street, Man. chester-square, and Fitzroy-street, Fitzroy-square, bill. broker
+Ground Truth: –T. J. George, Manchester-street, Manchester-square, and Fitzroy-street, Fitzroy-square, bill-broker
+
+OCR Text: -G. PreslaLd, Bidder-street, Canning-town, bulidee
+Ground Truth: –G. Presland, Bidder-street, Canning-town, builder
+
+OCR Text: -A. Serrano and E. Hlalpartlfdt, Great St. Helen's, pro. prietori of 'La America Tatina"1
+Ground Truth: –A. Serrano and E. Malpartida, Great St. Helen's, proprietors of "La America Latina"
+
+OCR Text: -S. Winship, Sandring. bam-road, Dalston, and Liverpool-road, Isilngton, builder.
+Ground Truth: –S. Winship, Sandringham-road, Dalston, and Liverpool-road, Islington, builder.
+
+OCR Text: COUNTRY BANKtRUPTS.
+Ground Truth: COUNTRY BANKRUPTS.
+
+OCR Text: -T. .T. Dyer, Birminghamn, general hardware merehant
+Ground Truth: –T.J. Dyer, Birmingham, general hardware merchant
+
+OCR Text: -T. W. Evans, Tredegar, draper
+Ground Truth: –T. W. Evans, Tredegar, draper
+
+OCR Text: -D. Eergnson, Stapleton, farmer
+Ground Truth: –D. Ferguson, Stapleton, farmer
+
+OCR Text: -W. Humberstone, Walton- ,n-the-Naze, builder
+Ground Truth: –W. Humberstone, Walton-on-the-Naze, builder
+
+OCR Text: -W. H. Noore, Coventry, wine mer. chant
+Ground Truth: –W. H. Moore, Coventry, wine merchant
+
+OCR Text: - 3. Newton, Sudbury, fishmonger
+Ground Truth: –J. Newton, Sudbury, fishmonger
+
+OCR Text: -C. Robins, Redhill, livery-stablo keeper.
+Ground Truth: –C. Robins, Redhill, livery-stable keeper.
+
+OCR Text: PRIDAY, MANEa 1.
+Ground Truth: FRIDAY, MARCH 1.
+
+OCR Text: BANRMlPTcOY ANNULLED.
+Ground Truth: BANKRUPTCY ANNULLED.
+
+OCR Text: -W. Smith and 3. Kidder, Charch-street, Sjhoieditch, grocers.
+Ground Truth: –W. Smith and J. Kidder, Church-street, Shoreditch, grocers.
+
+OCR Text: ToAnoN BANKRUPTS.
+Ground Truth: LONDON BANKRUPTS.
+
+OCR Text: -M. D. S. Scott. Cornwall-gardens, Queen's-gate, K~ensington
+Ground Truth: –M. D. S. Scott, Cornwall-gardens, Queen's-gate, Kensington
+
+OCR Text: -1. B. C. AnIlick, Garden-corrt, romple, City.
+Ground Truth: –H. R. C. Mullick, Garden-court, Temple, City.
+
+OCR Text: Cov~trwtY BAwnXSth.
+Ground Truth: COUNTRY BANKRUPTS.
+
+OCR Text: -W. Morris. NPewport, Monmouth- shire, and Brecon, cmrier
+Ground Truth: –W. Morris, Newport, Monmouthshire, and Brecon, carrier
+
+OCR Text: -R. W. Perkins, Swansea, Gla. morgan, merehnnt
+Ground Truth: —R. W. Perkins, Swansea, Glamorgan, merchant
+
+OCR Text: -T. Chudley, Mtarwtood, Devonshire, miller
+Ground Truth: —T. Chudley, Marwood, Devonshire, miller
+
+OCR Text: -E. 0. Cravvley, Birmingham, bntcher
+Ground Truth: —F. G. Crawley, Birmingham, butcher
+
+OCR Text: -G. D, Mar- brook, Birmingham, grocer.
+Ground Truth: —G. D, Marbrook, Birmingham, grocer.

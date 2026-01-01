@@ -1,0 +1,59 @@
+OCR Text: I SCANDALOUS BREACH OF PAOMISE CASE.
+Ground Truth: SCANDALOUS BREACH OF PROMISE CASE.
+
+OCR Text: '_ FIL --nae~ (I nl~~l.l n W2iI.dpq in tie teconaary's court, uULaUU'.., - -f ; day, an action was brought by hics Bertha Blurphy, a barmaid of the Grapes tavern, Jewin-street, City, against Mr. Victor ()uevas, employed as a composi- tor, to recover 1,0DOL damages for breach of promise of marriage.
+Ground Truth: In the Secondary's court, Guildhall, on Wednesday, an action was brought by Miss Bertha Murphy, a barmaid of the Grapes tavern, Jewin-street, City, against Mr. Victor Cuevas, employed as a compositor, to recover 1,000l. damages for breach of promise of marriage.
+
+OCR Text: -wThe plaintiff, a fashionably-dressed young lady, said in her evidence that she first became acquainted with the defendant in June, 1882, when she-was barmail at the White Horse, London-wall.
+Ground Truth: –The plaintiff, a fashionably-dressed young lady, said in her evidence that she first became acquainted with the defendant in June, 1882, when she was barmaid at the White Horse, London-wall.
+
+OCR Text: They became engaged,and were inthehabit of walk. ing out together.
+Ground Truth: They became engaged, and were in the habit of walking out together.
+
+OCR Text: Hemadeherpresents,andeven. tuallyproposed mnarriagethe finalarrangement 1:eing that the wedding shonld take place at the church of the Guardian Angel in the East-end, on the 28th of January last year.
+Ground Truth: He made her presents, and eventually proposed marriage, the final arrangement being that the wedding should take place at the church of the Guardian Angel in the East-end, on the 28th of January last year.
+
+OCR Text: The banns were- published, guests were invited, the wedding breakfast was pre- pared, aid sfriends assembled on that day, the de- tendant having given her the night previously 51. to pay for a wedding dress, anid previously to that time having shown her a house which be had fur- nished for themn.
+Ground Truth: The banns were published, guests were invited, the wedding breakfast was prepared, and friends assembled on that day, the defendant having given her the night previously 5l. to pay for a wedding dress, and previously to that time having shown her a house which he had furnished for them.
+
+OCR Text: To everyone's surprise a telegram was received fromhim stating, *'Stop everythingto. d ay,as afor nal objection in the church, which must be settled befre. Iwillcall incourseof the day."
+Ground Truth: To everyone's surprise a telegram was received from him stating, "Stop everything today, as a formal objection in the church, which must be settled before. I will call in course of the day."
+
+OCR Text: Her brothers ascertained,tbat no one had been to the church, and the defendant was telegraphed to at his private and business addresses.
+Ground Truth: Her brothers ascertained that no one had been to the church, and the defendant was telegraphed to at his private and business addresses.
+
+OCR Text: . On the following morning another telegram was received from the defendant, saying, " I will call to-night and give full explanation."
+Ground Truth: On the following morning another telegram was received from the defendant, saying, "I will call to-night and give full explanation."
+
+OCR Text: She, however, had never seen him from that time until now, when she saw him in court.
+Ground Truth: She, however, had never seen him from that time until now, when she saw him in court.
+
+OCR Text: -In cross-examination the defendant asked her if she did not know at the time they were walk- ing out': together that he was a married man, to which she, indignantly replied a No."
+Ground Truth: –In cross-examination the defendant asked her if she did not know at the time they were walking out together that he was a married man, to which she indignantly replied "No."
+
+OCR Text: --lr. Lee proved the defendant's meansas being about 21. per weekand inhis defence the defendant, who stated that he lived at Monnow-row, Southwark, said at the time of the courtship, which he did not deny, the plaintiff knew that he was married, andhadbeen told so by several of his follow workmen.
+Ground Truth: –Mr. Lee proved the defendant's means as being about 2l. per week, and in his defence the defendant, who stated that he lived at Monnow-row, Southwark, said at the time of the courtship, which he did not deny, the plaintiff knew that he was married, and had been told so by several of his fellow workmen.
+
+OCR Text: In cross-examination he admitted that he gave her 71., and not Si., for the wedding-dress.
+Ground Truth: In cross-examination he admitted that he gave her 7l., and not 5l., for the wedding-dress.
+
+OCR Text: It was true that he showed her a house which he had furnished for them.
+Ground Truth: It was true that he showed her a house which he had furnished for them.
+
+OCR Text: That furniture came from the house in which his wife and children resided in London, but he did not tell the plaintiff so.
+Ground Truth: That furniture came from the house in which his wife and children resided in London, but he did not tell the plaintiff so.
+
+OCR Text: The marriage proceeding he did not consider was to be binding, but simply as a formal natter, to enable the plaintiff to live with him..
+Ground Truth: The marriage proceeding, he did not consider was to be binding, but simply as a formal matter, to enable the plaintiff to live with him.
+
+OCR Text: -The- plaintiff, on being recalled,, positively denied that any one informed herthat the defendant was already married,
+Ground Truth: –The plaintiff, on being recalled, positively denied that any one informed her that the defendant was already married.
+
+OCR Text: On' the contrary, she thought the courtship was an honourable oneC.
+Ground Truth: On the contrary, she thought the courtship was an honorable one.
+
+OCR Text: -The learned Secondary, in anmming up, said he never heard a more scandalous defence in a court of justice, and left it to the jury to give the plaintiff such damages as they though, the defendant would be able to pay.
+Ground Truth: —The learned Secondary, in summing up, said he never heard a more scandalous defence in a court of justice, and left it to the jury to give the plaintiff such damages as they thought the defendant would be able to pay.
+
+OCR Text: -Thev found for the plaintiff, damages 751.
+Ground Truth: –They found for the plaintiff, damages 75l.

@@ -1,0 +1,47 @@
+OCR Text: THE ttFRBETHINKER" LIBELS.,
+Ground Truth: THE "FREETHINKER" LIBELS.
+
+OCR Text: On Monday, at the Mansion-house police-court Messrs. Baresay, Foote, and Whittle, described at the proprietor, editor, and printer of the Freen thinker, again appeared, in answer to their bail, charged with having in certain issues of that paper published scandalous and blasphemous libels.
+Ground Truth: On Monday, at the Mansion-house police-court Messrs. Ramsay, Foote, and Whittle, described at the proprietor, editor, and printer of the Free thinker, again appeared, in answer to their bail, charged with having in certain issues of that paper published scandalous and blasphemous libels.
+
+OCR Text: Air. Charles Brdklulgh, the lessee of the premises in Stonecutter-street, where the business of the Free. thought Publishing company is carried on, was also summoned for the same offence.
+Ground Truth: Mr. Charles Bradlaugh, the lessee of the premises in Stonecutter-street, where the business of the Free thought Publishing company is carried on, was also summoned for the same offence.
+
+OCR Text: -Mr. Brad. laugh, on the opening of the case, raised several teohuicalobjections, whichtheLord M1ayoroverruled,
+Ground Truth: —Mr. Bradlaugh, on the opening of the case, raised several technical objections, which the Lord Mayor overruled.
+
+OCR Text: -Mr. Moloney refrained froma openly reading the libels in court, owing to their odious and blasphemous nature and at the suggestion of the Lord Mayor he merely supplied the dates of the several issues.
+Ground Truth: —Mr. Moloney refrained from openly reading the libels in court, owing to their odious and blasphemous nature, and at the suggestion of the Lord Mayor he merely supplied the dates of the several issues.
+
+OCR Text: In the last number, from which the usual obscene woodcut was omitted, there was a paragraph evidently written by one of the defendants, in which it was stated that he intended to make the ears of the court tingle before he had done with it.
+Ground Truth: In the last number, from which the usual obscene woodcut was omitted, there was a paragraph evidently written by one of the defendants, in which it was stated that he intended to make the ears of the court tingle before he had done with it.
+
+OCR Text: -DIr. R. Woodhams, manager of the branch of the London and Westminsterbank, St. John's-wood, produced a signature book and an entry relating to the Freethought Publishing company's account.
+Ground Truth: —Mr. R. Woodhams, manager of the branch of the London and Westminster bank, St. John's-wood, produced a signature book and an entry relating to the Freethought Publishing company's account.
+
+OCR Text: The entry was made by Mr. Bradlaugh, Mrs. Besant, and wit. ness himself, and was dated January, 1877.
+Ground Truth: The entry was made by Mr. Bradlaugh, Mrs. Besant, and witness himself, and was dated January, 1877.
+
+OCR Text: -The production of the pass-book and certain cheques payable to Iiamsay was objected to by Mr. Bradlaugh,
+Ground Truth: —The production of the pass-book and certain cheques payable to Ramsay was objected to by Mr. Bradlaugh.
+
+OCR Text: -Mr. Moloney said the object of putting in the cheques was to show that ]iamsay, Foote, and Whittle were the servants of Mr. Bradlaugh.
+Ground Truth: —Mr. Moloney said the object of putting in the cheques was to show that Ramsay, Foote and Whittle were the servants of Mr. Bradlaugh.
+
+OCR Text: - Mr. Bradlauch admitted that Ramsay was the manager of thle Freethought Publishing company
+Ground Truth: —Mr. Bradlaugh admitted that Ramsay was the manager of the Freethought Publishing company.
+
+OCR Text: -- After a lenzthy discussion, the Lord Mayor ordered the banker's book and the cheques to be impounded, so as to facilitate reference to them hereafter.
+Ground Truth: —After a lengthy discussion, the Lord Mayor ordered the banker's book and the cheques to be impounded, so as to facilitate reference to them hereafter.
+
+OCR Text: On Friday, Mr. Lickfold applied that the case might he withdrawn against the defendant Whittle, who was merely the printer, and who knew nothing whatever of the article or contents of the paper complained of.
+Ground Truth: On Friday, Mr. Lickfold applied that the case might be withdrawn against the defendant Whittle, who was merely the printer, and who knew nothing whatever of the article or contents of the paper complained of.
+
+OCR Text: He was willing to undertake that he would not interfere anv further with the print. ing of the paper.
+Ground Truth: He was willing to undertake that he would not interfere any further with the printing of the paper.
+
+OCR Text: -Mr. Moloney being willing, the case was thenwithdrawn asagainst Whittle.
+Ground Truth: —Mr. Moloney being willing, the case was then withdrawn as against Whittle.
+
+OCR Text: The Lord Mayor committed the other defendants for trial, and fixed Mr. Bradlaugh's bail-himself in 1001., and the other defendants in their own recoi. nisance of 1001. each.
+Ground Truth: The Lord Mayor committed the other defendants for trial, and fixed Mr. Bradlaugh's bail—himself in 100l., and the other defendants in their own recognisances of 100l. each.

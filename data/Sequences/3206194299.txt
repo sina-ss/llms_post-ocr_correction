@@ -1,0 +1,56 @@
+OCR Text: BRUTAL MURDER OF A CHILD.
+Ground Truth: BRUTAL MURDER OF A CHILD.
+
+OCR Text: BATH, SATURDAY.
+Ground Truth: BATH, SATURDAY.
+
+OCR Text: The coroner (Mr. A. R. English) has been engaged during two days, at the Horse and Jockey Inn, Bean- street, investigating the cicumastances attentding ihe death of a female child, the illegitimate ofFspring of a young woman named Elizabeth Hillier, resicing at No. 3, St. James's-court.
+Ground Truth: The coroner (Mr. A. H. English) has been engaged during two days, at the Horse and Jockey Inn, Bean-street, investigating the circumstances attending the death of a female child, the illegitimate offspring of a young woman named Elizabeth Hillier, residing at No. 3, St. James's-court.
+
+OCR Text: Tihe evidence taken proved that prior to the female's confinententsheadmitted to avwowan, named Harvey, who lodged in thesanie house, that she was enciente, which induced her togive her some linen to make clothing for the child.
+Ground Truth: The evidence taken proved that prior to the female's confinement, she admitted to a woman, named Harvey, who lodged in the same house, that she was enceinte, which induced her to give her some linen to make clothing for the child.
+
+OCR Text: She, however, never finished the things, alleging, as ass excuse for not doing so, that *" the child would not live long."
+Ground Truth: She, however, never finished the things, alleging, as an excuse for not doing so, that "the child would not live long."
+
+OCR Text: A day or two since, the female gave birth to the deceased, which was found tied up in a bundle in her box, quite dead, and with the lower jaw broken and pressed back about an inch, clearly indicating that great violence had been used by the unnatural parent to deprive the child of life.
+Ground Truth: A day or two since, the female gave birth to the deceased, which was found tied up in a bundle in her box, quite dead, and with the lower jaw broken and pressed back about an inch, clearly indicating that great violence had been used by the unnatural parent to deprive the child of life.
+
+OCR Text: Information having been given to the police, medical aid was procured, when killier snid, " What tke devil did you make such an oration about-do you want to hang me?"
+Ground Truth: Information having been given to the police, medical aid was procured, when Hiller said, "What the devil did you make such an oration about—do you want to hang me?"
+
+OCR Text: The medical evidence proved that the jaw had been broken through, some one having passed the hand from above downward, and had been occasioned from compression.
+Ground Truth: The medical evidence proved that the jaw had been broken through, some one having passed the hand from above downward, and had been occasioned from compression.
+
+OCR Text: The injuries were the cause of death.
+Ground Truth: The injuries were the cause of death.
+
+OCR Text: The witness Harvey said that Hillier had said to hero:', one oc- casion, " Why you cou~d do away with the child," which of course she refused to do.
+Ground Truth: The witness Harvey said that Hillier had said to her ox one occasion, "Why you could do away with the child," which of course she refused to do.
+
+OCR Text: The jury, after consulting, returned a verdict of " Wilful uurder against liszabetl Hillier," who was forthwith comnmiteed on the coroner's warrant to take her trial at the next assizes.
+Ground Truth: The jury, after consulting, returned a verdict of "Wilful murder against Elizabeth Hillier," who was forthwith committed on the coroner's warrant to take her trial at the next assizes.
+
+OCR Text: TeE R.,kreNw TAvERN, FLEET-STREET.
+Ground Truth: THE RAINBOW TAVERN, FLEET-STREET.
+
+OCR Text: -This celebrated place, formerly a portion of the palace of Cardinal Wolsey, and which, since it has been a tavern nearly two centuries, has been the resort of all the most eminent lawyers, poets, and players, has lately undergone a most material change in the interior.
+Ground Truth: —This celebrated place, formerly a portion of the palace of Cardinal Wolsey, and which, since it has been a tavern nearly two centuries, has been the resort of all the most eminent lawyers, poets, and players, has lately undergone a most material change in the interior.
+
+OCR Text: A portion of the building set apart for pubic use has been formed into one extensive hall, and fitted up in the same style as the other parts of the edifice were when erected by Car. dinal Wolsey.
+Ground Truth: A portion of the building set apart for public use has been formed into one extensive hall, and fitted up in the same style as the other parts of the edifice were when erected by Cardinal Wolsey.
+
+OCR Text: Carved oak and bronze work, in the Elizabethan style, form tne principal features, relieved with panels and illo.Tminated shields.
+Ground Truth: Carved oak and bronze work, in the Elizabethan style, form the principal features, relieved with panela and illuminated shields.
+
+OCR Text: The room is lighted with ormolu gas jets, ingeniously arranged to throw anl equal light over the room.
+Ground Truth: The room is lighted with ormolu gas jets, ingeniously arranged to throw an equal light over the room.
+
+OCR Text: The place is divided into cons partmsents by curiously-formed oaken panels. and the seats are staffed and arranged with cushions covered with crimson Utrecht velvet; and a luxurious carpet, to match, covers the floor.
+Ground Truth: The place is divided into compartments by curiously formed oaken panels, and the seats are stuffed and arranged with cushions covered with crimson Utrecht velvet; and a luxurious carpet, to match, covers the floor.
+
+OCR Text: To Mr. Hutwitz has been entrusted the task of remodelling and fitting the place, which is most uni quely finished in every minute particular.
+Ground Truth: To Mr. Hurwitz has been entrusted the task of remodeling and fitting the place, which is most uniquely finished in every minute particular.
+
+OCR Text: As it ever has been, so it btill remaains, the resort of all the leading lawyers, literatei. and actors of the day, who hourly meet beneath the roof
+Ground Truth: As it ever has been, so it still remains, the resort of all the leading lawyers, literati, and actors of the day, who hourly meet beneath the roof.

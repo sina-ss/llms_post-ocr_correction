@@ -1,0 +1,89 @@
+OCR Text: I BOTLAND.
+Ground Truth: SCOTLAND.
+
+OCR Text: Coiqvicriox Por& MunDin.
+Ground Truth: CONVICTION FOR MURDER.
+
+OCR Text: -At the :tigh court of iusticiary, Edinburgh, on Monday, George Collison, an isnkeeper at Dalkeith, was charged with the murder of Agnes Paterson or Collison, his wife.
+Ground Truth: –At the high court of justiciary, Edinburgh, on Monday, George Collison, an innkeeper at Dalkeith, was charged with the murder of Agnes Paterson or Collison, his wife.
+
+OCR Text: 'The presoner pleaded not guilty.
+Ground Truth: The prisoner pleaded not guilty.
+
+OCR Text: Mary Blyth, servant girl, gave dis- tinct evidence as to the violent blows which had been in. flicted by prisoner with a poker on the head, body, and legs of the deceased, on the 8th of May, and stated that blood floeed profusely from the wounds.
+Ground Truth: Mary Blyth, servant girl, gave distinct evidence as to the violent blows which had been inflicted by prisoner with a poker on the head, body, and legs of the deceased, on the 8th of May, and stated that blood flowed profusely from the wounds.
+
+OCR Text: The witness, on seeing the assault, cried to the prisoner to leave the breath of life in lier, to which be replied that " it was time she was away."
+Ground Truth: The witness, on seeing the assault, cried to the prisoner to leave the breath of life in her, to which he replied that “it was time she was away.”
+
+OCR Text: Witness assisted Mrs. Collison into lead, when she complained much of her leg, and said to her (witneis) that the prisoner would be punished for what he had done.
+Ground Truth: Witness assisted Mrs. Collison into bed, when she complained much of her leg, and said to her (witness) that the prisoner would be punished for what he had done.
+
+OCR Text: She complained that her leg was broken.
+Ground Truth: She complained that her leg was broken.
+
+OCR Text: Both the prisoner and his wife appeared to have been drinking.
+Ground Truth: Both the prisoner and his wife appeared to have been drinking.
+
+OCR Text: Witness saw her mistress early the next day.
+Ground Truth: Witness saw her mistress early the next day.
+
+OCR Text: At that time the prisoner was in bed, and her mis- tress lying on the floor.
+Ground Truth: At that time the prisoner was in bed, and her mistress lying on the floor.
+
+OCR Text: Her clothes hppeared never to Lave been off.
+Ground Truth: Her clothes appeared never to have been off.
+
+OCR Text: She was lying at a considerable distance from the bed.
+Ground Truth: She was lying at a considerable distance from the bed.
+
+OCR Text: There was blood on the spot, which seemed to late come from her leg.
+Ground Truth: There was blood on the spot, which seemed to have come from her leg.
+
+OCR Text: She was quite unable to rise.
+Ground Truth: She was quite unable to rise.
+
+OCR Text: Witness asked her why she was lying there,, when de- ceased said, " Oh, Mary, after you went up to your bed, he tore me out by the hair of the head."
+Ground Truth: Witness asked her why she was lying there, when deceased said, “Oh, Mary, after you went up to your bed, he tore me out by the hair of the head.”
+
+OCR Text: Prisoner was awake, and must have heard her, bat he said nothing.
+Ground Truth: Prisoner was awake, and must have heard her, but he said nothing.
+
+OCR Text: 'Witness and another servant girl lifted her up to a chair, and the prisoner anierwirds assisted them to get her into bed.
+Ground Truth: Witness and another servant girl lifted her up to a chair, and the prisoner afterwards assisted them to get her into bed.
+
+OCR Text: Prisoner said ta her, " See what you have done to yourself nOw, by rising through the night and drinking a bottle of whiiky and six bottles of ale,"
+Ground Truth: Prisoner said to her, “See what you have done to yourself now, by rising through the night and drinking a bottle of whisky and six bottles of ale.”
+
+OCR Text: Witness knew that this could not have been the case, for deceased, on the previous evening, could give no htlp to herself, and was unable to leave the bed.
+Ground Truth: Witness knew that this could not have been the case, for deceased, on the previous evening, could give no help to herself, and was unable to leave the bed.
+
+OCR Text: During the three months witness had been in prisoner's service, she had seen him use the poker several times to sis wife.
+Ground Truth: During the three months witness had been in prisoner’s service, she had seen him use the poker several times to his wife.
+
+OCR Text: The lord iustice, general having summed up, the jury retired for twenty minutes, and returned with a verdict of " Gailty," with a strongrecommendationtomercy.
+Ground Truth: The lord justice- general having summed up, the jury retired for twenty minutes, and returned with a verdict of “Guilty,” with a strong recommendation to mercy.
+
+OCR Text: TheprisonerWas sen tenced to be executed on Monday, the 1st of August.
+Ground Truth: The prisoner was sentenced to be executed on Monday, the 1st of August.
+
+OCR Text: DEATr THROUGH INTOXICATION.
+Ground Truth: DEATH THROUGH INTOXICATION.
+
+OCR Text: O7ii' Saturday fore noon, a painful occurrence, attended. weth fatal conse- quences, took place on board the ship Conqueror, at pre- sent lying in the Victoria harbour, Greenock.
+Ground Truth: –On Saturday forenoon, a painful occurrence, attended with fatal consequences, took place on board the ship Conqueror, at present lying in the Victoria harbour, Greenock.
+
+OCR Text: A num- ber of men were engaged in disebarging her cargo, which consisted of bags of sugar; and, as usualn such cases, one of the labourers steed over the heteis, steadying the roe by which the bags are lifted.
+Ground Truth: A number of men were engaged in discharging her cargo, which consisted of bags of sugar; and, as usual in such cases, one of the labourers stood over the hatch, steadying the rope by which the bags are lifted.
+
+OCR Text: The man stationed at this .post on Saturday was named Chas-les Gorman, who, being' somewhat intoxicated, lost his balance while pulling two bags on to the planks, and was precipitated to the bot- tom of the hold, his head ceming in contact with the keelson.
+Ground Truth: The man stationed at this post on Saturday was named Charles Gorman, who, being somewhat intoxicated, lost his balance while pulling two bags on to the planks, and was precipitated to the bottom of the hold, his head coming in contact with the keelson.
+
+OCR Text: He was killel on the spot.
+Ground Truth: He was killed on the spot.
+
+OCR Text: He has left a wife aend family to lament their loss.
+Ground Truth: He has left a wife and family to lament their loss.
+
+OCR Text: -Greesock Advertier.
+Ground Truth: –Greenock Advertiser.

@@ -1,0 +1,59 @@
+OCR Text: TRAGEDY AT A RELIGIOVS DInNE.
+Ground Truth: TRAGEDY AT A RELIGIOUS DINNER.
+
+OCR Text: -a- NIIM2ROUS PERSONS POISONED.
+Ground Truth: NUMEROUS PERSONS POISONED.
+
+OCR Text: NORTHAMPTON, SATURDAY.
+Ground Truth: NORTHAMPTON, SATURDAY.
+
+OCR Text: -A sensation, which it is impossible to describe, prevails at the present time throughout this district, in reference to the following melancholy occurrence, which has already been attended with fatal result to one person, and the lives of a great number of other parties still remain in a state of great jeopardy.
+Ground Truth: —A sensation, which it is impossible to describe, prevails at the present time throughout this district, in reference to the following melancholy occurrence, which has already been attended with fatal result to one person, and the lives of a great number of other parties still remain in a state of great jeopardy.
+
+OCR Text: From careful inquiries made, it appears that Wednesday last was appointed for the public recognition of the Rev. G. Nicholson, B;A., as the minister of King-street chapel, in this town.
+Ground Truth: From careful inquiries made, it appears that Wednesday last was appointed for the public recognition of the Rev. G. Nicholson, B.A., as the minister of King-street chapel, in this town.
+
+OCR Text: The devotional services having been per- formed, a dinner, which had been prepared for the accommoda- tion of the ministers and friends, took place in the New Hall, Newland, when between thirty and forty persons were present.
+Ground Truth: The devotional services having been performed, a dinner, which had been prepared for the accommodation of the ministers and friends, took place in the New Hall, Newland, when between thirty and forty persons were present.
+
+OCR Text: About an hour after dinner, very alarming symptoms set in, which at once proved that not a few persons were labouring under the effects of some virtflent poison.
+Ground Truth: About an hour after dinner, very alarming symptoms set in, which at once proved that not a few persons were labouring under the effects of some virulent poison.
+
+OCR Text: Amongst the number thus affected was Mr. W. Cornfield, a gentleman much respected by al who knew him.
+Ground Truth: Amongst the number thus affected was Mr. W. Cornfield, a gentleman much respected by all who knew him.
+
+OCR Text: After suffering for some considerable time, he was placed in a fly and conveyed home to bed, where he died the next morning.
+Ground Truth: After suffering for some considerable time, he was placed in a fly and conveyed home to bed, where he died the next morning.
+
+OCR Text: An inquest was opened o i his body, and evidence went to prove that emerald-green had been used in colouring some of the ornaments on the cakes.
+Ground Truth: An inquest was opened on his body, and evidence went to prove that emerald-green had been used in colouring some of the ornaments on the cakes.
+
+OCR Text: Mr. Fairclotli, who had made a post mortem examination of the body, found the coats of the stomach extensively inflamedi and traces of copper ih it.
+Ground Truth: Mr. Faircloth, who had made a post mortem examination of the body, found the coats of the stomach extensively inflamed, and traces of copper in it.
+
+OCR Text: He thought there were slight appearances of arsenic, but was at present unable positively to state.
+Ground Truth: He thought there were slight appearances of arsenic, but was at present unable positively to state.
+
+OCR Text: The inquiry was therefore adjourned again till Wednesday next, to afford time for an analysis to be made, and to see whether any of the other sufferers expire.
+Ground Truth: The inquiry was therefore adjourned again till Wednesday next, to afford time for an analysis to be made, and to see whether any of the other sufferers expire.
+
+OCR Text: _ TEE CHARTIST MEETIirGs.
+Ground Truth: THE CHARTIST MEETINGS.
+
+OCR Text: -On Friday new cutlasses and belts were forwarded to each of the police stations in the metro- polis for all the constables, in case of an emergency.
+Ground Truth: —On Friday new cutlasses and belts were forwarded to each of the police stations in the metropolis for all the constables, in case of an emergency.
+
+OCR Text: They will assemble at the various stations at seven o'clock on Mon- day morning, to await any orders that may arrive from the Police Commissioners.
+Ground Truth: They will assemble at the various stations at seven o'clock on Monday morning, to await any orders that may arrive from the Police Commissioners.
+
+OCR Text: THE CASE OF " TIGER" SMITHU.
+Ground Truth: THE CASE OF “TIGER" SMITH.
+
+OCR Text: -At the Middlesex sessions on Friday, Thomas Smith, alias I Tiger" Smith, a captain in the 15th Bengal Native Infantry, was brought up for judgment, he having been convicted of defrauding Mr. Bishop, the gunsmith, and Mr. Almond, army accoutrement maker, of Bond-,street, of a 19 note and five sovereigns in cash, for cheques on the Oriental Bank, in which prisoner had no account.
+Ground Truth: –At the Middlesex sessions on Friday, Thomas Smith, alias "Tiger" Smith, a captain in the 15th Bengal Native Infantry, was brought up for judgment, he having been convicted of defrauding Mr. Bishop, the gunsmith, and Mr. Almond, army accoutrement maker, of Bond-street, of a £10 note and five sovereigns in cash, for cheques on the Oriental Bank, in which prisoner had no account.
+
+OCR Text: The particulars were given in " LLOYD'S NEWSPAPER" some two orthreeweeksaine..
+Ground Truth: The particulars were given in "LLOYD'S NEWSPAPER" some two or three weeks since.
+
+OCR Text: .The lrned sergeant. sentenced him to hard labour for four calendar months.
+Ground Truth: The learned sergeant sentenced him to hard labour for four calendar months.

@@ -1,0 +1,38 @@
+OCR Text: I TEIE SINSGUAR CIARGE OF CONSPIRACY.,
+Ground Truth: THE SINGULAR CHARGE OF CONSPIRACY.
+
+OCR Text: At Marlborougb-street police-courtI o Thursdta rf~noA,. Rooerl GordtonsRp omoe 6 Thistle-grove. and Mr. John HenrpjSmaflipoe, tailor, Maddbx-street, surrendered for further hearing on a charge of conspiracy.
+Ground Truth: At Marlborough-street police-court, on Thursday afternoon, Mr. Robert Gordon Hope Johnstone, 66, Thistle-grove, and Mr. John Henry Smallpage, tailor, Maddox-street, surrendered for further hearing on a charge of conspiracy.
+
+OCR Text: - Mr. Serjeant Ballantiae ha igihntiated that as moat of the bills bad been returned to Mz. bilbanke, it was more than probable that an understanding would hbe arrived at between the plaintiff and defendants, Mr. Knox saidthecast was entirely in Mr. Serjeant Ballantine's hands and if he thought proper to withdraw-from the pro. secution he (Mr. Knox) would offer no obstacle.
+Ground Truth: —Mr. Serjeant Ballantine having intimated that as most of the bills had been returned to Mr. Milbanke, it was more than probable that an understanding would be arrived at between the plaintiff and defendants, Mr. Knox said the case was entirely in Mr. Serjeant Ballantine's hands, and if he thought proper to withdraw from the prosecution he (Mr. Knox) would offer no obstacle.
+
+OCR Text: He confessedhe thonghtthemcase very weak, andhedidnot think it was one upon whicha jury wouid give-a conviefion
+Ground Truth: He confessed he thought the case very weak, and he did not think it was one upon which a jury would give a conviction.
+
+OCR Text: -The solicitors on either side having consulted together for some time, Mir. Serjeant Ballantine said that. whaile there was no doubt as to the: importance of the question as regarded Major John. stone' amisapplying-the bills, still he quite coincided withi the learned' magistrate's judgmenet that he was trusatee and not hailee in the matter, and he confessed'thatbhe tbouglittbat his worsbip would, in the conclusion, decide'tbatithere was nO case to send before a jury.
+Ground Truth: —The solicitors on either side having consulted together for some time, Mr. Serjeant Ballantine said that, while there was no doubt as to the importance of the question as regarded Major Johnstone's misapplying the bills, still be quite coincided with the learned magistrate's judgment that he was trustee and not bailee in the matter, and he confessed that he thought that his worship would, in the conclusion, decide that there was no case to send before a jury.
+
+OCR Text: The bills had been given-up, and he was told that Mr. Smallpage never bad the bills, and he hoped that no imputation from any remarks of his would bie left upon Mr. Smalp~age's character, and he begged, with the permisason of M .r. Knox, to -withdraw from the prosecntion.
+Ground Truth: The bills had been given up, and he was told that Mr. Smallpage never had the bills, and he hoped that no imputation from any remarks of his would be left upon Mr. Smallpage's character, and he begged, with the permission of Mr. Knox, to withdraw from the prosecution.
+
+OCR Text: -Mr. Besley said that Major Johastone had never broken any engaement he bad entered into with Mr. M~ilbanke. and if *he were put on his dath he could give asatisfactory explanation of. the present transaction.
+Ground Truth: —Mr. Besley said that Major Johnstone had never broken any engagement he had entered into with Mr. Milbanke, and if he were put on his oath he could give a satisfactory explanation of the present transaction.
+
+OCR Text: He was quite willing to meet the question in any court, and toanswer the imputation brought against him.
+Ground Truth: He was quite willing to meet the question in any court, and to answer the imputation brought against him.
+
+OCR Text: - Major'Johnstone: Most certainly.
+Ground Truth: —Major Johnstone: Most certainly.
+
+OCR Text: -4r. Digby Seymooursaidtbere ad -been nothing from frst to last that iii the sligheest degree implicated Mr. Small. page in' a fraudulent transahtion.
+Ground Truth: —Mr. Digby Seymour said there had been nothing from first to last that in the slightest degree implicated Mr. Smallpage in a fraudulent transaction.
+
+OCR Text: -Mr. Knox said that Major.Johnstone's conduct had been most unsatisfacory, to Sav the least ofait; for looking at his age and the age, of the young gentleman (Mr. Milbanke), he ought to have protested him, instead of which he (Mr. Miilbsnke) had been swindled out of 10,5001.
+Ground Truth: —Mr. Knox said that Major Johnstone's conduct had been most unsatisfactory, to say the least of it; for looking at his age and the age of the young gentleman (Mr. Milbanke), he ought to have protected him, instead of which he (Mr. Milbanke) had been swindled out of 10,500l.
+
+OCR Text: As regarded Mr. Smalipage, he was bound to say that he believed be was perfoctly innocent of the charge preferred against him.
+Ground Truth: As regarded Mr. Smallpage, he was bound to say that he believed he was perfectly innocent of the charge preferred against him.
+
+OCR Text: H~e accordinglv dismissed the case.
+Ground Truth: He accordingly dismissed the case.

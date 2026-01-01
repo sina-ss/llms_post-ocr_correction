@@ -1,0 +1,86 @@
+OCR Text: -TEST Od) BAILEY TRIALS,
+Ground Truth: LATEST OLD BAILEY TRIALS
+
+OCR Text: BOPE1 AND VIOLENCE BY A SOLDIER.
+Ground Truth: ROBBERY AND VIOLENCE BY A SOLDIER.
+
+OCR Text: -James pincher, a soldier wearing the uniform of the Grenadiet esards was indicted for a robbery with violence 5fid et' arris, and stealing from her a watch itd oiter articles, her property.
+Ground Truth: —James Fletcher, a soldier wearing the uniform of the Grenadier guards, was indicted for a robbery with violence on Bridget Harris, and stealing from her a watch and other articles, her property.
+
+OCR Text: -The proseoutasl wa c domestic servant employed at the Trafalgai w8e arafalgar-square, and having been allowed i4.ejiday on Sunday, the 27th of August last, she wets out to visit her sister and mother.
+Ground Truth: —The prosecutrix was a domestic servant employed at the Trafalgar hotel, Trafalgar-square, and having been allowed a holiday on Sunday, the 27th of August last, she went out to visit her sister and mother.
+
+OCR Text: She was returlnqhome about eleven o'clock on the same ~ight, ORwhl passing along, the Eb6rae-guards ia St- James's-psrk,'she was accosted by the pamder ho seized her by the throat, made a roort her watch, vwhich was attached to a guardchain round her neck, and the chain breaking the ner obtained possession of the watch, and immsei~olkKolcked her down and then ran away, ameed by an intelligent rad named Calling, who ad witnesysed the robbery.
+Ground Truth: She was returning home about eleven o'clock on the same night, and while passing along the Horse-guards parade, in St. James's-park, she was accosted by the prisoner, who seized her by the throat, made a snatch at her watch, which was attached to a guard-chain round her neck, and the chain breaking the prisoner obtained possession of the watch, and immediately knocked her down and then ran away, pursued by an intelligent lad named Colling, who had witnessed the robbery.
+
+OCR Text: The screams of the resre~trix attractad a police constable named ved who found her lying on the ground.
+Ground Truth: The screams of the prosecutrix attracted a police constable named Wood, who found her lying on the ground.
+
+OCR Text: He rased her apm and then went in pursuit of her assailact asho inr the meantime however bad been taken ltc custo6lv by Constable Bartholomew, 545 A, actjng ou tle information of the lad Colling.
+Ground Truth: He raised her up, and then went in pursuit of her assailant, who in the meantime however had been taken into custody by Constable Bartholomew, 545 A, acting on the information of the lad Colling.
+
+OCR Text: The psi, , when brought to the spot where the robbery had taken place, was at once identified and charged by the prosecutril with the robbery.
+Ground Truth: The prisoner, when brought to the spot where the robbery had taken place, was at once identified and charged by the prosecutrix with the robbery.
+
+OCR Text: He became rislent, bit one of the constables severelyin the arm, %ad it required the aid of three persons besides the two oficors to convey him to the police station.
+Ground Truth: He became violent, bit one of the constables severely in the arm, and it required the aid of three persons besides the two officers to convey him to the police station.
+
+OCR Text: The watch was not found.
+Ground Truth: The watch was not found.
+
+OCR Text: -The defence set up by the - oner was that the prosecutrix had been in his ,orapany treating him all the afternoon, and for that orpose he called two of his comrades.
+Ground Truth: —The defence set up by the prisoner was that the prosecutrix had been in his company treating him all the afternoon, and for that purpose he called two of his comrades.
+
+OCR Text: The jury, atera short conference, returned a Verdict of ,Gllty.11
+Ground Truth: The jury, after a short conference, returned a verdict of "Guilty."
+
+OCR Text: - In answer to the court, the sergeant of the prisoner's company said that he bore a very bad tearater in the regiment.
+Ground Truth: —In answer to the court, the sergeant of the prisoner's company said that he bore a very bad character in the regiment.
+
+OCR Text: -The recorder said the prisoner was very properly convicted of a cruel and 0omanly robbery, and had aggravated his serious effence by the defence he had attempted.
+Ground Truth: —The recorder said the prisoner was very properly convicted of a cruel and unmanly robbery, and had aggravated his serious offence by the defence he had attempted.
+
+OCR Text: The sentenceof the court was that he be kept in penal servitude for the term of seven years.
+Ground Truth: The sentence of the court was that he be kept in penal servitude for the term of seven years.
+
+OCR Text: BUaGLAnY.
+Ground Truth: BURGLARY.
+
+OCR Text: -John Douley, twenty-two, was indicted for having burplariously broken into the dwellisg-hoUse of William Weal', and stealing a urge and other property.
+Ground Truth: —John Douley, twenty-two, was indicted for having burglariously broken into the dwelling-house of William Weall, and stealing a purse and other property.
+
+OCR Text: -The evidence clearly ved that the prisoner enteredthe premises of the Presecoter, situated at Lothbury-parlr, Brixton
+Ground Truth: —The evidence clearly proved that the prisoner entered, the premises of the prosecutor, situated at Lothbury-park, Brixton.
+
+OCR Text: ;sme of the property stolen was found on the priroer.
+Ground Truth: Some of the property stolen was found on the prisoner.
+
+OCR Text: -In his defence, the prisoner said that the robbery was very much exaggerated, and that it was possible the policeman who took him into oustody, sed who was silly, was the real thief.
+Ground Truth: —In his defence, the prisoner said that the robbery was very much exaggerated, and that it was possible the policeman who took him into custody, and who was silly, was the real thief.
+
+OCR Text: -The jury, without waiting for his lordship to sum up, said they were satisfied of the prisoner's guilt.
+Ground Truth: —The jury, without waiting for his lordship to sum up, said they were satisfied of the prisoner's guilt.
+
+OCR Text: -Mr. Besley ,aid that when the prisoner was in custody he told 51r. Weall that a quarter cask of sherry, which he had upset, was the only thing worth having.
+Ground Truth: —Mr. Besley said that when the prisoner was in custody he told Mr. Weall that a quarter cask of sherry, which he had upset, was the only thing worth having.
+
+OCR Text: -'His lordship sentenced the prisoner to twelve montha' imeprisonment with bard labour.
+Ground Truth: —His lordship sentenced the prisoner to twelve months' imprisonment with hard labour.
+
+OCR Text: TiE CASE OF ALLEGED CONCEALMENT OrVn rTa.
+Ground Truth: THE CASE OF ALLEGED CONCEALMENT OF BIRTH.
+
+OCR Text: -On Wednesday, Mary Gennaw, twenty-eight, pinster, woe indicted for having concealed the birth af a child of which she had been delivered.
+Ground Truth: —On Wednesday, Mary Gennaw, twenty-eight, spinster, was indicted for having concealed the birth of a child of which she had been delivered.
+
+OCR Text: 'The indictment charged Tlom4 Agdridge with co repliitv, but with respect to him the grand jury had ignorid the bill
+Ground Truth: The indictment charged Thomas Aldridge with complicity, but with respect to him the grand jury had ignored the bill.
+
+OCR Text: -From Mur. Liley's opening i transpired hat so far from concealment, the poisoner had not saly mentioned her condition to several persons, but had ctoally employed an undertaker pubhily to later the child
+Ground Truth: —From Mr. Lilley's opening it transpired that so far from concealment, the prisoner had not only mentioned her condition to several persons, but had actually employed an undertaker publicly to inter the child.
+
+OCR Text: -Mr. Cooper, on this, submitted the indictment could not be sustained,
+Ground Truth: —Mr. Cooper, on this, submitted the indictment could not be sustained.
+
+OCR Text: -The recorder cosscrrrd, and directed the jury to acquit the prisoner, who was at once discharged.
+Ground Truth: —The recorder concurred, and directed the jury to acquit the prisoner, who was at once discharged.

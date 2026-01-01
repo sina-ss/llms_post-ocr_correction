@@ -1,0 +1,104 @@
+OCR Text: SO=XNG DEATH O A LONDON 3TANKER
+Ground Truth: SHOCKING DEATH OF A LONDON BANKER
+
+OCR Text: ON Friday Mr. A. Braxton HiokA, deputy-coroner for the r Western Division of Middlesex, held an inquiry at Hilling- don House, near Uxbridge, into thecirCnmstances attend. a ing the death of Mr. lenry Bichard Cox, aged eighty- seven years, a member of ihe well-known banking firn of - Cox and Co., of (Charing-cross, who died on the 23rd inst, .
+Ground Truth: ON Friday Mr. A. Braxton Hicks, deputy-coroner for the Western Division of Middlesex, held an inquiry at Hillingdon House, near Uxbridge, into the circumstances attending the death of Mr. Henry Richard Cox, aged eighty-seven years, a member of the well-known banking firm of Cox and Co., of Charging-cross, who died on the 23rd inst.
+
+OCR Text: Mr. Frederick Cox, of 3 Grosvenor-creseent, S.W., identified the deceased as Lis uncle, and stated that he reaided atfillingdon House.
+Ground Truth: Mr. Frederick Cox, of 3, Grosvenor crescent, S. W., identified the deceased as his uncle, and stated that he resided at Hillingdon House.
+
+OCR Text: The witness last saw him alive and well on the 20th inst.
+Ground Truth: The witness last saw him alive and well on the 20th inst.
+
+OCR Text: Two days later he heard that he had with an accident, and wiitness arrived at the house just as he was dying.
+Ground Truth: Two days later he heard that be had with an accident, and witness arrived at the house just as he was dying.
+
+OCR Text: Joseph Brooks, valet to the deceased, stated that Mr. Cox was in his usual health on Tuesday.
+Ground Truth: Joseph Brooks, valet to the deceased, stated that Mr. Cox was in his usual health on Tuesday.
+
+OCR Text: At a quarter to eight o'clock in the evening the witness left him in his room sitting In an armchair near the fire whilst he went to get the tray ready. for dinner.
+Ground Truth: At a quarter to eight o'clock in the evening the witness left him in his room sitting in an armchair near the fire whilst he went to get the tray ready, for dinner.
+
+OCR Text: Upon returning, aftger an absence of five minutes, he found the deceased lying on the mat much burned.
+Ground Truth: Upon returning, after an absence of five minutes, he found the deceased lying on the mat much burned.
+
+OCR Text: The room was fual of smoke.
+Ground Truth: The room was full of smoke.
+
+OCR Text: The old gentleman always used to steady himself when getting oat of his chair by etohing hold of the mantelpiece.
+Ground Truth: The old gentleman always used to steady himself when getting out of his chair by catching hold of the mantelpiece.
+
+OCR Text: When witness left him he was dosing.
+Ground Truth: When witness left him he was dosing.
+
+OCR Text: Frederiok Shaw, valet and footman to Sir Charles Cox, who also resided at Hillingdon House, stated that on the evening in question he was opposite the deceased's room when he heard him groaning.
+Ground Truth: Frederick Shaw, valet and footman to Sir Charles Cox, who also resided at Hillingdon House, stated that on the evening in question he was opposite the deceased’s room when he heard him groaning.
+
+OCR Text: Upon t entering the apartment, which was full of smoke, he dis- F fcovered Mr. Cox lying on the fender.
+Ground Truth: Upon entering the apartment, which was full of smoke, he discovered Mr. Cox lying on the fender.
+
+OCR Text: He lifted him up - t a-d placed him on a rug.
+Ground Truth: He lifted him up and placed him on a rug.
+
+OCR Text: He was really lying in the a fender with his right side near the fire, and when witness Iraised himuhis clothes" blazedup."
+Ground Truth: He was really lying in the fender with his right side near the fire, and when witness raised him his clothes "blazed up."
+
+OCR Text: Havingextinguished Ir the flames as quickly as possible, witness called a doctor and other assistance.
+Ground Truth: Having extinguished the flames as quickly as possible, witness called a doctor and other assistance.
+
+OCR Text: The deceased was wearing a loose fdressing-gown.
+Ground Truth: The deceased was wearing a loose dressing-gown.
+
+OCR Text: When he had been lifted up he asked, a "Who's that ?" and upon witness answering " Frederick," a the eec3ased added, " Thank God."
+Ground Truth: When he had been lifted up be asked, “Who's that?” and upon witness answering “Frederick," the deceased added, "Thank God."
+
+OCR Text: Dr. Charles Roberts, of Uxoridge, deposed that he had attended the deceased professionally for twenty-four years.
+Ground Truth: Dr. Charles Roberts, of Uxbridge, deposed that he had attended the deceased professionally for twenty-four years.
+
+OCR Text: He was a hale and hearty man.
+Ground Truth: He was a hale and hearty man.
+
+OCR Text: On Tuesday morning witness visited him, o and found that he was suffering from slight indigestion.
+Ground Truth: On Tuesday morning witness visited him, and found that he was suffering from slight indigestion.
+
+OCR Text: 0 In the evening, at half-past seven o'clock, his partner saw him, and was sent for after the accident, witness following at a quarter to nine.
+Ground Truth: In the evening, at half-past seven o'clock, his partner saw him, and was sent for after the accident, witness following at a quarter to nine.
+
+OCR Text: The deceased was then in a very qexhausted condition and only partially conscious.
+Ground Truth: The deceased was then in a very exhausted condition and only partially conscious.
+
+OCR Text: Death ensued at half-past twelve midnight.
+Ground Truth: Death caused at half-past twelve midnight.
+
+OCR Text: Upon making a , subsequent examination of the body witness found exten- t sive and deep burns on the back of the head, the right n side, side of face, nose, neck, shoulder, arm, and the whole r. of the right side down to the hip.
+Ground Truth: Upon making a subsequent examination of the body witness found extensive and deep burns on the back of the head, the right side, side of face, nose, neck, shoulder, arm, and the whole of the right side down to the hip.
+
+OCR Text: The cause of death . vwas shock to the system following the burns.
+Ground Truth: The cause of death was shock to the system following the burns.
+
+OCR Text: The n coroner having remarked upon the sad nature of the case, d the jury returned a verdict of accidental death.
+Ground Truth: The coroner having remarked upon the sad nature of the case, the jury returned a verdict of accidental death.
+
+OCR Text: h O ALLEGED SEnIOuS ASSAULT.
+Ground Truth: ALLEGED SERIOUS ASSAULT.
+
+OCR Text: -A SINGULAR CASE.
+Ground Truth: —A SINGULAR CASE.
+
+OCR Text: - u George White, nineteen, described as a coal trimmer, of r- 143, Hooper's-road, Custom-house, and Annie Hurley, r. twenty-six, an unfortunate, of 47, Martindale-road, Can- *t ning Town, was brought up on remand, before Mr. Cook, 3e at the West Ham Police-court, charged with being con. id eerued together in violently assaulting a seaman named eO J bn Kent at 73, Uartindale-road, Canning Town.
+Ground Truth: — George White, nineteen, described as a coal trimmer, of 143, Hooper's-road, Custom-house, and Annie Hurley, twenty-six, an unfortunate, of 47, Martindale-road, Canning Town, was brought up on remand, before Mr. Cook, at the West Ham Police-court, charged with being concerned together in violently assaulting a seaman named John Kent at 73, Martindale-road, Canning Town.
+
+OCR Text: Mr. d 8 larrman conducted the prosecution, but the injured man wd was still unable to appear owing to the injuries he had !y received.
+Ground Truth: Mr. Sharman conducted the prosecution, but the injured man was still unable to appear owing to the injuries he had received.
+
+OCR Text: Mr. Sharman understood it would be at least W1 four months before the man could attend, if ever, for he w as now paralysed and had lost his speech.
+Ground Truth: Mr. Sharman understood it would be at least four months before the man could attend, if ever, for he was now paralysed and had lost his speech.
+
+OCR Text: Inspector Vr Cummings rsaid he saw tho man in the hospital on Thuts- es day night, and he was then in a very bad state,
+Ground Truth: Inspector Cummings said he saw the man in the hospital on Thursday night, and he was then in a very bad state.
+
+OCR Text: The ry doctor informed him thab there wasz no hope of his Eet recoverg,
+Ground Truth: The doctor informed him that there was no hope of his recovery.
+
+OCR Text: The prisoners werer futrther remanded.
+Ground Truth: The prisoners were further remanded.

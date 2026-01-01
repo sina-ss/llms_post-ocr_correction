@@ -1,0 +1,95 @@
+OCR Text: THE MURtDER 'AT MILE-END.,
+Ground Truth: THE MURDER AT MILE-END.
+
+OCR Text: Last Monday morning the neighbours ot John Blair, a journeyman bricklayer, living in Joseph-street, Burdett-road, Mile-end Oldtown, observed that the blinds of his house remained down, long after the hour at which they were usually raised.
+Ground Truth: Last Monday morning the neighbours of John Blair, a journeyman bricklayer, living in Joseph-street, Burdett-road, Mile-end Old-town, observed that the blinds of his house remained down, long after the hour at which they were usually raised.
+
+OCR Text: A child, who had been the playmate of Blair's daughter Amelia, was greatly concerned at this, for Amelia had told her of the dreadful threats in which her father indulged.
+Ground Truth: A child, who had been the playmate of Blair's daughter Amelia, was greatly concerned at this, for Amelia had told her of the dreadful threats in which her father indulged.
+
+OCR Text: It would seem that round about Blair's house people had misgivings.
+Ground Truth: It would seem that round about Blair's house people had misgivings.
+
+OCR Text: They appeared to have been prepared by the violence of his conduct and language for a catastrophe.
+Ground Truth: They appeared to have been prepared by the violence of his conduct and language for a catastrophe.
+
+OCR Text: He had given way to drink: he had been suspended from his work at the Bow-common gas works.
+Ground Truth: He had given way to drink: he had been suspended from his work at the Bow-common gas works.
+
+OCR Text: He had suffered from ddliriism trenens, and in his excited moments he had been heard to declare that he would murder his family and destroy himself.
+Ground Truth: He had suffered from delirium tremens, and in his excited moments he had been heard to declare that he would murder his family and destroy himself.
+
+OCR Text: Blair was seen to fetch some beer on Sun. day evening; and from that time nothing had been heard of him or the family.
+Ground Truth: Blair was seen to fetch some beer on Sunday evening; and from that time nothing had been heard of him or the family.
+
+OCR Text: When the police, at the instigation of the neighbours, broke into the house on Monday morning, they found that the mad drunkard had carried out his awful threats to the letter.
+Ground Truth: When the police, at the instigation of the neighbours, broke into the house on Monday morning, they found that the mad drunkard had carried out his awful threats to the letter.
+
+OCR Text: His wife lay dead in the front room with her baby inher arms.
+Ground Truth: His wife lay dead in the front room with her baby in her arms.
+
+OCR Text: On the floor by the bed lay Blair's body.
+Ground Truth: On the floor by the bed lay Blair's body.
+
+OCR Text: In the back room were the bodies of the three remaining children.
+Ground Truth: In the back room were the bodies of the three remaining children.
+
+OCR Text: All, with their throats cut 1
+Ground Truth: All, with their throats cut!
+
+OCR Text: According to the medical testimony the woman and her children had all been murdered in their sleep; and then the murderer had destroyed himself.
+Ground Truth: According to the medical testimony the woman and her children had all been murdered in their sleep; and then the murderer had destroyed himself.
+
+OCR Text: Neighbours' testimony goes to show that Blair, when calm and rational, and free from the influence of drink, was an affectionate husband and father.
+Ground Truth: Neighbours testimony goes to show that Blair, when calm and rational, and free from the influence of drink, was an affectionate husband and father.
+
+OCR Text: He had a comfortable home.
+Ground Truth: He had a comfortable home.
+
+OCR Text: He was, for his rank, fairly prosperous.
+Ground Truth: He was, for his rank, fairly prosperous.
+
+OCR Text: His suspension from work was, it is believed, caused by his intemperance.
+Ground Truth: His suspension from work was, it is believed, caused by his intemperance.
+
+OCR Text: Had Blair not given way to the. most terrible vice which afflicts the working classes ; which wrecks fair homes, fills prisons, and leads to the workhouse-he would have shrunk with horror and loathing even from the printed record of such a series of crimes as he, with his own drunkard's hand, committed.
+Ground Truth: Had Blair not given way to the most terrible vice which afflicts the working classes; which wrecks fair homes, fills prisons, and leads to the workhouse—he would have shrunk with horror and loathing even from the printed record of such a series of crimes as he, with his own drunkard's hand, committed.
+
+OCR Text: Blair's crimes suggest a return to a subject which has been left dormant for some time, past.
+Ground Truth: Blair's crimes suggest a return to a subject which has been left dormant for some time past.
+
+OCR Text: Should not mes reduced to the insane condition in which he was, by alcoholic poisoning, be placed under restraint?
+Ground Truth: Should not men reduced to the insane condition in which he was, by alcoholic poisoning, be placed under restraint?
+
+OCR Text: When amwi has become known in his neighbourhood an an habitual drunkard, in whose brain homicidal ideas are working; when he has ceased to have any restraint over himself; when drink has become an unappeasable craving within him; surely the time has come to protect both himself and those who are dependent upon him !
+Ground Truth: When a man has become known in his neighbourhood as an habitual drunkard, in whose brain homicidal ideas are working; when he has ceased to have any restraint over himself; when drink has become an unappeasable craving within him; surely the time has come to protect both himself and those who are dependent upon him!
+
+OCR Text: Had Blair been put under restraint in time, the probability is that he would have reformed.
+Ground Truth: Had Blair been put under restraint in time, the probability is that he would have reformed.
+
+OCR Text: But how is the dipsomaniac to be handled t
+Ground Truth: But how is the dipsomaniac to be handled?
+
+OCR Text: When does the danger begin?
+Ground Truth: When does the danger begin?
+
+OCR Text: To whom shall be entrusted the power of Iocking a man up for drunken habits'dangerous to himself and his neighbours ?
+Ground Truth: To whom shall be entrusted the power of locking a man up for drunken habits dangerous to himself and his neighbours?
+
+OCR Text: We freely confess that the question isburrc~nded by difficulties; but it is not theflesl ~I~t on this account.
+Ground Truth: We freely confess that the question is surrounded by difficulties; but it is not the less important on this account.
+
+OCR Text: It is a tangled subject which presses for immediata solution, in a society like ours, where half the crime and half the poverty of the land are directly traceable to drunkenness.
+Ground Truth: It is a tangled subject which presses for immediate solution, in a society like ours, where half the crime and half the poverty of the land are directly traceable to drunkenness.
+
+OCR Text: [In Blair's case we have evidence that his poor children went to bed at night dreading lest their father should carry out upon them the threats which he was wont to, mutter in his cups.
+Ground Truth: In Blair's case we have evidence that his poor children went to bed at night dreading lest their father should carry out upon them the threats which he was wont to mutter in his cups.
+
+OCR Text: The children next door were half prepared to find their playmates murdered any morning.
+Ground Truth: The children next door were half prepared to find their playmates murdered any morning.
+
+OCR Text: From these indications of the impression the drunkard had produced around him, we may imagine the life his wife must have led, and. the long sad hourswhich preceded the final catastrophe.
+Ground Truth: From these indications of the impression the drunkard had produced around him, we may imagine the life his wife must have led, and the long sad hours which preceded the final catastrophe.
+
+OCR Text: There are scores of men under the control of keepers who are not half so mad as Blair appears to have been for many days before he raised his homicidal hand against his own flesh and blood.
+Ground Truth: There are scores of men under the control of keepers who are not half so mad as Blair appears to have been for many days before he raised his homicidal hand against his own flesh and blood.

@@ -1,0 +1,83 @@
+OCR Text: TRIALS AT THE MDLESEX SESSIONS.,.
+Ground Truth: TRIALS AT THE MIDDLESEX SESSIONS.
+
+OCR Text: The December sessions for crininal businessa were commenced on Monday at Clerkenwell..
+Ground Truth: The December sessions for criminal business, were commenced on Monday at Clerkenwell.
+
+OCR Text: The sittings of Jjs court for the year 1872 were fixed, and on one 5o sion only-the Mary sessions-l will the Oonrt sit in th'e same week as the Central Criminal court.
+Ground Truth: The sittings of this court for the year 1872 were fixed, and on one occasion only—the May sessions—will the Court sit in the same week as the Central Criminal court.
+
+OCR Text: THE PsOLIo D THEIR DUTIES ATTHE COURT.
+Ground Truth: THE POLICE AND THEIR DUTIES AT THE COURT.
+
+OCR Text: - When the case of a young man named Ross was called on, charged with stealing a suit of clothes, value 31. 2e., the property of his master, neither the constables nor thenother witnesses were in attendance.
+Ground Truth: —When the case of a young man named Ross was called on, charged with stealing a suit of clothes, value 3l. 2s., the property of his master, neither the constables nor the other witnesses were in attendance.
+
+OCR Text: They were repeatedly called, but did not answer for about 10 nainutea.
+Ground Truth: They were repeatedly called, but did not answer for about 10 minutes.
+
+OCR Text: -Police-cosstable 475 Y gut 'into the witness-box, and in answer to the Assistant-judge as to the reason of his absence, said he was outside the door
+Ground Truth: —Police-constable 475 Y got into the witness-box, and in answer to the Assistant-judge as to the reason of his absence, said he was outside the door.
+
+OCR Text: That was all he had to say.
+Ground Truth: That was all he had to say.
+
+OCR Text: -The Assistantjudge: You were called half-an-hour ago.
+Ground Truth: —The Assistant-judge: You were called half-an-hour ago.
+
+OCR Text: I shall not allow your expenses.
+Ground Truth: I shall not allow your expenses.
+
+OCR Text: -Police-eOnstable' 479 Y, who had been olt of court during the evidence o' the other officer, said that having had no breakfast he went to get somse refreshment, and the witnesses followed him.
+Ground Truth: —Police-constable 479 Y, who had been out of court during the evidence of the other officer, said that having had no breakfast he went to get some refreshment, and the witnesses followed him.
+
+OCR Text: -The Assistant-judge: I shall allow you your expenses, because I think you have told Ithe truth, but I shall disallow the other officer's.
+Ground Truth: —The Assistant-judge: I shall allow you your expenses, because I think you have told the truth, but I shall disallow the other officer's.
+
+OCR Text: Constables having cases should not leave the precincts of the court.
+Ground Truth: Constables having cases should not leave the precincts of the court.
+
+OCR Text: *TRE RING.DR-OPPING TaBici.
+Ground Truth: THE RING-DROPPING TRICK.
+
+OCR Text: -Davma Prowse, 21, described as a labourer, was charged with attempting to obtain It. by false pretences from Mr. W. E. Frere, of 3, King's Bench-walk, Temple, barrister-atlaw.
+Ground Truth: —Davia Prowse, 21, described as a labourer, was charged with attempting to obtain 1l. by false pretences from Mr. W. E. Frere, of 3, King's Bench-walk, Temple, barrister-at-law.
+
+OCR Text: -This case was an instance of an attempt to practise the old trick of ring-dropping.
+Ground Truth: —This case was an instance of an attempt to practise the old trick of ring-dropping.
+
+OCR Text: The ring, which the prisoner offered to sell for a sovereign, was shown to be made of brass, and nearly valueless.
+Ground Truth: The ring, which the prisoner offered to sell for a sovereign, was shown to be made of brass, and nearly valueless.
+
+OCR Text: - For the prisoner, who received a good character, it was contended that he had not been guilty of any false pretence with respect to the ring, as he bad made no assertion either as to its value or the material of which it was made.
+Ground Truth: —For the prisoner, who received a good character, it was contended that he had not been guilty of any false pretence with respect to the ring, as he had made no assertion either as to its value or the material of which it was made.
+
+OCR Text: -The jury deliberated a few rcminites, and then returned a verdict of " Not guilty."
+Ground Truth: —The jury deliberated a few minutes, and then returned a verdict of "Not guilty."
+
+OCR Text: -Sir W. Bodkin cautioned the prisoner as to his fature conduct.
+Ground Truth: —Sir W. Bodkin cautioned the prisoner as to his future conduct.
+
+OCR Text: ROBBERY BY AN ITALIAN COOK.
+Ground Truth: ROBBERY BY AN ITALIAN COOK.
+
+OCR Text: - FranCiSCO Capriono, 28, was indicted for stealing six watches, the property of Louis Ayme.
+Ground Truth: –Francisco Cupriono, 28, was indicted for stealing six watches, the property of Louis Ayme.
+
+OCR Text: -There was no counsel engaged on either side, although the prosecutor is a Frenchman and the prisoner an Italian, which involved a double interpreting of the evidence,
+Ground Truth: –There was no counsel engaged on either side, although the prosecutor is a Frenchman and the prisoner an Italian, which involved a double interpreting of the evidence.
+
+OCR Text: It appeared that the prosecutor was a dealer in watches, living at Fleet-row, Eyre-street-hill, Clerkenwell, and on the afternoon of the 13th November the prosecutor went out for about a quarter of an hour, and on his return he found that the lock had been broken and the room door open.
+Ground Truth: It appeared that the prosecutor was a dealer in watches, living at Fleet-row, Eyre-street-hill, Clerkenwell, and on the afternoon of the 13th November the prosecutor went out for about a quarter of an hour, and on his return he found that the lock had been broken and the room door open.
+
+OCR Text: He then looked to see if all his watches were safe, and missed six which had been left with him for repair.
+Ground Truth: He then looked to see if all his watches were safe, and missed six which had been left with him for repair.
+
+OCR Text: Frdm what his landlord told him suspicions fell upon the prisoner. who wag captured the same afternoon, with twfo of the stolen watches in his possession.
+Ground Truth: From what his landlord told him suspicions fell upon the prisoner, who was captured the same afternoon, with two of the stolen watches in his possession.
+
+OCR Text: -The prisoner denied all knowledge of the robbery, but gave no account of how the two stolen watches had come into his possession.
+Ground Truth: –The prisoner denied all knowledge of the robbery, but gave no account of how the two stolen watches had come into his possession.
+
+OCR Text: -He was found "Guilty," and sentenced to 12 months' hard labour.
+Ground Truth: –He was found "Guilty," and sentenced to 12 months' hard labour.

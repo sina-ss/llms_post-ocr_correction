@@ -1,0 +1,47 @@
+OCR Text: FRICHTFUL CRUELTY.
+Ground Truth: FRIGHTFUL CRUELTY.
+
+OCR Text: At the Mary-le-bone Police Office on Friday, Iety Riddle, foreman to Robert Towscr, a chimney-sweeper, residing in Adams'-mews, Portman-square, appeared be. fore :the magistrates on a summons obtained against him by Eeed, the chief messenger to the overseers of Mary. Ie-bone, charging him under the. 4th and 5th of William IV.,; c. 35, with the following act of cruelty towards James Arnold, a boy, about 12 years of age, and* ho for some time' past has been in Towser's employ.
+Ground Truth: At the Mary-le-bone Police Office on Friday, Henry Riddle, foreman to Robert Towser, a chimney-sweeper, residing in Adams'-mews, Portman-square, appeared before the magistrates on a summons obtained against him by Reed, the chief messenger to the overseers of Maryle-bone, charging him under the 4th and 5th of William IV., c. 35, with the following act of cruelty towards James Arnold, a boy, about 12 years of age, and who for some time past has been in Towser's employ.
+
+OCR Text: -Mr. Rice,. a baker, at No. 31, Upper Seymobur-street, Portman square, deposed,, that on Friday afternoon,, the 18th inst. his kitchen-chimney by some accident caught fir, and in consequence ofinformnation thereof being com- municated to the defendant Riddis, he soonafterwards came to the house, bringing with him the boy Arnold, whom he at once desired to ascend, notwithstanding the ignited soot was at the time coming down in large flakes into the grate.
+Ground Truth: —Mr. Rice, a baker, at No. 31, Upper Seymour-street, Portman square, deposed, that on Friday afternoon, the 18th inst., his kitchen-chimney by some accident caught fire, and in consequence of information thereof being communicated to the defendant Riddle, he soon afterwards came to the house, bringing with him the boy Arnold, whom he at once desired to ascend, notwithstanding the ignited soot was at the time coming down in large flakes into the grate.
+
+OCR Text: 'Mr. Rawlinson-Did you remonstrate with Riddle upon the inhumsnity of his condusct ?
+Ground Truth: Mr. Rawlinson-Did you remonstrate with Riddle upon the inhumanity of his conduct?
+
+OCR Text: -Corapldiant-I did, and begged of' him ciot to send tae boy up, as he would inevitably be socated,. to whidh he fro ~plied, 'q 9~m, d-o I'it, I've many a tinme 'heeu up a cimndy ten times VWan than that myself, and why can't he do it P"
+Ground Truth: —Complainant—I did, and begged of him not to send the boy up, as he would inevitably be suffocated, to which he replied, "Oh, d-a it, I've many a time been up a chimney ten times worse than that myself, and why can't he do it?"
+
+OCR Text: At this period I had occasion to go up stairs, and made my way on to the roof, just as a friend of mine was about to pour down a quantity of water, when I begged of him not to do so, as I fancied I heard the voice of some one within a short distance of the top of the chimney; we both lis- tened, and heard some one faintly say, " For God's sake take the chimney-put off, or I shall be suffocated !"
+Ground Truth: At this period I had occasion to go upstairs, and made my way on to the roof, just as a friend of mine was about to pour down a quantity of water, when I begged of him not to do so, as I fancied I heard the voice of someone within a short distance of the top of the chimney; we both listened, and heard someone faintly say, "For God's sake take the chimney-pot off, or I shall be suffocated!"
+
+OCR Text: With some difficulty we tore away the mortar, and, having re- moved the potpwe beheld the poorhoy Arnold,whokept cry. ing out, " On, pull me up, pull nme up !"
+Ground Truth: With some difficulty we tore away the mortar, and, having removed the pot, we beheld the poor boy Arnold, who kept crying out, "On, pull me up, pull me up!"
+
+OCR Text: My friend then thrust down his arm, and, laying, hold of the little sufferer, succeeded in extricating him from his perilous situation..
+Ground Truth: My friend then thrust down his arm, and, laying hold of the little sufferer, succeeded in extricating him from his perilous situation.
+
+OCR Text: - Mr. Rawlinson-Was the chimney at this time still on fire ?
+Ground Truth: —Mr. Rawlinson—Was the chimney at this time still on fire?
+
+OCR Text: -Complainant-It was, S r.
+Ground Truth: —Complainant—It was, Sir.
+
+OCR Text: -Mr. Rawlinson-In what condition did the boy seem when lifted out of the chimney ?
+Ground Truth: —Mr. Rawlinson—In what condition did the hoy seem when lifted out of the chimney?
+
+OCR Text: -Complainant-He seemed almost in a lifeless state, and in my carrying him in my anns down stairs I was fearful he would not recover.
+Ground Truth: —Complainant—He seemed almost in a lifeless state, and in my carrying him in my arms down stairs I was fearful he would not recover.
+
+OCR Text: After the lapse of a little time I gave him a small quantity of brandy, and he in a great measure revived Riddle then took hold of him, and leading him to the roof of the house, insisted upon his descending from. the top to the bottom of the chimney, which he did, and he and Riddle then left the place.
+Ground Truth: After the lapse of a little time I gave him a small quantity of brandy, and be in a great measure revived; Riddle then took hold of him, and leading him to the roof of the house, insisted upon his descending from the top to the bottom of the chimney, which he did, and he and Riddle then left the place.
+
+OCR Text: -Mr. Rawlinson (to Riddle)-What answer have you to make %or ill-treating this poor boy ia so shameful a manner?
+Ground Truth: —Mr. Rawlinson (to Riddle)—What answer have you to make for ill-treating this poor boy in so shameful a manner?
+
+OCR Text: - Riddle-The boy is not an apprentice, and he was not sent up the chimney before a quantity of water had been thrown down.
+Ground Truth: —Riddle—The boy is not an apprentice, and he was not sent up the chimney before a quantity of water had been thrown down.
+
+OCR Text: -Mr. Rawlinson, after remarking upon the atrocious nature of the offe'rr, ordered Riddle to find bail to answer the charge at the sessions, at the same time expressing a hope that a severe example would be made of him.
+Ground Truth: —Mr. Rawlinson, after remarking upon the atrocious nature of the offence, ordered Riddle to find bail to answer the charge at the sessions, at the same time expressing a hope that a severe example would be made of him.

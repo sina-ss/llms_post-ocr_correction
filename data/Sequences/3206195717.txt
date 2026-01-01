@@ -1,0 +1,92 @@
+OCR Text: LAW INTELLIGENCE.
+Ground Truth: LAW INTELLIGENCE.
+
+OCR Text: WHITECE[APIL COUNTY COURT.
+Ground Truth: WHITECHAPEL COUNTY COURT.
+
+OCR Text: LoAN SOCIETI;S AND THsiR LAwYERS.
+Ground Truth: LOAN SOCIETIES AND THEIR LAWYERS.
+
+OCR Text: -VESSEY V. MAsTERs.
+Ground Truth: —VESSEY v. MASTERS.
+
+OCR Text: -Mr. Sergeant Jones stated that his client sought to recover the sum of 20 for work, labour, and expenses incurred as attorney to the defendant, under, the following circumstances:-The defendant, having a loan society held at his house, engaged the plaintiff to sue a Mr. Estall, a defaulter to the society for 06.
+Ground Truth: —Sergeant Jones stated that his client sought to recover the sum of £20 for work, labour, and expenses incurred as attorney to the defendant, under the following circumstances: —The defendant, having a loan society held at his house, engaged the plantiff to sue a Mr. Estall, a defaulter to the society for £6.
+
+OCR Text: His client advised the defendant to sue in the county court, but his advice was rejected, Mr. Masters observing that he would have the case brought in a superior court, as Mr. Estall could well afford to pay the expenses incurred.
+Ground Truth: His client advised the defendant to sue in the county court, but his advice was rejected, Mr. Masters observing that he would have the case brought in a superior court, as Mr. Estall could well afford to pay the expenses incurred.
+
+OCR Text: The action was brought in the Court of Common Pleas, and proceedings went on until judgment had been ob- tained against Mr. Estall, who was finally incarcerated in Whitecross-street Prison for the debt and costs.
+Ground Truth: The action was brought in the Court of Common Pleas, and proceedings went on until judgment had been obtained against Mr. Estall, who was finally incarcerated in Whitecross-street Prison for the debt and costs.
+
+OCR Text: Whilst incarcerated, Mr. Estall wrote to his client, ten- dering 5, andstating that if that were refused he would lay it out, and they would not be paid a farthing.
+Ground Truth: Whilst incarcerated, Mr. Estall wrote to his client, tendering £5, and stating that if that were refused he would lay it out, and they would not be paid a farthing.
+
+OCR Text: His client upon receipt of this letter waited upon the de- fendant, who remarked that he hadheard that there was an action of crim. con. against Mr. Estall, and that the offer had better be accepted.
+Ground Truth: His client upon receipt of this letter waited upon the defendant, who remarked that he had heard that there was an action of crim. con. against Mr. Estall, and that the offer had better be accepted.
+
+OCR Text: A rather curious feature in the case was, that the defendant and his colleagues, not wishing to have their names appear as plaintiffs, alleging that it would be injurious to their business to have it so, empowered the plaintiff to procure a substi- tate, upon which he got a Mr. Devonport to appear as 1laintiff.
+Ground Truth: A rather curious feature in the case was, that the defendant and his colleagues, not wishing to have their names appear as plaint, alleging that it would be injurious to their business to have it so, empowered the plaintiff to procure a substitute, upon which he got a Mr. Devonport to appear plaintiff.
+
+OCR Text: Upon the action being settled, his client sent Pn his bill of costs, 23 2s. 6d., and although Mr. Masters bad admitted he ought to be paid, and should be paid, he had not received the money.
+Ground Truth: Upon the action being settled, his client sent in his bill of costs, £23 2s. 6d., and although Mr. Masters had admitted he ought to be paid, and should be paid, he had not received the money.
+
+OCR Text: -Mr. Vessey, examined by Mr. Sergeant Jones, corroborated the learned ser- geant's statement, but added that be was inveigled into the house of the defendant (a public house in Rosemary- lane) under the pretence that if he brought all his papers connected with his proceedings with the loan society, he should be paid.
+Ground Truth: —Mr. Vessey, examined by Mr. Sergeant Jens, corroborated the learned sergeant's statement, but added that he was inveigled into the house of the defendant (a public house in Rosemary-Iane) under the pretence that if he brought all his papers connected with his proceedings with the loan society, he should be paid.
+
+OCR Text: Slaving done so, and signed a re- ceipt for the amount, a quarrel was got up, and he not only lost all his papers in the pretended melee, but also the receipt he had written, without having received the amnount.
+Ground Truth: Having done so, and signed a receipt for the amount, a quarrel was got up and he not only lost all his papers in the pretended melee, but also the receipt he had written, without having received the amount.
+
+OCR Text: -Mc Parnol, who appeared for thedefendant,in crosi-examination, elicited from witness that he did not know who stole his papers.
+Ground Truth: —Mr. Parnell, who appeared for the defendant, in cross-examination, elicited from witness that he did not know who stole his papers.
+
+OCR Text: That Mr. Davenport, the apurious plaintiff against Mr. Estall, was his nephew.
+Ground Truth: That Mr. Davenport, the spurious plaint against Mr. Estall, was his nephew.
+
+OCR Text: Thathe was a clerk, mercer, and draper.
+Ground Truth: That he was a clerk, mercer, and draper.
+
+OCR Text: Did not know where he lived.
+Ground Truth: Did not know where he lived.
+
+OCR Text: Had been concerned in other actions, in which his nephew hadfiguredasplaintiff.
+Ground Truth: Had been concerned in other actions, in which his nephew had figured as plaintiff.
+
+OCR Text: Had called fifty or sixty times at the defendant's for a glass of ale, best did not charge haimfn 68d. each time.
+Ground Truth: Had called fifty or sixty times at the defendants for a glass of ale, but not charge him 6s. 8d. each time.
+
+OCR Text: Had never told Mr. Roach, or any one else, that he should only charge the eociety caste out of pocket, trusting to Mr. Bstali for his harvest.
+Ground Truth: Had never told Mr. Roach, or any one else, that he should only charge the society costs out of pocket, trusting to Mr. Estali for his harvest.
+
+OCR Text: -A clerk to the plaintiff, and a solicitor, gave evidence that the charges made were reasonable.
+Ground Truth: —A clerk to the plaintiff, and a solicitor, gave evidence that the charges made were reasonable.
+
+OCR Text: -Mr. Parnell, for the defence, said that this was one of the most iniquitous demands that was ever made.
+Ground Truth: —Mr. Parnell, for the defence, said that this was one of the most iniquitous demands that was ever made.
+
+OCR Text: He was sorry to ask the jury to disbelieve every word the plaintiff had uttered. It was apparent that Mr. Vessey, whose business appeared to be carried on in public-houses, and whose poverty did not permit him to keep a constant clerk, was not a likely person to re- commend a client a mode of suing which would militate against his pecuniary interests.
+Ground Truth: He was sorry to ask the jury to disbelieve every word the plaintiff had uttered It was apparent that Mr. Vessey, whose business appeared to be carried on in public-houses, and whose poverty did not permit him to keep a constant clerk, was at a likely person to recommend a client a mode of suing which would militate against his pecuniary interests.
+
+OCR Text: It was inexplicable.
+Ground Truth: It was inexplicable.
+
+OCR Text: Ee had to give a most broad and distinct denial to the claim, and would show that the case was put into the hands of the plaintiff with the distinct understanding that Mr. Vesesy should only pay costs out of pocket.
+Ground Truth: He had to give a most broad and distinct denial to the claim, and would show that the case was put to the bands of the plaintiff with the distinct understanding that Mr. Vessey should only pay costs out of pocket.
+
+OCR Text: He did net wish to weary the jury, but could call his witnesses, who would prove that the plaintiff was not entitled to one penny.
+Ground Truth: He did not wish to weary the jury, but could call his witnesses, who would prove that the plaintiff was not entitled to one penny.
+
+OCR Text: He could not conclude without observing, that it shewed the quality of the Court of Common Pleas, wherein costs of 23 2s. 6d. were al- lowed to recover 6.
+Ground Truth: He could not conclude without observing, that it shewed the quality of the Court of Common Pleas, wherein costs of £23 2s. 6d. were allowed to recover £6.
+
+OCR Text: -J. Masters. the defendant, and several witnesses (members of the City of London Loan and Mint Sccietv) severally swore that they knew no- thiag of Mr. Davenport being the plaintiff against Estall, nor had they instructed Mr. Vessey to sue in a superior court.
+Ground Truth: —J. Masters, the defendant, and several witnesses (members of the City of London Lon and Mint Society) severally swore that they knew nothing of Mr. Davenport being the plaintiff against Estall, nor had they instructed Mr. Vessey to sue in a superior court.
+
+OCR Text: -In their cross-examination they most inaterially differed.
+Ground Truth: —In their cross-examination they most materially differed.
+
+OCR Text: - Mr. Roach, the gaoler of the Thamaes Police-court, stated that he was a member of the loan societies, and engaged the plaintiff to sue Mr. Estall;
+Ground Truth: —Mr. Roach, the gaoler of the Thames Police-court, stated that he was a member of the loan societies, and engaged the plaintiff to sue Mr. Estall.
+
+OCR Text: -.-Atter an address irom Mr. Sergeant Jones, the learned judge lucidly summed up, and the jury imme- diately gave a verdict for the fall amountclaimed.
+Ground Truth: —After an address from Mr. Sergeant Jones, the learned judge lucidly summed up, and the jury immediately gave a verdict for the full amount claimed.

@@ -1,0 +1,59 @@
+OCR Text: THREEE MURDER TRIALS.
+Ground Truth: THREE MURDER TRIALS.
+
+OCR Text: At the Court of Session, at Glasgow, on IFriday, Thos. White, indicted for the 'murder of John Dawson by fatally stab. bing him, was found "Guilty" of mans- laughter and sentenced to 10 years' penal servitude; James Glen, charged vwith the murder of his wife, was found to be insane and ordered to be detaired during her Majesty's pleasure ; and Jessie MitCallnm, tried for the murder of her infant child, was convicted of manslaughter, and sen- tenced to penal servitude for six years.
+Ground Truth: At the Court of Session, at Glasgow, on Friday, Thos. White, indicted for the murder of John Dawson by fatally stabbing him, was found "Guilty" of manslaughter and sentenced to 10 years' penal servitude; James Glen, charged with the murder of his wife, was found to be insane and ordered to be detained during her Majesty's pleasure; and Jessie McCallum, tried for the murder of her infant child, was convicted of manslaughter, and sentenced to penal servitude for six years.
+
+OCR Text: A SnOCoIING CONDITION OF TIneGs.
+Ground Truth: A SHOCKING CONDITION OF THINGS.
+
+OCR Text: - Mr. Baxter held an inquest at the Poplar town-hall on Friday respecting the death of Edward McCarthy, aged five months, the son of a labourer, residing at 37, Wool- inre-street, Poplar.
+Ground Truth: –Mr. Baxter held an inquest at the Poplar town-hall on Friday respecting the death of Edward McCarthy, aged five months, the son of a labourer, residing at 37, Woolmore-street, Poplar.
+
+OCR Text: Margaret McCarthy, the mother, made a ramnbling^ statemeineit, and kept useannigm anld groaning, but all that could he gathered from her evidence was that she w enlt to bed about tw~ro a.m. on Christmas day, and when she awoke about seven she found the child dead.
+Ground Truth: Margaret McCarthy, the mother, made a rambling statement, and kept meaning and groaning, but all that could be gathered from her evidence was that she went to bed about two a.m. on Christmas day, and when she awoke about seven she found the child dead.
+
+OCR Text: Catherino Shean, sister of the last witness, stated she visited Mrs. McCarthy on Christ- ieas eve, andstayed tilltwo in the morning.
+Ground Truth: Catherine Shean, sister of the last witness, stated she visited Mrs. McCarthy on Christmas eve, and stayed till two in the morning.
+
+OCR Text: She noticed that the child appeared ill, and in company with the mother they took Itit to Dr. Harvey's, but could make no ens hear.
+Ground Truth: She noticed that the child appeared ill, and in company with the mother they took it to Dr. Harvey's, but could make no one hear.
+
+OCR Text: They had nothing to drink, and vwhen she left they were all sober.
+Ground Truth: They had nothing to drink, and when she left they were all sober.
+
+OCR Text: 'The Coroner: Is the mother sober new?
+Ground Truth: The Coroner: Is the mother sober now?
+
+OCR Text: Wit ness: Yes.
+Ground Truth: Witness: Yes.
+
+OCR Text: The Coroner (with surprise): Oh.
+Ground Truth: The Coroner (with surprise): Oh.
+
+OCR Text: I only wanted to know what your idea of soberness was.
+Ground Truth: I only wanted to know what your idea of soberness was.
+
+OCR Text: Dr. Thomas Harvey stated that the cause of death w us suffocation by overlaying.
+Ground Truth: Dr. Thomas Harvey stated that the cause of death was suffocation by overlaying.
+
+OCR Text: There had been someone in his surgery the whole day, so that anyone who had gone there would have been attended to.
+Ground Truth: There had been someone in his surgery the whole day, so that anyone who had gone there would have been attended to.
+
+OCR Text: The jury returned a verdict of " Accidental death," the fore- man suggesting that the mother should be censured, but the coroner said that it would be useless doing so, as she would for- get all about it when she wvae 5ber.
+Ground Truth: The jury returned a verdict of "Accidental death," the foreman suggesting that the mother should be censured, but the coroner said that it would be useless doing so, as he would forget all about it when she was sober.
+
+OCR Text: MANLY'S PETRarLITE r -oAr PoWDER sae9 i hours of nedlaess rubhiu! Knd scrj-ubbig, asdl is "IO ejoUlftsr.hg to the koitlxs.
+Ground Truth: MANBY'S PETROLITE SOAR POWDER saves hours of needless rubbing and scrubbing, and is most comforting to the hands.
+
+OCR Text: hessb arerythiyi' tor tv5h- inR lines, eanols, house Cleoaig -6.
+Ground Truth: Beats everything for washing linen, funnels, house cleaning, &c.
+
+OCR Text: soB te . ph to, and cnucs cntalioMI 'paeketeLXl)
+Ground Truth: Sold in penny packets, and cases containing 4lb packets, 3d.
+
+OCR Text: ,seisitui trt, N.W.
+Ground Truth: —Works, Augustus-street, N.W.
+
+OCR Text: -[A
+Ground Truth: — [Advt.]
